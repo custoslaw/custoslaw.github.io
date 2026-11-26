@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://custoslaw.github.io/sitemap.xml
+Sitemap: https://custoslaw.github.io/feed.xml
