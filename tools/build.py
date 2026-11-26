@@ -129,7 +129,7 @@ def nav(prefix, current=""):
 def header(prefix, current=""):
     return f'''<header class="site-header">
 <div class="wrap">
-<a class="brand" href="{prefix}index.html" aria-label="Custos — by Adv. Ashwani Kumar, home"><b>Custos</b><span>by Adv. Ashwani Kumar</span></a>
+<a class="brand" href="{prefix}index.html" aria-label="Custos, home"><b>Custos</b><span>Law · Privacy · AI</span></a>
 {nav(prefix, current)}
 </div>
 </header>'''

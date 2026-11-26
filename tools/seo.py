@@ -102,7 +102,7 @@ def make_image(path, kicker, title):
     nf = grotesk(30, 700)
     d.text((pad + 40, H - 90), "Custos", font=nf, fill=INK)
     sf = grotesk(22, 400)
-    d.text((pad + 40 + d.textlength("Custos", font=nf) + 18, H - 82), "by Adv. Ashwani Kumar · Law, Privacy & AI", font=sf, fill=MUTED)
+    d.text((pad + 40 + d.textlength("Custos", font=nf) + 18, H - 82), "Law, Privacy & AI", font=sf, fill=MUTED)
     host = BASE.split("://", 1)[1]
     d.text((W - pad - d.textlength(host, font=sf), H - 82), host, font=sf, fill=LIME)
     path.parent.mkdir(parents=True, exist_ok=True)
