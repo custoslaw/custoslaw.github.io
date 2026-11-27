@@ -7,7 +7,30 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Thu, 26 Nov 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Can the police make you unlock your phone?</title>
+<link>https://custoslaw.github.io/posts/can-the-police-make-you-unlock-your-phone.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/can-the-police-make-you-unlock-your-phone.html</guid>
+<pubDate>Fri, 27 Nov 2026 09:00:00 +0530</pubDate>
+<category>Surveillance &amp; Privacy</category>
+<description>On 20 November, the Supreme Court declined to answer that question, for now.</description>
+<content:encoded><![CDATA[<p>On 20 November, the Supreme Court declined to answer that question, for now.</p>
+<p>The case is Prashant Chaubey v. State (NCT of Delhi). While hearing his anticipatory bail plea on 1 October, the Delhi High Court directed him to hand over his laptop and mobile phone to the investigating officer, along with their passwords.</p>
+<p>He went to the Supreme Court, arguing that forcing an accused to disclose a password is self-incrimination barred by Article 20(3). A Bench of Justices Ujjal Bhuyan and Atul S. Chandurkar said the High Court, where the bail plea is still pending, should decide that question first. His protection from arrest continues until then.</p>
+<p>So where does the law stand?</p>
+<p>→ Article 20(3): no person accused of an offence shall be compelled to be a witness against himself.</p>
+<p>→ Kathi Kalu Oghad (1961): fingerprints, handwriting and signature samples are not &quot;being a witness&quot;. Only conveying personal knowledge is.</p>
+<p>→ Selvi (2010): narco-analysis, polygraph and brain-mapping tests without consent violate Articles 20(3) and 21.</p>
+<p>→ Virendra Khanna (Karnataka HC, 2021): giving a password, passcode or biometrics is not testimonial compulsion. The Kerala High Court is reported to have taken a similar view.</p>
+<p>→ A Delhi CBI special court (2022) was reported to draw a line: unlocking by fingerprint or face can be directed, but not forcing the accused to type the password or draw the pattern.</p>
+<p>The real question is whether a password is a key, like a fingerprint, or knowledge from the mind, like an answer to a question. A fingerprint exists in your body. A password exists only in your memory.</p>
+<p>And a phone is not a diary. It holds chats, photos, bank apps, health records and other people&#x27;s data. Even where unlocking is allowed, Puttaswamy requires the search itself to have a law behind it and to be necessary and proportionate.</p>
+<p>Until the Supreme Court settles it, the answer depends on which court you are in.</p>
+<p>Should a password be treated like a fingerprint or like a statement?</p>
+<p>The full article, with the cases cited and updates as the Delhi High Court hears this, is on Custos (link in the first comment).</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Old rights, new threats: the Constitution at 77</title>
 <link>https://custoslaw.github.io/posts/old-rights-new-threats-the-constitution-at-77.html</link>
@@ -759,39 +782,6 @@ The RBI&#x27;s 2017 circular gives zero liability for &quot;unauthorised&quot; t
 <p>Should banks bear the loss when their systems miss an obvious red flag?</p>
 <p>Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7522562142915473408/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>A creator&#x27;s posts were taken down over copyright complaints. Then his whole Instagram account was suspended. No notice, no hearing. The High Court says that&#x27;s within the rules.</title>
-<link>https://custoslaw.github.io/posts/a-creator-s-posts-were-taken-down-over-copyright-complaints.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/a-creator-s-posts-were-taken-down-over-copyright-complaints.html</guid>
-<pubDate>Wed, 28 Oct 2026 09:00:00 +0530</pubDate>
-<category>Platforms &amp; Free Speech</category>
-<description>In Anmol Jain v. Union of India (order dated 17 September, reported 27 October), the Madhya Pradesh High Court dismissed a meme creator&#x27;s challenge to Rule 3(1)(b)(iv) of the IT Rules…</description>
-<content:encoded><![CDATA[<p>In Anmol Jain v. Union of India (order dated 17 September, reported 27 October), the Madhya Pradesh High Court dismissed a meme creator&#x27;s challenge to Rule 3(1)(b)(iv) of the IT Rules, 2021. His page had about 39,000 followers and was a source of income. He argued that a private company shouldn&#x27;t decide copyright infringement; only courts should.</p>
-<p>The court held:<br>
-🔹 Instagram is an intermediary under s. 2(w) of the IT Act, with due-diligence duties that include acting against infringing content<br>
-🔹 Once the law lets a private company operate as an intermediary, it may manage and control its platform<br>
-🔹 The grievance officer (Rule 3(2)) and the Grievance Appellate Committee (Rule 3A) are adequate safeguards</p>
-<p>What it means for creators, in order:<br>
-1️⃣ Appeal in-app straight away<br>
-2️⃣ Grievance Officer: must acknowledge in 24 hours and resolve in 15 days<br>
-3️⃣ Grievance Appellate Committee: appeal online at gac.gov.in within 30 days<br>
-4️⃣ Then other legal routes, including action against a bad-faith claimant</p>
-<p>The gap: the Copyright Rules, 2013 (Rule 75) build in a check. The complainant must identify the work and its ownership, and if no court order follows within 21 days, the content may be restored. In practice, platform policy decides, at scale, and creators often never see the complaint. Memes and reviews may be fair dealing under s. 52(1)(a), but a platform team makes that call, not a judge.</p>
-<p>My take: the court is right that platforms must act on infringement. But the process needs:<br>
-✔ Notice to the creator: the complaint, the claimant and the work said to be copied<br>
-✔ Proportionality: remove the post first; suspend accounts only for repeat infringement, after warnings<br>
-✔ Checks on false claims used to silence rivals or critics<br>
-✔ Published GAC decisions, and platform compliance with them</p>
-<p>Checklist for creators and brands (slide 7): use licensed music and clips, keep licences and original files, screenshot every notice, track the 30-day GAC deadline, record lost income, and back up your content.</p>
-<p>On someone else&#x27;s platform, your rights are mostly procedural. Use every step.</p>
-<p>📎 Resources:<br>
-• LiveLaw on the ruling: <a href="https://lnkd.in/dKndVagY" rel="noopener">https://lnkd.in/dKndVagY</a><br>
-• LawBeat on the ruling: <a href="https://lnkd.in/dnq6BuA4" rel="noopener">https://lnkd.in/dnq6BuA4</a><br>
-• Grievance Appellate Committee: <a href="https://gac.gov.in" rel="noopener">https://gac.gov.in</a></p>
-<p>Has a copyright claim ever taken down your content?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7521122120731455488/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>

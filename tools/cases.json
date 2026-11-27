@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-27",
   "watch": [
     {"date": "2026-11-23", "label": "Supreme Court: digital arrest scams (suo motu)", "case": "digital-arrest"},
     {"date": "2026-12-04", "label": "Delhi HC: Rekha Gupta v. AAP (AI deepfakes)", "case": "rekha-gupta"},
@@ -11,6 +11,23 @@
     {"date": "2027-05-13", "label": "Most DPDP Act duties take effect", "case": "dpb"}
   ],
   "cases": [
+    {
+      "id": "password-disclosure",
+      "status": "pending",
+      "name": "Can an accused be made to disclose device passwords?",
+      "parties": "Prashant Chaubey v. State (NCT of Delhi)",
+      "court": "Delhi High Court",
+      "topic": "surveillance",
+      "issue": "Whether directing an accused to hand over his phone and laptop with their passwords, as a condition in anticipatory bail proceedings, amounts to self-incrimination barred by Article 20(3).",
+      "stands": "On 1 October 2026 the Delhi High Court directed the petitioner to hand over his laptop and mobile phone to the investigating officer with their passwords. On 20 November 2026 the Supreme Court (Bhuyan and Chandurkar, JJ.) left the Article 20(3) question for the High Court to decide in the pending anticipatory bail application, and continued his interim protection from arrest until it is disposed of.",
+      "next": null,
+      "next_note": "Next date not yet reported",
+      "posts": ["can-the-police-make-you-unlock-your-phone"],
+      "sources": [
+        ["SCC Online", "https://scconline.com/blog/post/2026/11/25/sc-asks-del-hc-compelled-disclosure-of-device-passwords-article-20-3-self-incrimination"],
+        ["Virendra Khanna v. State of Karnataka (Kar HC, 2021)", "https://indiankanoon.org/doc/87379349/"]
+      ]
+    },
     {
       "id": "dpdp-rti",
       "status": "pending",
