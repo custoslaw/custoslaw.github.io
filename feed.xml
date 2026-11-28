@@ -7,7 +7,50 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>The week in AI and tech law: 22–28 November 2026</title>
+<link>https://custoslaw.github.io/posts/the-week-in-ai-and-tech-law-22-28-november-2026.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/the-week-in-ai-and-tech-law-22-28-november-2026.html</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0530</pubDate>
+<category>Tech Law</category>
+<description>Five stories from this week that matter for privacy, free speech and AI in India, with what each one means and what to watch next.</description>
+<content:encoded><![CDATA[<p>Five stories from this week that matter for privacy, free speech and AI in India, with what each one means and what to watch next.</p>
+<h2>1. Can the police make you unlock your phone? The question is still open</h2>
+<p>On 1 October 2026, while hearing an anticipatory bail plea, the Delhi High Court directed the accused in Prashant Chaubey v. State (NCT of Delhi) to hand over his laptop and mobile phone to the investigating officer, along with their passwords. He challenged that direction in the Supreme Court, arguing that compelled disclosure of a password is self-incrimination barred by Article 20(3).</p>
+<p>On 20 November (reported this week), a Bench of Justices Ujjal Bhuyan and Atul S. Chandurkar did not decide the point. Since the bail plea is still pending, it asked the High Court to decide whether compelling passwords amounts to self-incrimination, and continued his protection from arrest until then.</p>
+<p>Why it matters: courts are split. The Karnataka High Court in Virendra Khanna (2021) held that giving a password or biometrics is not testimonial compulsion. A Delhi CBI special court in 2022 was reported to allow fingerprint or face unlocking, but not forcing an accused to type a password. The Delhi High Court&#x27;s answer will either add to that split or begin to settle it.</p>
+<p>Read the full analysis: &quot;Can the police make you unlock your phone?&quot; on this site, and follow the case on the case tracker.</p>
+<h2>2. Who is a journalist when anyone with a phone can report?</h2>
+<p>On 26 November, a Bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V. Mohana heard petitions, including one by the Kerala Union of Working Journalists, about the detention and removal of journalists by the Delhi Police during protests in the capital.</p>
+<p>Justice Bagchi remarked that &quot;self-proclaimed journalists may not have the same protection as accredited journalists.&quot; The Court said journalistic freedom must be balanced with public order, and framed three questions:</p>
+<p>→ Should accreditation or institutional affiliation decide the protection a journalist gets?<br>
+→ Do journalists have any special privilege before the police while covering protests?<br>
+→ Does forcibly removing a journalist from a protest site amount to custody?</p>
+<p>The Delhi Police had argued in an affidavit on 18 November that reel-makers and content creators cannot claim the protection the Court gave journalists in October, and that the &quot;predominant intent&quot; of a person&#x27;s activity should decide whether they are acting as a journalist.</p>
+<p>Why it matters: Article 19(1)(a) protects everyone&#x27;s speech, not only the press. If accreditation becomes the test for protection at protests, freelancers, independent YouTubers and citizen reporters, who cannot meet PIB&#x27;s experience requirements, could be left out. The PIB&#x27;s rules require five years of full-time experience for staff journalists and 15 years for freelancers.</p>
+<h2>3. India&#x27;s own foundation models: Chariot-1</h2>
+<p>MeitY launched the Chariot-1 foundation models under the IndiaAI Mission this week. Built by Chariot Artificial Intelligence Pvt. Ltd., the suite has a multilingual large language model (11 billion parameters, a Mixture-of-Experts design with 4 billion active per token) and a text-to-speech model for English and 10 Indian languages, both pre-trained from scratch in India. The models are designed to run on data centres, laptops, smartphones and edge devices.</p>
+<p>Why it matters: public money now funds Indian foundation models, so the legal questions follow them. What data were they trained on? Did that data include copyrighted news, books or court records, the issue in ANI v. OpenAI, listed before a Delhi High Court Division Bench in early December? And personal data scraped from the open web sits in a grey zone: the DPDP Act does not apply to personal data that a person has made publicly available, but that exemption has not yet been tested in court. Public reports so far do not describe the training data.</p>
+<h2>4. DPDP Act: Consent Managers are now part of the law</h2>
+<p>The second phase of the Digital Personal Data Protection Act came into force on 13 November 2026. It includes section 6(9), which requires every Consent Manager to be registered with the Data Protection Board, and section 27(1)(d), which lets the Board inquire into breaches by Consent Managers. The rest of the Act&#x27;s duties for businesses apply from 13 May 2027.</p>
+<p>A Consent Manager is a registered platform that lets a person give, manage, review and withdraw consent across many businesses from one place.</p>
+<p>Why it matters: businesses now have to decide whether to work with a registered Consent Manager or build their own consent tools. The law allows both. Either way, the consent notice, withdrawal and grievance duties that apply from May 2027 need planning now, and I have a free DPDP readiness checker in the Tools section of this site.</p>
+<h2>5. Abroad: Japan&#x27;s AI cyber rules, and OpenAI v. Apple</h2>
+<p>Japan: the government&#x27;s AI strategy panel has proposed cyberattack safeguards for providers of advanced AI services, by amending a law that already lets the government investigate providers and issue guidance. Officials would first recommend changes, then issue a corrective order, and a penalty would follow only if a provider breached that order. Foreign providers could be covered if their services are used in Japan &quot;to a certain extent.&quot;</p>
+<p>Why it matters: it is a stepped model, guidance first and penalties last, closer to India&#x27;s current advisory approach than to the EU AI Act&#x27;s fixed obligations.</p>
+<p>OpenAI v. Apple: OpenAI has countersued Apple in California, alleging trade secret theft and that Apple pressured hardware suppliers over OpenAI&#x27;s planned devices. Apple had sued OpenAI in July, alleging that confidential engineering information was taken; OpenAI disputes that. Apple&#x27;s case is set for trial in July 2027.</p>
+<p>Why it matters: the AI race is moving from models to devices, and from copyright to trade secrets and employee movement. Indian companies hiring from rival AI teams should check their confidentiality and non-solicitation clauses.</p>
+<h2>Coming up on the case tracker</h2>
+<p>→ 4 December: Delhi HC, Rekha Gupta v. AAP (AI deepfakes)<br>
+→ Early December: Delhi HC Division Bench, ANI v. OpenAI appeal<br>
+→ 8 December: Delhi HC, Kent RO v. Amazon (keyword ads)<br>
+→ 9 December: Supreme Court, challenge to the DPDP Act and the RTI amendment<br>
+→ 10 December: Supreme Court, children&#x27;s online safety directions</p>
+<p>Dates can change; the case tracker on this site is updated as hearings happen.</p>
+<p>Which of these stories will matter most a year from now?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Can the police make you unlock your phone?</title>
 <link>https://custoslaw.github.io/posts/can-the-police-make-you-unlock-your-phone.html</link>
@@ -752,37 +795,6 @@ Meta relies on Rule 3(1)(c), which lets platforms end access for policy breaches
 <p>Should global platforms be able to send Indian users to foreign courts?</p>
 <p>Allegations by both parties are untested. Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7522901844227076097/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>A &quot;digital arrest&quot; victim sends the money themselves. Until now, that meant the bank could say: not our problem. The Supreme Court has just changed that conversation.</title>
-<link>https://custoslaw.github.io/posts/a-digital-arrest-victim-sends-the-money-themselves-until-now.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/a-digital-arrest-victim-sends-the-money-themselves-until-now.html</guid>
-<pubDate>Sun, 01 Nov 2026 09:00:00 +0530</pubDate>
-<category>Tech Law</category>
-<description>On 29 October, a bench of CJI Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana, hearing the suo motu case on digital arrest scams, told the RBI that its new rules must include a…</description>
-<content:encoded><![CDATA[<p>On 29 October, a bench of CJI Surya Kant, Justice Joymalya Bagchi and Justice V. Mohana, hearing the suo motu case on digital arrest scams, told the RBI that its new rules must include a liability clause:<br>
-🔹 Banks must compensate victims where inadequate safeguards or a failure of due diligence contributed to the fraud<br>
-🔹 Compensation of not less than the amount the customer lost<br>
-🔹 The bank pays, not just the employee involved (&quot;The bank will have to pay,&quot; said the CJI)<br>
-🔹 Safeguards to consider: temporarily holding transactions out of line with an account&#x27;s history, automatic alerts to police, and verification before release</p>
-<p>Why this matters:<br>
-The RBI&#x27;s 2017 circular gives zero liability for &quot;unauthorised&quot; transactions where the bank is at fault. But in a digital arrest, the victim authorises the transfer, under fear and deception. So victims have often fallen outside it, even when the bank let sudden, unusual transfers through without a single check.</p>
-<p>What&#x27;s next: the RBI has proposed notifying its KYC Amendment Directions by 30 November (also the next hearing) and bringing them into force by 31 December. Separately, a draft would let banks flag and hold suspected mule-account transactions, and the government has proposed a one-hour delay on payments of ₹10,000 or more.</p>
-<p>My take: five questions the final rules must answer.<br>
-1️⃣ Who decides that due diligence failed? Not the bank alone; the burden should stay on the bank, as in 2017<br>
-2️⃣ What counts as due diligence? Clear triggers: large first-time transfers, new payees, elderly or dormant accounts<br>
-3️⃣ How fast is the refund? A provisional credit within days, not years of litigation<br>
-4️⃣ Who is covered? NBFCs, wallets and payment apps too<br>
-5️⃣ What about genuine payments? Holds need short time limits and a quick release route</p>
-<p>If you get the call: no Indian agency arrests anyone over a video call, and no genuine officer asks you to transfer money to &quot;verify&quot; it. If you&#x27;ve already paid, call 1930 or report at cybercrime.gov.in immediately, tell your bank in writing, file an FIR, and escalate to the RBI Ombudsman if needed (slide 7).</p>
-<p>Please share this with your parents and grandparents. They&#x27;re the most frequent targets.</p>
-<p>📎 Resources:<br>
-• Business Standard: <a href="https://lnkd.in/dcvh2QJQ" rel="noopener">https://lnkd.in/dcvh2QJQ</a><br>
-• MediaNama: <a href="https://lnkd.in/d7BTEMEA" rel="noopener">https://lnkd.in/d7BTEMEA</a><br>
-• Report cyber fraud: <a href="https://cybercrime.gov.in" rel="noopener">https://cybercrime.gov.in</a></p>
-<p>Should banks bear the loss when their systems miss an obvious red flag?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7522562142915473408/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
