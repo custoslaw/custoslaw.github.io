@@ -5,7 +5,7 @@
 }
 *{box-sizing:border-box}
 body{margin:0;font-family:var(--sans);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
-a{color:var(--accent)} a:hover{color:var(--accent-dark)}
+a{color:var(--accent)} /* hover colour removed */
 img{max-width:100%}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 .serif{font-family:var(--serif)}
@@ -21,13 +21,13 @@ img{max-width:100%}
 .brand span{font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
 .nav{display:flex;flex-wrap:wrap;gap:4px}
 .nav a{padding:12px 14px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:none;border-radius:8px}
-.nav a:hover{background:var(--soft)}
+/* hover colour removed */
 .nav a[aria-current="page"]{color:var(--accent);font-weight:600}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;font-size:16px;font-weight:600;text-decoration:none;font-family:inherit;cursor:pointer;border:1px solid transparent}
-.btn-primary{background:var(--accent);color:#fff} .btn-primary:hover{background:var(--accent-dark);color:#fff}
-.btn-ghost{border-color:#CBD5E1;color:var(--ink);background:#fff} .btn-ghost:hover{background:var(--soft);color:var(--ink)}
+.btn-primary{background:var(--accent);color:#fff} /* hover colour removed */
+.btn-ghost{border-color:#CBD5E1;color:var(--ink);background:#fff} /* hover colour removed */
 .btn-sm{min-height:44px;padding:0 14px;font-size:14px;font-weight:500}
 
 /* home */
@@ -37,7 +37,7 @@ img{max-width:100%}
 .hero p{margin:0;font-size:19px;line-height:1.6;color:var(--body)}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 .featured{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:40px;border-radius:16px;background:var(--soft);text-decoration:none;color:var(--ink)}
-.featured:hover{color:var(--ink);background:#EDF0F7}
+/* hover colour removed */
 .featured .text{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:16px}
 .featured h2{margin:0;font-family:var(--serif);font-size:36px;line-height:1.15;font-weight:600}
 .featured p{margin:0;font-size:17px;line-height:1.6;color:var(--body)}
@@ -48,7 +48,7 @@ img{max-width:100%}
 .h2{margin:0;font-family:var(--serif);font-size:32px;font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
 .card{display:flex;flex-direction:column;gap:12px;padding:28px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:#fff}
-.card:hover{color:var(--ink);border-color:#CBD5E1}
+/* hover colour removed */
 .card h3{margin:0;font-family:var(--serif);font-size:22px;line-height:1.3;font-weight:600}
 .card p{margin:0;font-size:15px;line-height:1.6;color:var(--body)}
 .band{background:var(--soft)}
@@ -65,7 +65,7 @@ img{max-width:100%}
 .follow{display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between;padding:48px;border-radius:16px;background:var(--ink);color:#fff;margin-bottom:96px}
 .follow h2{margin:0;font-family:var(--serif);font-size:30px;font-weight:600}
 .follow p{margin:8px 0 0;font-size:16px;line-height:1.6;color:#CBD5E1}
-.follow .btn{background:#fff;color:var(--ink)} .follow .btn:hover{background:#E2E8F0}
+.follow .btn{background:#fff;color:var(--ink)} /* hover colour removed */
 
 /* footer */
 .site-footer{border-top:1px solid var(--line)}
@@ -84,7 +84,7 @@ img{max-width:100%}
 .group h2{margin:0 0 12px}
 .item{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;padding:24px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .item:last-child{border-bottom:1px solid var(--line)}
-.item:hover{color:var(--ink);background:linear-gradient(var(--soft),var(--soft)) no-repeat;background-size:100% 100%}
+/* hover colour removed */
 .item .date{flex:0 0 140px;font-size:14px;color:var(--muted)}
 .item .body{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:6px}
 .item .t{font-family:var(--serif);font-size:22px;font-weight:600;line-height:1.3}
@@ -140,7 +140,7 @@ img{max-width:100%}
 
 /* Topic cards as links */
 a.topic{text-decoration:none;color:var(--ink);border:1px solid transparent}
-a.topic:hover{color:var(--ink);border-color:#CBD5E1}
+/* hover colour removed */
 a.topic .meta{margin-top:auto}
 
 /* Case tracker */
@@ -201,7 +201,7 @@ a.guide-card{border-color:#C7D2FE}
 .site-header .wrap{position:relative}
 .reader-tools{display:flex;gap:6px;align-items:center}
 .tool-btn{min-width:44px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:transparent;color:var(--ink);font-family:inherit;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:1px}
-.tool-btn:hover{background:var(--soft)}
+/* hover colour removed */
 .tool-btn .big{font-size:20px;font-weight:600}
 .tool-btn:focus-visible,.gloss:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
@@ -290,10 +290,10 @@ html[data-theme="dark"] body{background:var(--bg)}
 html[data-theme="dark"] .card,html[data-theme="dark"] .case,html[data-theme="dark"] .topic,
 html[data-theme="dark"] .btn-ghost,html[data-theme="dark"] .chip,html[data-theme="dark"] .search input,
 html[data-theme="dark"] .gate-box,html[data-theme="dark"] .disc-box{background:var(--card);color:var(--ink);border-color:var(--line)}
-html[data-theme="dark"] .btn-ghost:hover,html[data-theme="dark"] .chip:hover{background:var(--soft)}
+/* hover colour removed */
 html[data-theme="dark"] .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 html[data-theme="dark"] .prose{color:#D5DBE5}
-html[data-theme="dark"] .featured:hover{background:#1D2636}
+/* hover colour removed */
 html[data-theme="dark"] .follow{background:#18202D}
 html[data-theme="dark"] .follow .btn{background:var(--ink);color:var(--bg)}
 html[data-theme="dark"] .pill-pending{background:#26306B;color:#DDE2FF}
@@ -346,11 +346,11 @@ a.tool-btn{text-decoration:none}
 .law-tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .law-tags .label{margin-right:4px}
 .law-tag{font-size:14px;font-weight:500;padding:6px 12px;border-radius:999px;background:var(--pill-bg);color:var(--pill-ink);text-decoration:none}
-.law-tag:hover{text-decoration:underline;color:var(--pill-ink)}
+.law-tag:hover{text-decoration:underline}
 .case-foot-page{padding:16px;border:1px solid var(--line);border-radius:12px}
 .case-more{font-size:14px;font-weight:600;text-decoration:none}
 .case h3 a{color:inherit;text-decoration:none}
-.case h3 a:hover{color:var(--accent);text-decoration:underline}
+.case h3 a:hover{text-decoration:underline}
 
 /* ---------- case updates */
 .update h1 .case-link{color:var(--accent);text-decoration:none}
@@ -364,7 +364,7 @@ a.tool-btn{text-decoration:none}
 .court-col{display:flex;flex-direction:column;gap:16px;min-width:0}
 .watch-cards{display:flex;flex-direction:column;gap:12px}
 .watch-card{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);background:var(--card,#fff)}
-.watch-card:hover{border-color:var(--accent)}
+/* hover colour removed */
 .watch-card b{font-size:17px;line-height:1.35}
 .watch-card .small{color:var(--body);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 @media (max-width:820px){.court-grid{grid-template-columns:1fr;padding:20px}}
@@ -405,7 +405,7 @@ body{font-family:var(--sans)}
 
 /* links: dark text, visible underline, lime highlight on hover */
 a{color:var(--ink);text-decoration-thickness:1.5px;text-underline-offset:3px}
-a:hover{color:var(--char);text-decoration-color:var(--char)}
+/* hover colour removed */
 
 /* headings */
 .hero h1,.page-head h1,.article h1{font-weight:500;letter-spacing:-.025em}
@@ -423,19 +423,19 @@ a:hover{color:var(--char);text-decoration-color:var(--char)}
           mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0c.6 6.2 5.8 11.4 12 12-6.2.6-11.4 5.8-12 12-.6-6.2-5.8-11.4-12-12C6.2 11.4 11.4 6.2 12 0z'/%3E%3C/svg%3E") center/contain no-repeat}
 .brand span{padding-left:36px}
 .nav a{border-radius:var(--r-sm)}
-.nav a:hover{background:var(--grey)}
+/* hover colour removed */
 .nav a[aria-current="page"]{color:var(--char);background:var(--lime);font-weight:600}
 .nav a:last-child{border:1px solid var(--edge);margin-left:6px}
-.nav a:last-child:hover{background:var(--char);color:#fff}
+/* hover colour removed */
 .tool-btn{border-color:var(--edge);border-radius:var(--r-sm)}
-.tool-btn:hover{background:var(--lime);color:var(--char)}
+/* hover colour removed */
 
 /* buttons */
 .btn{border-radius:var(--r-sm);font-weight:500;transition:background .15s,color .15s}
 .btn-primary,.follow .btn,.follow .follow-panel .btn{background:var(--char);color:#fff;border-color:var(--char)}
-.btn-primary:hover,.follow .btn:hover{background:var(--lime);color:var(--char);border-color:var(--char)}
+/* hover colour removed */
 .btn-ghost{background:transparent;border-color:var(--edge);color:var(--ink)}
-.btn-ghost:hover{background:var(--lime);color:var(--char)}
+/* hover colour removed */
 .chip{border-radius:var(--r-sm);border-color:var(--edge)}
 .chip[aria-pressed="true"]{background:var(--char);color:#fff}
 
@@ -471,7 +471,7 @@ a.card:hover,a.topic:hover,a.watch-card:hover{transform:translateY(-3px);box-sha
 .featured h2{color:#fff}
 .featured p{color:#D5D6DA}
 .featured .meta{color:#B4B5BC}
-a.featured:hover{background:var(--char);color:#fff;box-shadow:0 6px 0 var(--lime)}
+a.featured:hover{box-shadow:0 6px 0 var(--lime)}
 
 /* bands, follow box, tracker */
 .band{background:var(--grey);border-radius:var(--r-lg);margin:0 auto;max-width:1240px}
@@ -479,20 +479,20 @@ a.featured:hover{background:var(--char);color:#fff;box-shadow:0 6px 0 var(--lime
 .follow h2{color:var(--ink)}
 .follow p{color:var(--body)}
 .follow .btn-ghost{background:transparent;color:var(--ink);border-color:var(--edge)}
-.follow .btn-ghost:hover{background:var(--lime)}
+/* hover colour removed */
 
 /* home: case watch + calendar as a charcoal panel */
 .court-grid{background:var(--char);color:#fff;border:0;border-radius:var(--r-lg);padding:48px}
 .court-grid .h2{background:var(--lime);color:var(--char)}
 .court-grid .section-head>a,.court-grid a.small{color:var(--lime)}
-.court-grid .section-head>a:hover,.court-grid a.small:hover{background:var(--lime);color:var(--char)}
+/* hover colour removed */
 .court-grid .watch-card{background:transparent;color:#fff;border-color:var(--lime);box-shadow:none}
 .court-grid a.watch-card:hover{box-shadow:0 5px 0 var(--lime)}
 .court-grid .watch-card .small,.court-grid .watch-card .meta,.court-grid .case-court{color:#C9CAD0}
 .court-grid .watch-list li{border-color:#3A3B45}
 .court-grid .watch-list time{color:#fff}
 .court-grid .watch-list a{color:var(--lime)}
-.court-grid .watch-list a:hover{color:var(--char)}
+/* hover colour removed */
 @media (max-width:820px){.court-grid{padding:28px 22px}}
 
 /* pills, tags */
@@ -503,8 +503,7 @@ a.featured:hover{background:var(--char);color:#fff;box-shadow:0 6px 0 var(--lime
 .law-tag,.tag-pill{border:1px solid var(--edge)}
 .item .tag{color:var(--char)}
 
-/* lists, timeline */
-.item:hover{background:var(--grey)}
+/* hover colour removed */
 .timeline{border-left-color:var(--char)}
 .timeline li::before{background:var(--lime);border:2px solid var(--char)}
 .cal-list time{background:var(--lime);border:1px solid var(--char)}
@@ -520,7 +519,7 @@ a.featured:hover{background:var(--char);color:#fff;box-shadow:0 6px 0 var(--lime
 .site-footer p{color:#C9CAD0}
 .site-footer .contact{color:#fff}
 .site-footer a{color:var(--lime)}
-.site-footer a:hover{background:var(--lime);color:var(--char)}
+/* hover colour removed */
 .site-footer .contact span[style]{color:#A9AAB1 !important}
 
 /* dark mode */
@@ -540,7 +539,7 @@ html[data-theme="dark"] .grid>.card:nth-child(6n+2) .kicker,html[data-theme="dar
 html[data-theme="dark"] .grid>.card:nth-child(6n+3),html[data-theme="dark"] .grid>.card:nth-child(6n+5){background:#2A2B36}
 html[data-theme="dark"] .btn-primary{background:var(--lime);color:var(--char);border-color:var(--lime)}
 html[data-theme="dark"] .btn-ghost{background:transparent;color:var(--ink);border-color:var(--lime)}
-html[data-theme="dark"] .btn-ghost:hover{color:var(--char)}
+/* hover colour removed */
 html[data-theme="dark"] .chip[aria-pressed="true"]{background:var(--lime);color:var(--char)}
 html[data-theme="dark"] .featured,html[data-theme="dark"] .court-grid{background:#1B1C25;border:1px solid var(--lime)}
 html[data-theme="dark"] .band,html[data-theme="dark"] .follow{background:var(--soft)}
@@ -559,20 +558,20 @@ html[data-theme="dark"] .grid>.card:nth-child(6n+2) p,html[data-theme="dark"] .g
 
 /* Hover: no lime. Links get a thicker underline; buttons a subtle grey or darker shade. */
 a:hover{text-decoration-thickness:2.5px}
-.btn-primary:hover,.follow .btn:hover{background:#000;color:#fff;border-color:#000}
-.btn-ghost:hover,.follow .btn-ghost:hover{background:var(--grey);color:var(--char)}
-.tool-btn:hover{background:var(--grey);color:var(--char)}
-.nav a:last-child:hover{background:var(--grey);color:var(--char)}
-.site-footer a:hover{background:none;color:var(--lime);text-decoration-thickness:2.5px}
-.court-grid .section-head>a:hover,.court-grid a.small:hover{background:none;color:var(--lime);text-decoration-thickness:2.5px}
-.court-grid .watch-list a:hover{color:var(--lime)}
-.court-grid a.watch-card:hover{box-shadow:none;border-color:#fff}
-a.featured:hover{box-shadow:none;background:#22232E}
-html[data-theme="dark"] a:hover{color:var(--lime)}
-html[data-theme="dark"] .btn-primary:hover{background:#A6E85A;color:var(--char);border-color:#A6E85A}
-html[data-theme="dark"] .btn-ghost:hover,html[data-theme="dark"] .tool-btn:hover,html[data-theme="dark"] .nav a:last-child:hover{background:#2A2B36;color:var(--ink)}
-html[data-theme="dark"] .follow .btn:hover{background:#A6E85A;color:var(--char)}
-html[data-theme="dark"] a.featured:hover{background:#22232E}
+/* hover colour removed */
+/* hover colour removed */
+/* hover colour removed */
+/* hover colour removed */
+.site-footer a:hover{text-decoration-thickness:2.5px}
+.court-grid .section-head>a:hover,.court-grid a.small:hover{text-decoration-thickness:2.5px}
+/* hover colour removed */
+.court-grid a.watch-card:hover{box-shadow:none}
+a.featured:hover{box-shadow:none}
+/* hover colour removed */
+/* hover colour removed */
+/* hover colour removed */
+/* hover colour removed */
+/* hover colour removed */
 
 /* =====================================================================
    PHONES AND TABLETS (iOS Safari, Android Chrome)
@@ -606,12 +605,12 @@ img,svg,video{max-width:100%}
 /* touch screens: no sticky hover effects after a tap; a press state instead */
 @media (hover:none){
   a.card:hover,a.topic:hover,a.watch-card:hover{transform:none;box-shadow:0 5px 0 var(--edge)}
-  .court-grid a.watch-card:hover{box-shadow:none;border-color:var(--lime)}
-  .btn-primary:hover{background:var(--char);color:#fff;border-color:var(--char)}
-  .btn-ghost:hover,.tool-btn:hover,.nav a:last-child:hover,.chip:hover{background:transparent;color:var(--ink)}
-  a.featured:hover{background:var(--char)}
-  html[data-theme="dark"] .btn-primary:hover{background:var(--lime);color:var(--char)}
-  html[data-theme="dark"] a.featured:hover{background:#1B1C25}
+  .court-grid a.watch-card:hover{box-shadow:none}
+  /* hover colour removed */
+  /* hover colour removed */
+  /* hover colour removed */
+  /* hover colour removed */
+  /* hover colour removed */
   a.card:active,a.topic:active,a.watch-card:active{transform:translateY(3px);box-shadow:0 2px 0 var(--edge)}
   .btn:active,.tool-btn:active,.chip:active{transform:translateY(1px);opacity:.85}
   .gloss:hover::after,.gloss:focus:not(.open)::after{display:none}
@@ -714,3 +713,16 @@ img,svg,video{max-width:100%}
 .featured .feat-cover{flex:1 1 400px;max-width:540px}
 .featured .feat-cover + .text{flex:1 1 340px}
 .featured .feat-img{border-color:rgba(255,255,255,.18)}
+
+
+/* Hover: colours never change. Things lift slightly instead, as if touched. */
+.btn,.tool-btn,.chip,.nav a,.item .thumb,a.featured,.site-footer a,.lang-switch a{transition:transform .15s ease,box-shadow .15s ease}
+@media (hover:hover){
+  .btn:hover,.tool-btn:hover,.chip:hover,.lang-switch a:hover{transform:translateY(-2px);box-shadow:0 3px 0 var(--edge)}
+  .nav a:hover{transform:translateY(-2px)}
+  .nav a:last-child:hover,.nav a[aria-current="page"]:hover{box-shadow:0 3px 0 var(--edge)}
+  a.featured:hover{transform:translateY(-3px);box-shadow:0 8px 0 var(--edge)}
+  .item:hover .thumb{transform:translateY(-3px);box-shadow:0 5px 0 var(--edge)}
+  .item:hover .t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+  .site-footer a:hover{transform:translateY(-1px)}
+}
