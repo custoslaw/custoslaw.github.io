@@ -7,7 +7,49 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Sat, 28 Nov 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>The camera in the loan store knows your face</title>
+<link>https://custoslaw.github.io/posts/the-camera-in-the-loan-store-knows-your-face.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/the-camera-in-the-loan-store-knows-your-face.html</guid>
+<pubDate>Tue, 01 Dec 2026 09:00:00 +0530</pubDate>
+<category>Surveillance &amp; Privacy</category>
+<description>You walk into a lender&#x27;s store to ask about a loan. A camera above the counter scans your face, matches it against Aadhaar-linked data and decides who you are, even if you never become a…</description>
+<content:encoded><![CDATA[<p>You walk into a lender&#x27;s store to ask about a loan. A camera above the counter scans your face, matches it against Aadhaar-linked data and decides who you are, even if you never become a customer. On 27 November 2026, the Delhi High Court said this &quot;raises a serious question of privacy&quot; and stopped three NBFCs from using that data for anything other than KYC.</p>
+<h2>The case</h2>
+<p>The case is Dhananjay Bhole v. Reserve Bank of India (W.P.(C) 17468 of 2026), heard by Justice Jasmeet Singh. The petitioner alleged that AI-enabled cameras installed in the stores of three non-banking financial companies profile customers and non-customers alike, by matching facial features against Aadhaar-sourced data and using that data for authentication.</p>
+<p>He asked the Court to stop the use of facial recognition, to have the collected data deleted, and to direct the RBI to prohibit NBFCs from obtaining facial biometrics without express and informed consent. The RBI and the Union of India are also respondents.</p>
+<h2>What the Court ordered</h2>
+<p>This is an interim order. The Court issued notice and found a prima facie case, a balance of convenience in the petitioner&#x27;s favour and a risk of irreparable harm. Until further orders, the three NBFCs and anyone acting for them:</p>
+<p>→ must not collect or use facial-recognition camera data for any purpose other than KYC; and<br>
+→ must not share that data with any other entity, including companies in the same group.</p>
+<p>The Court said that &quot;the privacy of the petitioner is of paramount importance&quot; and that misuse or sharing of such data &quot;could not be compensated in terms of money.&quot;</p>
+<h2>What the Court did not do</h2>
+<p>→ It declined to extend this protection to all customers of the three NBFCs, saying it could not pass such an order in this jurisdiction.<br>
+→ The broader prayers, a challenge to the NBFCs&#x27; privacy policy and directions to the RBI, were not pressed before the Single Judge because they raise public-interest questions. They will be taken up in the main petition.<br>
+→ The petitioner&#x27;s representation of 23 November to the RBI is under consideration, and the Additional Solicitor General was asked to ensure his concerns are addressed at the appropriate level.</p>
+<p>The matter is listed before Division Bench-1 on 4 December 2026.</p>
+<h2>Why a face is not a password</h2>
+<p>A password can be changed after a leak. A face cannot. Facial recognition also works at a distance and without any action by the person, which is why the allegation about non-customers matters most: people who walked in, asked a question and left may have been identified without ever being told.</p>
+<p>And &quot;for KYC only&quot; is narrower than it sounds. KYC verifies the identity of a customer who is opening an account or taking a loan. It does not cover building profiles of visitors, marketing, or sharing data with a group company that sells insurance or credit cards.</p>
+<h2>The law that applies today</h2>
+<p>→ Right to privacy: in K.S. Puttaswamy (2017), the Supreme Court recognised privacy, including informational privacy, as a fundamental right under Article 21. Any intrusion must have a legal basis, a legitimate aim and be proportionate.</p>
+<p>→ Aadhaar: in the 2018 Aadhaar judgment, the Supreme Court struck down Section 57 of the Aadhaar Act, which had allowed private entities to use Aadhaar authentication merely on the basis of a contract. Private use now needs a basis in law.</p>
+<p>→ IT Act and SPDI Rules, 2011: biometric information is &quot;sensitive personal data&quot;. A company must get consent in writing for the purpose of collection, use it only for that purpose, and get the person&#x27;s prior permission before disclosing it to a third party.</p>
+<h2>What changes in May 2027</h2>
+<p>When the DPDP Act&#x27;s remaining provisions come into force, these questions will be answered by a specific statute:</p>
+<p>→ Consent must be free, specific, informed, unconditional and unambiguous, and limited to the personal data necessary for the specified purpose.<br>
+→ A notice must tell the person what data is collected and why, before or at the time consent is sought.<br>
+→ Data must be erased once the purpose is served, unless the law requires it to be kept.<br>
+→ Failure to take reasonable security safeguards can attract a penalty of up to ₹250 crore.</p>
+<h2>Three questions every lender using such cameras should ask now</h2>
+<p>1. Is facial recognition actually needed for KYC, or would a one-time check at the counter do?<br>
+2. Is there a clear notice at the entrance, and is consent taken before the camera matches a face, not after?<br>
+3. Does any of this data travel to group companies, vendors or analytics tools?</p>
+<p>The Delhi High Court has drawn a line for one petitioner. The Division Bench now has to decide whether that line should apply to everyone who walks into the store.</p>
+<p>Would you be comfortable with a camera that recognises your face as soon as you walk in?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>The week in AI and tech law: 22–28 November 2026</title>
 <link>https://custoslaw.github.io/posts/the-week-in-ai-and-tech-law-22-28-november-2026.html</link>
@@ -767,35 +809,6 @@ India&#x27;s IT Rules amendment (in force 20 February 2026) requires visible lab
 <p>Has a CCTV camera ever caused a dispute in your building or street?</p>
 <p>Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7523241975852982272/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Meta&#x27;s terms said California. The Bombay High Court said Mumbai.</title>
-<link>https://custoslaw.github.io/posts/meta-s-terms-said-california-the-bombay-high-court-said.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/meta-s-terms-said-california-the-bombay-high-court-said.html</guid>
-<pubDate>Mon, 02 Nov 2026 09:00:00 +0530</pubDate>
-<category>Platforms &amp; Free Speech</category>
-<description>In August, Meta disabled Mumbai ad agency Blink Digital&#x27;s 4 business manager accounts and about 9,000 linked ad accounts. Meta says Blink allowed scam and sexual-services ads; Blink denies…</description>
-<content:encoded><![CDATA[<p>In August, Meta disabled Mumbai ad agency Blink Digital&#x27;s 4 business manager accounts and about 9,000 linked ad accounts. Meta says Blink allowed scam and sexual-services ads; Blink denies this and says it got no notice or hearing. Blink sued for restoration and damages of over ₹1,000 crore.</p>
-<p>Meta&#x27;s first move: send the case to California. Its Commercial Terms choose California courts and California law.</p>
-<p>On 27 October, Justice Sandeep V. Marne refused (Meta Platforms v. Blink Digital):<br>
-🔹 A private contract can&#x27;t override Indian law. The suit alleges breaches of the IT Act and IT Rules, 2021, which a California court applying only Meta&#x27;s terms and California law can&#x27;t decide<br>
-🔹 Facebook India, with a Mumbai office, is a defendant and didn&#x27;t object to jurisdiction; Meta couldn&#x27;t object on its behalf<br>
-🔹 The claims are interconnected, so the suit can&#x27;t be split</p>
-<p>Why it matters:<br>
-Meta relies on Rule 3(1)(c), which lets platforms end access for policy breaches. Blink relies on Rule 4(8): when a significant social media intermediary removes content or disables access on its own, it must first notify the user with reasons and allow a fair chance to dispute. If the California clause had won, that right would be close to unenforceable for Indian businesses.</p>
-<p>Read it carefully: this decides only Meta&#x27;s application, and jurisdiction can still be argued at trial. There&#x27;s no finding on whether the ads were unlawful or the shutdown fair. Indian courts generally respect foreign jurisdiction clauses between commercial parties; here, Indian statutory duties and an Indian defendant tipped the balance.</p>
-<p>My take:<br>
-1️⃣ Right result: Indian statutory duties need an Indian forum<br>
-2️⃣ Platforms must still fight scams fast; due process and fraud prevention aren&#x27;t opposites<br>
-3️⃣ Disabling 9,000 accounts at once should need clear reasons and a quick review route</p>
-<p>For agencies, brands and creators (slide 7): read the platform&#x27;s terms (forum, law, termination), vet advertisers and keep records, back up data and access, demand written reasons under Rule 4(8), ask the platform to preserve your data, and appeal to the Grievance Appellate Committee within 30 days.</p>
-<p>📎 Resources:<br>
-• MediaNama on the ruling: <a href="https://lnkd.in/dC4Qn2Jm" rel="noopener">https://lnkd.in/dC4Qn2Jm</a><br>
-• Free Press Journal: <a href="https://lnkd.in/d-SgUDAF" rel="noopener">https://lnkd.in/d-SgUDAF</a><br>
-• MediaNama on Meta&#x27;s allegations: <a href="https://lnkd.in/dnPW3kkn" rel="noopener">https://lnkd.in/dnPW3kkn</a></p>
-<p>Should global platforms be able to send Indian users to foreign courts?</p>
-<p>Allegations by both parties are untested. Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7522901844227076097/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>

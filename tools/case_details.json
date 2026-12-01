@@ -329,5 +329,30 @@
     "Supreme Court leaves the Article 20(3) question to the High Court and continues interim protection until the bail application is decided."
    ]
   ]
+ },
+ "nbfc-facial-recognition": {
+  "short": "Dhananjay Bhole v. Reserve Bank of India",
+  "case_no": "W.P.(C) 17468 of 2026, Delhi High Court",
+  "bench": "Jasmeet Singh J (interim order, 27 November 2026); listed before Division Bench-1",
+  "issues": [
+   "Can NBFCs use facial-recognition cameras to identify people who are not customers?",
+   "Is use of facial biometrics beyond KYC, or sharing them with group companies, a breach of privacy?",
+   "Should the RBI require express and informed consent before NBFCs take facial biometrics?",
+   "Can protection be extended to all customers, or only to the petitioner, in a writ petition?"
+  ],
+  "timeline": [
+   [
+    "2026-11-23",
+    "Petitioner sends a representation to the RBI."
+   ],
+   [
+    "2026-11-27",
+    "Delhi High Court issues notice and bars the three NBFCs from using facial-recognition data beyond KYC or sharing it with any other entity."
+   ],
+   [
+    "2026-12-04",
+    "Listed before Division Bench-1 for further orders, including the public-interest prayers."
+   ]
+  ]
  }
 }

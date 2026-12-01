@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "watch": [
     {"date": "2026-11-23", "label": "Supreme Court: digital arrest scams (suo motu)", "case": "digital-arrest"},
     {"date": "2026-12-04", "label": "Delhi HC: Rekha Gupta v. AAP (AI deepfakes)", "case": "rekha-gupta"},
@@ -11,6 +11,22 @@
     {"date": "2027-05-13", "label": "Most DPDP Act duties take effect", "case": "dpb"}
   ],
   "cases": [
+    {
+      "id": "nbfc-facial-recognition",
+      "status": "pending",
+      "name": "AI facial-recognition cameras in NBFC stores",
+      "parties": "Dhananjay Bhole v. Reserve Bank of India",
+      "court": "Delhi High Court",
+      "topic": "surveillance",
+      "issue": "Whether NBFCs may use AI-enabled cameras in their stores to identify customers and non-customers by matching faces against Aadhaar-sourced data, and whether the RBI should bar them from taking facial biometrics without express and informed consent.",
+      "stands": "On 27 November 2026 Justice Jasmeet Singh issued notice and, by an interim order, barred the three NBFCs from collecting or using facial-recognition camera data for any purpose other than KYC and from sharing it with any other entity, including group companies. The Court declined to extend this to all customers; the challenge to the privacy policy and the directions sought against the RBI are left to the main petition.",
+      "next": "2026-12-04",
+      "next_note": "Division Bench-1, further orders",
+      "posts": ["the-camera-in-the-loan-store-knows-your-face"],
+      "sources": [
+        ["SCC Online", "https://www.scconline.com/blog/post/2026/11/30/delhi-high-court-ai-facial-recognition-nbfcs-privacy-kyc/"]
+      ]
+    },
     {
       "id": "password-disclosure",
       "status": "pending",

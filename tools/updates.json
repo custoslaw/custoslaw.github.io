@@ -1,5 +1,15 @@
 [
  {
+  "case": "nbfc-facial-recognition",
+  "date": "2026-11-27",
+  "headline": "Delhi HC bars NBFCs from using facial-recognition data beyond KYC",
+  "body": [
+   "The petitioner alleged that AI-enabled cameras in the stores of three NBFCs profile customers and non-customers by matching facial features against Aadhaar-sourced data.",
+   "Finding a prima facie case, Justice Jasmeet Singh restrained the NBFCs, until further orders, from collecting or using facial-recognition camera data for any purpose other than KYC, and from sharing it with any other entity, including group entities. The Court said profiling \"raises a serious question of privacy\" and that misuse \"could not be compensated in terms of money.\"",
+   "The Court declined to extend the protection to all customers. The prayers challenging the privacy policy and seeking directions to the RBI will be heard by Division Bench-1 on 4 December 2026."
+  ]
+ },
+ {
   "case": "password-disclosure",
   "date": "2026-11-20",
   "headline": "Supreme Court leaves the password question to the Delhi High Court",
