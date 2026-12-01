@@ -17,3 +17,7 @@
 - Carousels: put `"key": "<post number>"` in the carousel spec; the last slide then shows the short link in a lime box, and every slide after the cover shows the site address in its footer.
 - Post text: end the body (before the hashtags) with a line pointing to the website, e.g. "Full article, sources and the case timeline on my website: link in the first comment."
 - After publishing on LinkedIn, add the first comment: "Full article with sources: https://custoslaw.github.io/p/<post number>".
+
+## Cover images
+
+`tools/covers.py` draws a 16:9 cover for every post at `images/covers/<slug>.webp`, coloured and illustrated by the post's topic (eye for surveillance, padlock for data protection, scales for AI and the courts, two faces for deepfakes, phone for platforms, © for copyright, the star for everything else). `build.py` runs it automatically and only redraws a cover when the post's title, topic or kicker changes (`images/covers/stamps.json`). The covers appear at the top of each post, on the home page cards, in the writing and topic lists, and in related-post cards. Link-preview images (`images/og/`) are separate and still come from `seo.py`.

@@ -9,6 +9,7 @@ from pathlib import Path
 from PIL import Image
 
 import extras as X
+import covers
 
 SRC = Path(__file__).parent
 OUT = Path(sys.argv[1])
@@ -195,6 +196,17 @@ for k in order:
 
 (OUT / "posts").mkdir(parents=True, exist_ok=True)
 
+# Cover image for every post (images/covers/<slug>.webp)
+COVERS = covers.build(records, OUT)
+for r in records:
+    r["cover"] = COVERS[r["slug"]]
+
+
+def cover_img(r, prefix, cls="card-cover", lazy=True):
+    load = 'loading="lazy"' if lazy else 'fetchpriority="high"'
+    return (f'<img class="{cls}" src="{prefix}{r["cover"]}" width="1200" height="675" alt="" '
+            f'{load} decoding="async">')
+
 # Short links for LinkedIn: custoslaw.github.io/p/<post number> -> the post, tagged as a LinkedIn visit
 (OUT / "p").mkdir(exist_ok=True)
 for r in records:
@@ -255,7 +267,7 @@ for i, r in enumerate(records):
     if len(related) < 3:
         related += [x for x in records if x is not r and x not in related][: 3 - len(related)]
     rel_html = "\n".join(
-        f'<a class="card" href="{x["slug"]}.html"><span class="kicker">{esc(x["kicker"])}</span>'
+        f'<a class="card" href="{x["slug"]}.html">{cover_img(x, "../")}<span class="kicker">{esc(x["kicker"])}</span>'
         f'<h3>{esc(x["title"])}</h3><span class="meta">{fmt_date(x["date"])}</span></a>' for x in related)
     page = head(f'{r["title"]} — Custos', r["summary"], "../") + header("../") + f'''
 <main>
@@ -271,6 +283,7 @@ for i, r in enumerate(records):
 {li_btn}<button type="button" class="btn btn-ghost btn-sm copy-link">Copy link</button>
 </div>
 </div>
+<figure class="post-cover">{cover_img(r, "../", "post-cover-img", lazy=False)}</figure>
 <div class="prose post-body">
 {body_html}
 </div>
@@ -359,6 +372,7 @@ search_index = [{"s": r["slug"], "x": re.sub(r"\s+", " ", plain(r) + " " + slide
 
 def item_html(r, prefix=""):
     return (f'<a class="item" data-topic="{r["topic"]}" data-slug="{r["slug"]}" href="{prefix}posts/{r["slug"]}.html">'
+            f'{cover_img(r, prefix, "thumb")}'
             f'<span class="date">{fmt_date(r["date"])}</span>'
             f'<span class="body"><span class="t">{esc(r["title"])}</span><span class="s">{esc(r["summary"])}</span></span>'
             f'<span class="tag">{esc(r["kicker"])}</span></a>')
@@ -568,6 +582,7 @@ idx = index_path.read_text(encoding="utf-8")
 f = records[0]
 featured = f'''<section class="wrap section">
 <a class="featured" href="posts/{f["slug"]}.html">
+<div class="feat-cover">{cover_img(f, "", "feat-img", lazy=False)}</div>
 <div class="text">
 <span class="kicker">Latest · {esc(f["kicker"])}</span>
 <h2>{esc(f["title"])}</h2>
@@ -577,7 +592,7 @@ featured = f'''<section class="wrap section">
 </a>
 </section>'''
 cards = "\n".join(
-    f'<a class="card" href="posts/{r["slug"]}.html"><span class="kicker">Analysis · {esc(r["kicker"])}</span>'
+    f'<a class="card" href="posts/{r["slug"]}.html">{cover_img(r, "")}<span class="kicker">Analysis · {esc(r["kicker"])}</span>'
     f'<h3>{esc(r["title"])}</h3><p>{esc(r["summary"])}</p><span class="meta">{fmt_date(r["date"])}</span></a>'
     for r in records[1:7])
 latest = f'''<section class="wrap section">
@@ -731,7 +746,7 @@ for g in guides:
     toc_html = "".join(f'<li><a href="#{i}">{esc(html.unescape(n))}</a></li>' for i, n in toc)
     rel = [r for s in g.get("related", []) for r in records if r["slug"] == s]
     rel_html = "\n".join(
-        f'<a class="card" href="../posts/{x["slug"]}.html"><span class="kicker">{esc(x["kicker"])}</span>'
+        f'<a class="card" href="../posts/{x["slug"]}.html">{cover_img(x, "../")}<span class="kicker">{esc(x["kicker"])}</span>'
         f'<h3>{esc(x["title"])}</h3><span class="meta">{fmt_date(x["date"])}</span></a>' for x in rel[:3])
     src_html = "".join(f'<li><a href="{esc(u)}" rel="noopener">{esc(n)}</a></li>' for n, u in g.get("sources", []))
     others = [o for o in guides if o is not g]
