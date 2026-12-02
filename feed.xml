@@ -7,7 +7,48 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Your brain is the last private place. Who protects it?</title>
+<link>https://custoslaw.github.io/posts/your-brain-is-the-last-private-place-who-protects-it.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/your-brain-is-the-last-private-place-who-protects-it.html</guid>
+<pubDate>Wed, 02 Dec 2026 09:00:00 +0530</pubDate>
+<category>Data Protection</category>
+<description>Headbands that track your focus. Earbuds that read stress. Sleep masks, gaming headsets and workplace fatigue monitors that record the electrical activity of your brain. They are on sale…</description>
+<content:encoded><![CDATA[<p>Headbands that track your focus. Earbuds that read stress. Sleep masks, gaming headsets and workplace fatigue monitors that record the electrical activity of your brain. They are on sale today, including in India. A foundation that studied thirty companies in the sector concluded that most of them sell the neural data they collect.</p>
+<p>Last week I wrote about whether the police can make you unlock your phone. The next question is closer to home: who may read, store and sell the signals of your mind?</p>
+<h2>What are neurorights?</h2>
+<p>&quot;Neurorights&quot; is a name for a set of rights proposed by neuroscientists and lawyers, led by Rafael Yuste and the Neurorights Foundation, to protect the mind from misuse of neurotechnology. The five usually listed are:</p>
+<p>→ Mental privacy: data from your brain should not be collected, used or sold without your consent.<br>
+→ Personal identity: technology should not alter your sense of self.<br>
+→ Free will: decisions should stay yours, without hidden neural manipulation.<br>
+→ Fair access to mental enhancement: if such technology becomes available, it should not be only for the rich.<br>
+→ Protection from algorithmic bias: systems that decode the brain should not discriminate.</p>
+<p>The most urgent of these is mental privacy, because the devices are already here and the law has not caught up.</p>
+<h2>Where the law already protects the mind</h2>
+<p>→ Chile: in 2021, Chile became the first country to amend its constitution to protect brain activity and the information drawn from it. In 2023 its Supreme Court ordered the company Emotiv to delete a former senator&#x27;s brain data collected through a consumer headset, the most cited neurorights ruling anywhere.</p>
+<p>→ UNESCO: in November 2025, UNESCO&#x27;s General Conference adopted the Recommendation on the Ethics of Neurotechnology, the first global standard in this field. It asks states to treat neural data, and data from which mental states can be inferred, as sensitive personal data. It is not binding, but it sets the direction.</p>
+<p>→ United States: there is no federal law, but states are moving. Colorado (2024) and California (2024) added neural data to their privacy laws, Montana followed in 2025, Connecticut&#x27;s amendment took effect on 1 July 2026, and Delaware&#x27;s takes effect on 1 January 2027. In September 2026, California also restricted employers from using AI workplace surveillance tools to collect neural data or infer employees&#x27; emotional states.</p>
+<p>→ Spain: the Cantabria region&#x27;s Digital Health Bill, which includes neurorights, is now before its regional Parliament.</p>
+<h2>Where India stands</h2>
+<p>India has no law that mentions neural data.</p>
+<p>→ The DPDP Act, 2023 has a single category of &quot;personal data&quot;. Unlike the GDPR or the US state laws, it has no separate &quot;sensitive&quot; category with stronger rules, so brain data is treated like an email address or a phone number.<br>
+→ The SPDI Rules, 2011, which still apply until the DPDP Act fully takes over, list biometric and health data as sensitive, but were written before consumer neurotechnology existed and do not mention neural or brain-derived data.<br>
+→ Many consumer devices send raw or lightly processed EEG data to servers outside India, where it may be used to train models.</p>
+<p>But India is not starting from zero. Two Supreme Court decisions already point the way:</p>
+<p>→ Selvi v. State of Karnataka (2010): narco-analysis, polygraph and brain-mapping (BEAP) tests conducted without consent violate Articles 20(3) and 21. The Court recognised that a person&#x27;s mental processes are protected, even in a criminal investigation. That is a neuroright in all but name.<br>
+→ K.S. Puttaswamy v. Union of India (2017): privacy, including informational privacy and the autonomy to make choices about one&#x27;s own body and mind, is a fundamental right under Article 21.</p>
+<h2>What India should do</h2>
+<p>1. Recognise neural data, and data that can reveal mental states, as a special category with stronger rules, through the DPDP Rules or an amendment.<br>
+2. Require separate, specific consent for each use of neural data, with no bundling into general terms of service.<br>
+3. Bar the use of neural data in employment, insurance and credit decisions.<br>
+4. Allow consumer neurotechnology for children only for medical purposes, as UNESCO recommends.<br>
+5. Restrict sending raw neural data abroad, and require it to be deleted when the purpose is over.</p>
+<h2>My take</h2>
+<p>Selvi protected the mind from the State in an interrogation room. The next threat comes from a headband bought online, with a &quot;Sign up&quot; button in place of a police officer. Our constitutional law already recognises mental privacy. Our data protection law does not yet. That gap needs to close before the market fills it.</p>
+<p>Should brain data be treated like any other personal data, or should it get its own law?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>The camera in the loan store knows your face</title>
 <link>https://custoslaw.github.io/posts/the-camera-in-the-loan-store-knows-your-face.html</link>
@@ -792,35 +833,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Ban or regulate: which would you choose?</p>
 <p>Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7523972161087221761/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>From 2 December, &quot;nudify&quot; AI is banned in the EU. And the ban reaches Indian AI companies with EU users.</title>
-<link>https://custoslaw.github.io/posts/from-2-december-nudify-ai-is-banned-in-the-eu-and-the-ban.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/from-2-december-nudify-ai-is-banned-in-the-eu-and-the-ban.html</guid>
-<pubDate>Wed, 04 Nov 2026 09:00:00 +0530</pubDate>
-<category>Deepfakes &amp; Personality Rights</category>
-<description>The EU&#x27;s &quot;Digital Omnibus&quot; on AI, published in July, delayed the high-risk rules to 2027–28. But it added a new prohibited practice under Article 5 of the AI Act, and it applies in four…</description>
-<content:encoded><![CDATA[<p>The EU&#x27;s &quot;Digital Omnibus&quot; on AI, published in July, delayed the high-risk rules to 2027–28. But it added a new prohibited practice under Article 5 of the AI Act, and it applies in four weeks:<br>
-🔹 AI systems that generate child sexual abuse material or non-consensual intimate content of real people are banned<br>
-🔹 Not only where that&#x27;s the intended purpose (&quot;nudifier&quot; apps), but also where it&#x27;s a reasonably foreseeable, reproducible outcome and the provider lacks adequate safeguards<br>
-🔹 Maximum fine: €35 million or 7% of global turnover</p>
-<p>On the same day, the grace period for marking AI output ends. Generative AI tools on the EU market before 2 August 2026 must now mark their output in a machine-readable way (fines up to €15 million or 3%).</p>
-<p>Who&#x27;s caught: providers anywhere whose systems are placed on the EU market or whose output is used in the EU. That includes general image and video generators, not just apps built for abuse.</p>
-<p>How India compares:<br>
-India&#x27;s IT Rules amendment (in force 20 February 2026) requires visible labels and permanent metadata on synthetic content, user declarations and verification on big platforms, automated filters against CSAM and non-consensual intimate imagery, and 3-hour takedowns on lawful orders. Criminal law adds IT Act ss. 66E, 67A and 67B, BNS s. 77 and POCSO.</p>
-<p>The key difference: India regulates the content and the platforms hosting it. The EU now regulates the tool that creates it.</p>
-<p>My take, for India&#x27;s coming AI law:<br>
-1️⃣ Takedowns come too late; once an intimate deepfake spreads, the harm is done<br>
-2️⃣ Image and video generators should have a duty to block non-consensual intimate content of real people<br>
-3️⃣ Providers should answer for foreseeable misuse they ignored<br>
-4️⃣ Align India&#x27;s labelling with EU marking, so Indian companies don&#x27;t build twice</p>
-<p>For Indian AI companies with EU users (slide 7): map whether your tools can depict real people, red-team for intimate and CSAM outputs, remove &quot;undress&quot; and non-consensual face-swap features, mark output, and document your safeguards.</p>
-<p>📎 Resources:<br>
-• Paul, Weiss on the Digital Omnibus: <a href="https://lnkd.in/dWtseqBT" rel="noopener">https://lnkd.in/dWtseqBT</a><br>
-• LiveLaw on India&#x27;s IT Rules amendment: <a href="https://lnkd.in/dAkHZjze" rel="noopener">https://lnkd.in/dAkHZjze</a></p>
-<p>Should India ban nudify tools outright, as the EU has?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7523609025586819072/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
