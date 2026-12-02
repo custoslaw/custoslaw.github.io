@@ -21,3 +21,7 @@
 ## Cover images
 
 `tools/covers.py` draws a 16:9 cover for every post at `images/covers/<slug>.webp`, coloured and illustrated by the post's topic (eye for surveillance, padlock for data protection, scales for AI and the courts, two faces for deepfakes, phone for platforms, © for copyright, the star for everything else). `build.py` runs it automatically and only redraws a cover when the post's title, topic or kicker changes (`images/covers/stamps.json`). The covers appear at the top of each post, on the home page cards, in the writing and topic lists, and in related-post cards. Link-preview images (`images/og/`) are separate and still come from `seo.py`.
+
+## Website-only analysis queue
+
+`tools/analysis_queue.json` lists analysis pieces that are published on Custos only, never on LinkedIn. A weekday scheduled task publishes one per run: the first item with `"status": "pending"` whose `not_before` date has passed and whose `needs` condition (a reported hearing or vote), if any, has happened. It writes the article into `posts.json` under the next free key, adds `meta.json` (`"id": ""`, today's date), `TOPIC` and `KICKER` entries in `build.py`, rebuilds (`build.py`, then `seo.py`), pushes, and marks the item `"published"` with its key and date. Section headings in the article use a line starting with `## `.
