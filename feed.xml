@@ -7,7 +7,63 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Can the law protect your mind from the algorithm?</title>
+<link>https://custoslaw.github.io/posts/can-the-law-protect-your-mind-from-the-algorithm.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/can-the-law-protect-your-mind-from-the-algorithm.html</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0530</pubDate>
+<category>Platforms &amp; Free Speech</category>
+<description>You open an app to check one message. Forty minutes later you are still scrolling, and you have seen a set of posts chosen for you by a system that studied what keeps you watching. You did…</description>
+<content:encoded><![CDATA[<p>You open an app to check one message. Forty minutes later you are still scrolling, and you have seen a set of posts chosen for you by a system that studied what keeps you watching. You did not choose the feed. The feed chose you.</p>
+<p>On 30 November 2026, the Supreme Court was asked a direct question about this: does Article 21 protect the mind itself from manipulation by social media platforms and AI? The Court did not say no. It said the answer must come first from the Government and Parliament.</p>
+<p>Yesterday I wrote about neurorights and devices that read brain signals. This case is about the other half of the same problem: technology that does not read the mind but steers it.</p>
+<h2>What happened in court</h2>
+<p>In Puneet Bhasin v. Union of India &amp; Ors., a Bench of Justice Joymalya Bagchi and Justice V. Mohana heard a public interest litigation that asked the Court to:</p>
+<p>→ declare that the right to life under Article 21 includes &quot;mental sovereignty&quot; and &quot;cognitive autonomy&quot;;<br>
+→ recognise mental sovereignty as a fundamental right;<br>
+→ protect people against &quot;covert cognitive nudging&quot; and recognise a &quot;right to unassisted deliberation&quot;.</p>
+<p>The petition argued that platforms collect behavioural data, build profiles and curate content to steer what people see, think and choose, often without their knowledge. It said that prolonged use can narrow exposure to different viewpoints and deepen social and political division, and that neither the Information Technology Act nor the Digital Personal Data Protection Act deals with harms that come from platform design and engagement-driven algorithms.</p>
+<h2>What the Court said</h2>
+<p>The Court declined to entertain the petition, but it did not dismiss the concern.</p>
+<p>→ It called the issue one of &quot;seminal importance&quot;.<br>
+→ It said the law laid down in Justice K.S. Puttaswamy v. Union of India (2017) on informational autonomy and privacy already provides the relevant legal foundation, so there was no need for a separate declaration.<br>
+→ It held that the matter &quot;would require legislative interventions&quot; and should first be considered by the Central Government.<br>
+→ Since the petitioner had already sent a representation to the Centre on 18 October 2026, the Court directed the authorities to examine it and take necessary steps. No deadline has been reported.</p>
+<p>As reported, Justice Bagchi observed orally that &quot;it is beyond our domain to work out a policy.&quot; Oral remarks are not part of the order. The full order had not been uploaded when the first reports appeared, so this summary relies on reports by Bar &amp; Bench and MediaNama.</p>
+<h2>The constitutional foundation is already there</h2>
+<p>The Court&#x27;s view that Puttaswamy is enough has a strong basis.</p>
+<p>→ The Preamble promises &quot;liberty of thought, expression, belief, faith and worship&quot;. Thought comes first.<br>
+→ Puttaswamy (2017) held that privacy protects personal autonomy: the ability to make decisions about vital aspects of one&#x27;s own life.<br>
+→ Selvi v. State of Karnataka (2010) held that forced narco-analysis, polygraph and brain-mapping tests violate Articles 20(3) and 21, and recognised the privacy of a person&#x27;s mental processes.</p>
+<p>So the right is not new. What is new is the threat, and two problems stand between the right and a remedy.</p>
+<h2>Two hard problems</h2>
+<p>1. The manipulator is usually a private company. Selvi was about the State. In Kaushal Kishor v. State of Uttar Pradesh (2023), a Constitution Bench majority held that some rights under Articles 19 and 21 can be enforced against private parties too. How far that reaches a recommendation feed has never been tested.</p>
+<p>2. Where does persuasion end and manipulation begin? Every advertisement, newspaper headline and election speech tries to influence us. A useful law would have to separate legitimate persuasion from techniques that exploit a person&#x27;s weaknesses without their knowledge. Drawn too widely, such a law could chill ordinary speech. Drawn too narrowly, it would catch nothing.</p>
+<p>These are questions of policy and drafting. That is why the Court sent them to the Government.</p>
+<h2>What Indian law covers today</h2>
+<p>→ CCPA Dark Patterns Guidelines, 2023: in force since 30 November 2023. They list 13 dark patterns, such as false urgency, basket sneaking, confirm-shaming and subscription traps, and prohibit them. But they apply to selling goods and services to consumers, not to what a feed shows you.</p>
+<p>→ DPDP Act, Section 9(3): bars data fiduciaries from tracking or behavioural monitoring of children, and from targeted advertising directed at children. It takes effect in May 2027, and it protects only children.</p>
+<p>→ IT Act and IT Rules: deal with unlawful content, takedowns, grievance redressal and, since February 2026, labelling of AI-generated content. They say nothing about how a recommendation system ranks lawful content or how an interface is designed.</p>
+<p>The gap is clear: for adults, there is no rule in India on engagement-driven feeds or manipulative design outside shopping.</p>
+<h2>How others have approached it</h2>
+<p>→ European Union, Digital Services Act (2022): online platforms may not design interfaces that deceive or manipulate users or materially distort their ability to make free and informed decisions (Article 25). They must explain in plain language the main parameters of their recommendation systems (Article 27). Very large platforms must offer at least one feed option that is not based on profiling (Article 38).</p>
+<p>→ European Union, AI Act: since 2 February 2025, AI systems that use subliminal, purposefully manipulative or deceptive techniques to materially distort a person&#x27;s behaviour, in a way that causes or is likely to cause significant harm, are prohibited (Article 5(1)(a)).</p>
+<p>Neither law declares a right to &quot;mental sovereignty&quot;. Both deal with manipulation through specific, testable duties on platforms. That may be the more workable path for India too.</p>
+<h2>What the Centre could consider</h2>
+<p>The Court has now asked the Government to examine the issue. If it does, these are reasonable places to start:</p>
+<p>1. Transparency: require large platforms to explain, in plain language and in Indian languages, why a post is shown to a user.<br>
+2. Choice: require large platforms to offer a feed that is not based on profiling, such as a chronological one.<br>
+3. Manipulative design beyond shopping: extend the dark-patterns approach from consumer sales to interface design generally, with a clear, narrow definition.<br>
+4. Risk assessment: ask the largest platforms to assess and report the risks their recommendation systems pose, with independent audit.<br>
+5. Children first: Section 9(3) of the DPDP Act starts in May 2027. Rules on design for minors could be the first step.</p>
+<p>There are fair arguments on the other side. Platforms say personalisation is what users want, that a vague duty would invite over-compliance and censorship, and that India&#x27;s startups should not carry EU-style compliance costs. Any rule would also have to respect Article 19(1)(a) and avoid giving the State a say over what lawful content people may see. Those concerns are real, and they are another reason this belongs in a consultation and a debate, not in a court order.</p>
+<h2>My take</h2>
+<p>The Supreme Court did not close the door on mental sovereignty. It pointed to the door of Parliament and said the key already exists in Puttaswamy.</p>
+<p>The harder question is whether anyone will walk through it. A representation sent in October and a direction to &quot;examine&quot; it with no deadline can easily end in silence. If you work in privacy, technology or policy, this is a consultation worth asking for.</p>
+<p>Should India regulate recommendation algorithms, or leave the choice of feed to users and platforms?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Your brain is the last private place. Who protects it?</title>
 <link>https://custoslaw.github.io/posts/your-brain-is-the-last-private-place-who-protects-it.html</link>
@@ -804,36 +860,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Do you still see caste in case papers in your courts?</p>
 <p>Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7524061762057461760/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Can Parliament ban a game of skill just because it&#x27;s played for money? The Supreme Court will decide.</title>
-<link>https://custoslaw.github.io/posts/can-parliament-ban-a-game-of-skill-just-because-it-s-played.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/can-parliament-ban-a-game-of-skill-just-because-it-s-played.html</guid>
-<pubDate>Thu, 05 Nov 2026 09:00:00 +0530</pubDate>
-<category>Tech Law</category>
-<description>India&#x27;s Promotion and Regulation of Online Gaming Act, 2025 bans all online money games, whether of chance, skill or both. With its Rules, it took full effect on 1 May 2026:</description>
-<content:encoded><![CDATA[<p>India&#x27;s Promotion and Regulation of Online Gaming Act, 2025 bans all online money games, whether of chance, skill or both. With its Rules, it took full effect on 1 May 2026:<br>
-🔹 Offering or facilitating money games: up to 3 years and/or ₹1 crore fine (3–5 years and up to ₹2 crore for repeat offences)<br>
-🔹 Advertising them: up to 2 years and/or ₹50 lakh<br>
-🔹 Banks and payment systems can&#x27;t process them; sites can be blocked under the IT Act<br>
-🔹 E-sports and online social games are allowed, and e-sports will be registered<br>
-🔹 A new Online Gaming Authority decides what counts as a money game: stakes, expected winnings, revenue model, and whether rewards can be cashed out</p>
-<p>The government says around 45 crore people were affected by money gaming, with losses above ₹20,000 crore.</p>
-<p>The challenge (Head Digital Works v. Union of India and connected cases): the Supreme Court moved the High Court cases to itself in 2025. On 5 August 2026, a bench led by CJI Surya Kant agreed to a final hearing and asked parties to complete pleadings. There&#x27;s no interim stay, so the law applies.</p>
-<p>Three questions for the Court:<br>
-1️⃣ Competence: is this &quot;betting and gambling&quot;, a State subject, or within Parliament&#x27;s powers?<br>
-2️⃣ Article 19(1)(g): since Chamarbaugwala (1957) and K.R. Lakshmanan (1996), games of substantial skill have been treated as legitimate business. Can Parliament still ban them?<br>
-3️⃣ Proportionality: is a total ban justified when KYC, deposit limits and age checks exist?</p>
-<p>The twist: in DGGI v. Gameskraft (27 May 2026), a two-judge bench held that real-money games are &quot;betting and gambling&quot; for GST, whether skill or chance, and upheld 28% GST on full deposits, including about ₹21,000 crore against Gameskraft. If skill doesn&#x27;t matter for tax, will it matter for the Constitution?</p>
-<p>My take: the harms are real. But the test is whether a total ban is the least restrictive answer, and whether users will simply move to offshore betting apps that pay no tax and protect no one.</p>
-<p>Until the Court rules (slide 7): no stake-based games, even of skill; influencers and media face jail terms for ads; e-sports should watch for registration notices; and free-to-play games with cash-out rewards may count as money games.</p>
-<p>📎 Resources:<br>
-• PIB on the Act and Rules: <a href="https://lnkd.in/dbnfgpiZ" rel="noopener">https://lnkd.in/dbnfgpiZ</a><br>
-• SC Observer case page: <a href="https://lnkd.in/dEkMMXxf" rel="noopener">https://lnkd.in/dEkMMXxf</a><br>
-• Gameskraft GST ruling: <a href="https://lnkd.in/de6sgTWG" rel="noopener">https://lnkd.in/de6sgTWG</a></p>
-<p>Ban or regulate: which would you choose?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7523972161087221761/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
