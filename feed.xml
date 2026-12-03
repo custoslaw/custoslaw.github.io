@@ -66,6 +66,50 @@
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7534133232800251905/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 <item>
+<title>Your bank account has been frozen by the cyber cell. What now?</title>
+<link>https://custoslaw.github.io/posts/your-bank-account-has-been-frozen-by-the-cyber-cell-what-now.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/your-bank-account-has-been-frozen-by-the-cyber-cell-what-now.html</guid>
+<pubDate>Thu, 03 Dec 2026 09:00:00 +0530</pubDate>
+<category>Surveillance &amp; Privacy</category>
+<description>You try to pay a bill and the transaction fails. The bank tells you the account is under a &quot;debit freeze&quot; on the instructions of a cyber crime police station, sometimes in another State.…</description>
+<content:encoded><![CDATA[<p>You try to pay a bill and the transaction fails. The bank tells you the account is under a &quot;debit freeze&quot; on the instructions of a cyber crime police station, sometimes in another State. You have not been accused of anything. Perhaps a customer paid you, or a stranger&#x27;s money passed through your account two or three steps after a fraud. Your salary, your shop&#x27;s takings and your EMI money are all stuck.</p>
+<p>This is now one of the most common legal problems in India&#x27;s digital economy. Police freeze accounts quickly because money from cyber fraud moves in minutes. But a freeze that stops a fraudster can also stop an innocent person&#x27;s life. In 2026, several High Courts tried to draw the line. They do not all agree, and that is the first thing to understand.</p>
+<h2>Where the power comes from</h2>
+<p>The Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS), which replaced the CrPC, has two provisions that matter.</p>
+<p>→ Section 106 lets a police officer seize any property that is alleged or suspected to have been stolen, or found in circumstances that create suspicion of an offence. Under Section 106(3), the officer must report the seizure &quot;forthwith&quot; to the jurisdictional Magistrate. This is the old Section 102 CrPC.<br>
+→ Section 107 is new. It lets the police apply to a Magistrate to attach property believed to be the proceeds of crime. The Magistrate decides, after notice and hearing.</p>
+<p>The question the courts have been answering is simple to state: is a bank debit freeze a &quot;seizure&quot; that police can do on their own under Section 106, or an &quot;attachment&quot; that needs a Magistrate&#x27;s order under Section 107?</p>
+<h2>The Karnataka view: police can freeze first</h2>
+<p>In State of Karnataka v. JAR Gold Retail Pvt Ltd (Crl.P. 5929/2026 and connected petitions), decided in August 2026, Justice M. Nagaprasanna of the Karnataka High Court dealt with a case under the Banning of Unregulated Deposit Schemes Act, 2019. Police had issued debit-freeze directions on the company&#x27;s accounts and seized its gold and silver stock. A Sessions Court in Bengaluru had ordered the accounts to be defrozen. The State challenged that order.</p>
+<p>As reported by LiveLaw and Bar &amp; Bench, the High Court held:</p>
+<p>→ the power of seizure under Section 106 includes the power to direct a bank to debit-freeze an account during investigation;<br>
+→ prior permission from a Magistrate is not needed, and a debit freeze does not become an &quot;attachment&quot; under Section 107 just because it stops the account from operating;<br>
+→ the freeze stays lawful only with &quot;scrupulous compliance&quot; with Section 106(3), that is, a prompt report to the Magistrate.</p>
+<p>The Court summed up the difference in one line, as reported: &quot;Section 106 preserves; Section 107 of the BNSS adjudicates.&quot; It also stressed speed: in such crimes, it said, money &quot;does not merely move; it flies.&quot; The Sessions Court orders were set aside, with an interim arrangement allowing certain statutory payments.</p>
+<h2>Other High Courts: freeze the amount, not the whole account</h2>
+<p>Other courts have put more weight on the account holder&#x27;s side.</p>
+<p>→ Delhi High Court (January 2026): in a case reported by SCC Online as Malabar Gold and Diamonds Ltd. v. Union of India, Justice Purushaindra Kumar Kaurav reportedly held that Section 106 does not allow the police to debit-freeze accounts, and that attachment can be ordered only by a Magistrate under Section 107. The petitioner was not an accused, and freezing its whole account was described as disproportionate.<br>
+→ Allahabad High Court, Division Bench, Ashish Rawat v. Union of India (April 2026): a bank account can be &quot;property&quot; under Section 106, but the seizure must be limited to the suspected amount. The banks were directed to restrict only the identified sum and restore the rest of the accounts.<br>
+→ Allahabad High Court, Division Bench, Ritesh Yadav v. Reserve Bank of India (August 2026): a ₹36,000 disputed credit had led to a freeze on the petitioner&#x27;s accounts in three banks. The Court held that a blanket freeze beyond ₹36,000 could not be sustained, and ordered a lien on that amount instead.<br>
+→ Rajasthan High Court, Shree Balaji Enterprises v. Reserve Bank of India (August 2026), deciding about 105 petitions: Justice Anand Sharma issued guidelines. Where the disputed amount is identifiable, the ordinary course is a lien on that amount. A wider freeze needs recorded reasons. Freezes must be reviewed periodically and lifted without avoidable delay. The State police were asked to issue a standing order, and the RBI to arrange training for bank staff.</p>
+<p>So there is a real split. Delhi reportedly says police cannot debit-freeze under Section 106 at all. Karnataka says they can, without prior court approval. Allahabad and Rajasthan sit in between: a freeze is possible, but it should normally be limited to the disputed amount. Until the Supreme Court settles it, the answer depends partly on which court you can approach.</p>
+<p>The Supreme Court has been looking at the wider problem. In August 2026, in the suo motu digital arrest case, a Bench led by Chief Justice Surya Kant asked the RBI to frame an SOP on mule accounts and directed States to put into operation the grievance redressal and money restoration modules on the National Cyber Crime Reporting Portal. It also said that people affected by freezes should ordinarily use that grievance mechanism first, without taking away their other legal remedies.</p>
+<h2>Why your account was frozen: the 1930 chain</h2>
+<p>Most freezes start with a complaint on the National Cyber Crime Reporting Portal (cybercrime.gov.in) or the 1930 helpline. The victim&#x27;s bank flags the transaction, and the money is traced as it moves from account to account. Each receiving bank is asked to hold the funds. If your account is one of those layers, it may be frozen even though you have never met the fraudster. This system has recovered real money for victims, which is why courts are reluctant to stop it. The problem is what happens to innocent people caught in the chain.</p>
+<h2>What you can do</h2>
+<p>This is general information, not advice for a particular case.</p>
+<p>→ Ask your bank, in writing, for the details: which police station, the complaint or FIR number, the amount involved and the date of the instruction. The Allahabad and Rajasthan rulings say bank communications should identify these.<br>
+→ Write to the investigating officer named in the instruction. Explain where the money came from, with invoices, bank statements or other proof, and ask that the freeze be limited to the disputed amount or lifted.<br>
+→ Use the grievance mechanism on the NCRP, which the Supreme Court has asked authorities to make work.<br>
+→ If nothing moves, apply to the jurisdictional Magistrate for release of the funds. The Allahabad High Court has said the competent Magistrate is the one where the bank account is located.<br>
+→ In cases of a blanket or prolonged freeze, many people have filed writ petitions in the High Court under Article 226, relying on Articles 19(1)(g) and 21.<br>
+→ Keep records of every letter and reply. Delay and silence are often what the courts later criticise.</p>
+<h2>My take</h2>
+<p>The Karnataka ruling is right that the police need to act fast, and that requiring a Magistrate&#x27;s order before every freeze could let stolen money disappear. But speed is a reason to allow a quick, temporary hold, not a permanent one. The better reading, I think, is the middle path in the Allahabad and Rajasthan decisions: freeze the amount that is actually traced to the fraud, report it to the Magistrate at once, tell the account holder, and review it regularly. A shopkeeper who received ₹5,000 should not lose access to ₹5 lakh for months. The conflict between High Courts needs a clear answer from the Supreme Court or from Parliament, because a person&#x27;s access to their own money should not depend on their postcode.</p>
+<p>Has your account, or someone&#x27;s you know, been frozen in a cyber fraud chain, and how long did it take to resolve?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
+<item>
 <title>Your brain is the last private place. Who protects it?</title>
 <link>https://custoslaw.github.io/posts/your-brain-is-the-last-private-place-who-protects-it.html</link>
 <guid isPermaLink="true">https://custoslaw.github.io/posts/your-brain-is-the-last-private-place-who-protects-it.html</guid>
@@ -832,35 +876,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Has your account, or a client&#x27;s, ever been blocked without a reason?</p>
 <p>Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7524316892694573056/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Justice is supposed to be blind. So why do so many case papers still begin with a litigant&#x27;s caste?</title>
-<link>https://custoslaw.github.io/posts/justice-is-supposed-to-be-blind-so-why-do-so-many-case.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/justice-is-supposed-to-be-blind-so-why-do-so-many-case.html</guid>
-<pubDate>Thu, 05 Nov 2026 09:00:00 +0530</pubDate>
-<category>Tech Law</category>
-<description>In Shama Sharma v. Kishan Kumar (order dated 10 January 2024), the Supreme Court (Justices Hima Kohli and Ahsanuddin Amanullah) directed that the caste or religion of litigants must not…</description>
-<content:encoded><![CDATA[<p>In Shama Sharma v. Kishan Kumar (order dated 10 January 2024), the Supreme Court (Justices Hima Kohli and Ahsanuddin Amanullah) directed that the caste or religion of litigants must not appear in the memo of parties, in the Supreme Court, in every High Court and in every subordinate court. Even if the lower court&#x27;s papers carried it. In the Court&#x27;s words, the practice &quot;is to be shunned and must be ceased forthwith.&quot;</p>
-<p>High Courts issued circulars to follow it. In 2025, the Allahabad High Court went further and barred caste of accused and witnesses in FIRs and police records, which Uttar Pradesh implemented, except for SC/ST Act cases.</p>
-<p>Yet the habit lingers in filings across the country.</p>
-<p>My take: a caste label on the first page of a case does real damage.<br>
-1️⃣ It erodes the image of an unbiased system. A court that labels litigants by caste signals that identity matters, even when it doesn&#x27;t<br>
-2️⃣ It invites bias. Identity is on the page before the facts are, and prejudice, conscious or not, can follow<br>
-3️⃣ It can be used against marginalised litigants, turning a legal dispute into a social one<br>
-4️⃣ It disrupts the process. Arguments drift from merits to identity</p>
-<p>The balance: where caste is the legal issue, such as offences under the SC/ST (Prevention of Atrocities) Act or reservation and caste-certificate disputes, it belongs in the pleadings as a fact, argued on evidence. The rule is about how a litigant is identified, not about hiding relevant facts.</p>
-<p>For advocates (slide 6):<br>
-✔ Drop caste and religion from the memo of parties, even if the lower court had them<br>
-✔ Name, parentage, age, occupation and address are enough to identify a party<br>
-✔ Plead caste only where it&#x27;s an ingredient of the case<br>
-✔ If the registry objects, cite Shama Sharma and your High Court&#x27;s circular</p>
-<p>A litigant is a party, not a caste. Equality before law under Article 14 starts with the first page of the case.</p>
-<p>📎 Resources:<br>
-• LiveLaw on the judgment: <a href="https://lnkd.in/d5DGisek" rel="noopener">https://lnkd.in/d5DGisek</a><br>
-• Allahabad HC and UP on caste in FIRs: <a href="https://lnkd.in/dvxU3tw3" rel="noopener">https://lnkd.in/dvxU3tw3</a></p>
-<p>Do you still see caste in case papers in your courts?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7524061762057461760/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>

@@ -1,7 +1,7 @@
 {
  "about": "Website-only analysis pieces for Custos. NOT posted on LinkedIn. A weekday scheduled task publishes the first item whose status is 'pending', whose not_before date has passed and whose 'needs' condition (if any) is met; it then sets status to 'published' with the post key and date. Order matters.",
  "items": [
-  {"id": "account-freeze", "status": "pending", "not_before": "2026-12-03", "topic": "surveillance", "kicker": "Cyber Fraud",
+  {"id": "account-freeze", "status": "published", "key": "45", "published_on": "2026-12-03", "not_before": "2026-12-03", "topic": "surveillance", "kicker": "Cyber Fraud",
    "title_idea": "Your bank account has been frozen by the cyber cell. What now?",
    "brief": "Practical explainer: when police can freeze accounts (BNSS s.106 seizure powers), the Karnataka HC ruling in State of Karnataka v. JAR Gold Retail Pvt Ltd (2026) on the scope of investigative freezing, other High Court rulings on freezing whole accounts vs disputed amounts, NCRP/1930 complaints, and remedies (representation to the IO and bank, application before the Magistrate, writ). General information only, not advice."},
   {"id": "ai-rulebook", "status": "pending", "not_before": "2026-12-04", "topic": "ai-courts", "kicker": "AI Regulation",
