@@ -730,3 +730,6 @@ img,svg,video{max-width:100%}
 html[data-theme="dark"] a.law-tag{color:var(--pill-ink)}
 html[data-theme="dark"] .stats>div b,html[data-theme="dark"] .stats>div span{color:var(--char)}
 html[data-theme="dark"] .stats>div:nth-child(3) b,html[data-theme="dark"] .stats>div:nth-child(3) span{color:#fff}
+/* Case details: cells on the last row stretch to fill the row, so no empty lime area shows */
+.case-details{display:flex;flex-wrap:wrap}
+.case-details>div{flex:1 1 180px}
