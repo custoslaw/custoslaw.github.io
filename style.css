@@ -726,3 +726,7 @@ img,svg,video{max-width:100%}
   .item:hover .t{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
   .site-footer a:hover{transform:translateY(-1px)}
 }
+/* Dark theme: keep text readable on lime law pills and light stat boxes */
+html[data-theme="dark"] a.law-tag{color:var(--pill-ink)}
+html[data-theme="dark"] .stats>div b,html[data-theme="dark"] .stats>div span{color:var(--char)}
+html[data-theme="dark"] .stats>div:nth-child(3) b,html[data-theme="dark"] .stats>div:nth-child(3) span{color:#fff}
