@@ -7,7 +7,63 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>India&#x27;s AI rulebook today: what applies now, and what may come next</title>
+<link>https://custoslaw.github.io/posts/india-s-ai-rulebook-today-what-applies-now-and-what-may-come.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/india-s-ai-rulebook-today-what-applies-now-and-what-may-come.html</guid>
+<pubDate>Fri, 04 Dec 2026 09:00:00 +0530</pubDate>
+<category>AI &amp; the Courts</category>
+<description>People often ask me whether India has an &quot;AI law&quot;. The short answer is no, not yet. There is no single statute in India that regulates artificial intelligence the way the EU&#x27;s AI Act does.…</description>
+<content:encoded><![CDATA[<p>People often ask me whether India has an &quot;AI law&quot;. The short answer is no, not yet. There is no single statute in India that regulates artificial intelligence the way the EU&#x27;s AI Act does. But that does not mean AI is unregulated. A company that builds or uses AI in India today has to deal with a patchwork of rules: amendments to the IT Rules, the data protection law, cyber security directions, guidelines from MeitY, and the rules of sector regulators such as the RBI and SEBI.</p>
+<p>This piece is a map of that patchwork as it stands in early December 2026, followed by what the government has said about a possible dedicated AI framework.</p>
+<h2>1. The IT Rules on &quot;synthetically generated information&quot;</h2>
+<p>The most direct AI-specific rules in force today are in the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Amendment Rules, 2026. MeitY notified them on 10 February 2026 under Section 87 of the IT Act, and they came into force on 20 February 2026.</p>
+<p>As reported by LiveLaw, Bar &amp; Bench and SCC Online, the main points are:</p>
+<p>→ A new definition of &quot;synthetically generated information&quot;: audio, visual or audio-visual content that is artificially or algorithmically created or altered so that it appears real and is likely to be perceived as indistinguishable from a real person or real-world event. In plain words, deepfakes and AI impersonations.<br>
+→ Routine and good-faith uses are excluded, such as ordinary editing, colour correction, transcription, translation, accessibility improvements, and educational or research material, so long as they do not create a false document or a misleading record.<br>
+→ Platforms that offer tools to create such content must label it clearly and prominently, and embed permanent metadata or provenance markers where technically feasible. They must not let users strip those labels.<br>
+→ Significant social media intermediaries (the large platforms) must ask users to declare whether content is AI-generated, use reasonable technical measures to verify that declaration, and label confirmed synthetic content.<br>
+→ Takedown timelines were cut sharply. The time to act on a lawful takedown direction went from 36 hours to 3 hours, and some content-removal complaints must now be handled within 2 hours, as reported.</p>
+<p>The legal pressure point is safe harbour. Under Section 79 of the IT Act, a platform is protected from liability for user content only if it follows due diligence. A platform that knowingly allows non-compliant synthetic content risks being treated as having failed that due diligence.</p>
+<h2>2. The DPDP Act and Rules</h2>
+<p>Every AI system that is trained on, or makes decisions about, personal data runs into the Digital Personal Data Protection Act, 2023. The DPDP Rules were notified in November 2025 with a phased rollout. The Data Protection Board provisions took effect first; most of the obligations on businesses (notice, consent, security safeguards, breach reporting, children&#x27;s data) apply from around May 2027, 18 months after notification.</p>
+<p>For AI, the practical questions under DPDP are:</p>
+<p>→ Is there a lawful basis (usually consent) for using personal data to train or run a model?<br>
+→ Was the notice to the person clear about that purpose?<br>
+→ Can the data be erased when consent is withdrawn, and what does that mean for a model already trained on it?<br>
+→ Is a child&#x27;s data involved, which needs verifiable parental consent and bars tracking and targeted advertising aimed at children?</p>
+<p>One point often missed: the Act does not apply to personal data that the person has made publicly available. That exemption matters a great deal for companies that scrape the open web to train models, and it is likely to be tested.</p>
+<h2>3. CERT-In&#x27;s 2022 cyber security directions</h2>
+<p>The CERT-In directions of April 2022, issued under Section 70B of the IT Act, are not about AI as such, but they bind AI companies like any other service provider. Covered cyber incidents must be reported to CERT-In within 6 hours of being noticed, and ICT system logs must be kept for 180 days within India. An attack on an AI system, a data leak through a chatbot, or a compromised model pipeline can all fall within these reporting duties.</p>
+<h2>4. MeitY&#x27;s India AI Governance Guidelines</h2>
+<p>On 5 November 2025, MeitY released the India AI Governance Guidelines, prepared by a committee chaired by Prof. Balaraman Ravindran of IIT Madras. The framework sets out seven guiding principles (called &quot;sutras&quot;), recommendations across six pillars, and an action plan over short, medium and long-term horizons.</p>
+<p>These guidelines are not binding law. Their main message was that India should, for now, rely on existing laws where possible rather than rush into a new AI statute. MeitY Secretary S. Krishnan said at the launch, as quoted in the PIB release, that the focus &quot;remains on using existing legislation wherever possible.&quot; The guidelines also proposed new institutional arrangements for coordination and AI safety.</p>
+<h2>5. Sector regulators: RBI and SEBI</h2>
+<p>Sector regulators have moved faster than Parliament.</p>
+<p>→ RBI: In August 2025, a committee set up by the Reserve Bank released its report on the Framework for Responsible and Ethical Enablement of AI (FREE-AI). It sets out seven sutras (including trust, people first, fairness, accountability and explainability), six pillars, and 26 recommendations covering governance, risk management, consumer protection, liability and cyber security in banks and other regulated entities. It is a committee report, so its recommendations bind only once the RBI turns them into directions, but banks and NBFCs are already treating it as the benchmark.<br>
+→ SEBI: In June 2025, SEBI published a consultation paper on the responsible use of AI and machine learning by market participants. It proposed disclosure to investors where AI is used in advisory, portfolio management and algorithmic trading, senior-management oversight, model validation and documentation, data governance and fairness testing. In November 2026, SEBI Chairman Tuhin Kanta Pandey said that detailed guidelines would be issued soon, with a focus on disclosures, accountability of regulated entities and a &quot;human-in-the-loop&quot; approach. As of today, final guidelines have not been reported.</p>
+<h2>6. What may come next: a consultation paper on an AI law</h2>
+<p>Through 2026, the government has said it is preparing a consultation paper on AI regulation. In October, IT Minister Ashwini Vaishnaw said it would be published within about a month and described it as &quot;probably (the) base for the regulation which has to come.&quot; In a June 2026 interview, he said he believed a new law was required because the world of AI is very different from when the IT Act was enacted in 2000.</p>
+<p>The November target has passed. As of 4 December 2026, the paper has not been publicly released. On 25 November it was reported to be in its final stages. On 3 December, a report relaying NDTV described an internal draft titled &quot;Regulatory Framework for Artificial Intelligence in India&quot;. According to that report, the draft:</p>
+<p>→ proposes an AI Safety Fund to support testing tools and independent evaluations;<br>
+→ discusses an AI safety institution to set evaluation methods, run red-teaming and keep a record of AI incidents;<br>
+→ flags companion and conversational AI as a concern, with suggested safeguards for children, against manipulative design and &quot;undue emotional dependence&quot;, and for users showing signs of distress;<br>
+→ contemplates extra duties (security testing, pre-deployment evaluation, incident reporting, human oversight) for specified AI systems;<br>
+→ does not propose blanket licensing or pre-approval of all AI systems.</p>
+<p>Other reports say the approach may be sector-specific, with regulators such as the RBI and SEBI writing their own rules. All of this is reported, not official. The final paper may look different, and it will go to public consultation before any law is drafted.</p>
+<h2>What this means in practice</h2>
+<p>If you are a business building or using AI in India today, the working checklist is roughly this:</p>
+<p>→ If your product creates images, video or audio, plan for labelling and metadata under the IT Rules.<br>
+→ If you host user content at scale, check your takedown processes against the 3-hour and 2-hour timelines.<br>
+→ Map every use of personal data in your AI systems against the DPDP Act before May 2027.<br>
+→ Keep CERT-In incident reporting and log retention in your security plans.<br>
+→ If you are a bank, NBFC, broker or adviser, read the FREE-AI report and SEBI&#x27;s consultation paper as signs of what supervisors will expect.</p>
+<h2>My take</h2>
+<p>India&#x27;s approach so far has been to regulate harms (deepfakes, data misuse, financial risk) through existing laws and sector regulators, rather than to regulate &quot;AI&quot; as one category. There is a good case for that. AI in a hospital, a bank and a film studio raises very different risks, and a single statute written in a hurry can age badly. The counter-argument is also real: a patchwork leaves gaps, puts heavy weight on subordinate rules made by the executive, and gives little certainty to people harmed by AI systems. The 2026 IT Rules, for example, impose significant obligations through delegated legislation, and their 3-hour timeline will raise questions of proportionality and free speech. Whatever the consultation paper proposes, the most important test will be whether it gives clear duties to those who deploy AI and clear remedies to those affected by it, with Parliament, not only rule-making, setting the core principles.</p>
+<p>Should India have one dedicated AI law, or keep regulating AI sector by sector?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Can the law protect your mind from the algorithm?</title>
 <link>https://custoslaw.github.io/posts/can-the-law-protect-your-mind-from-the-algorithm.html</link>
@@ -845,37 +901,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Where would you draw the line between AI satire and a deepfake?</p>
 <p>Views are personal; for general information only. This post takes no political side.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7524751934470221824/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Instagram blocked your account. Can you go straight to the High Court? The Delhi High Court says no, at least not by writ.</title>
-<link>https://custoslaw.github.io/posts/instagram-blocked-your-account-can-you-go-straight-to-the.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/instagram-blocked-your-account-can-you-go-straight-to-the.html</guid>
-<pubDate>Fri, 06 Nov 2026 09:00:00 +0530</pubDate>
-<category>Platforms &amp; Free Speech</category>
-<description>In Sarthak Bhagat v. Union of India (order dated 27 October), Justice Amit Mahajan dealt with a user whose Instagram accounts were disabled without notice or specific reasons. The in-app…</description>
-<content:encoded><![CDATA[<p>In Sarthak Bhagat v. Union of India (order dated 27 October), Justice Amit Mahajan dealt with a user whose Instagram accounts were disabled without notice or specific reasons. The in-app review failed, and his appeal to the Grievance Appellate Committee (GAC) went undecided past its 30-day deadline.</p>
-<p>The court held:<br>
-🔹 A writ under Article 226 isn&#x27;t maintainable against Meta. It doesn&#x27;t perform a public function or discharge a public duty<br>
-🔹 Instagram shapes public opinion, but that&#x27;s a consequence of the platform, not a duty it owes. Its operations &quot;remain private in nature&quot;<br>
-🔹 Restoration has to be sought through a civil suit<br>
-🔹 The GAC was directed to decide his appeal quickly</p>
-<p>The catch: the GAC is jammed. As of 22 September, 49,978 of 63,353 appeals were pending, about four in five.</p>
-<p>How it fits with three other High Court rulings in six weeks:<br>
-• MP HC (Anmol Jain, 17 Sept): platforms can act on infringing content; GAC is an adequate safeguard<br>
-• P&amp;H HC (reported 20 Oct): government-ordered blocks can be challenged by writ<br>
-• Bombay HC (Meta v. Blink Digital, 27 Oct): Indian civil courts can hear IT Rules claims, despite Meta&#x27;s California clause<br>
-• Delhi HC (27 Oct): no writ for Meta&#x27;s own decisions</p>
-<p>So the first question is: who blocked you?<br>
-✔ The platform (community standards, copyright, spam): in-app appeal → Grievance Officer → GAC within 30 days → civil suit, relying on Rule 4(8)&#x27;s notice-and-reasons duty<br>
-✔ The government (s. 69A or s. 79(3)(b), including via Sahyog): ask for the order → writ against the State</p>
-<p>The problem: platform notices often don&#x27;t say which kind of block it is, or who ordered it.</p>
-<p>My take: the remedy works on paper only. The GAC needs more benches and an enforced 30-day deadline. Every notice should say whether the platform or the government ordered the block. And small creators need a fast interim route; a full civil suit is too slow and costly for most of them.</p>
-<p>📎 Resources:<br>
-• Bar &amp; Bench on the ruling: <a href="https://lnkd.in/d_uXv48V" rel="noopener">https://lnkd.in/d_uXv48V</a><br>
-• MediaNama on blocking and GAC data: <a href="https://lnkd.in/dHmBRwhr" rel="noopener">https://lnkd.in/dHmBRwhr</a></p>
-<p>Has your account, or a client&#x27;s, ever been blocked without a reason?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7524316892694573056/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>

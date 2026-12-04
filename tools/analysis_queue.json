@@ -4,7 +4,7 @@
   {"id": "account-freeze", "status": "published", "key": "45", "published_on": "2026-12-03", "not_before": "2026-12-03", "topic": "surveillance", "kicker": "Cyber Fraud",
    "title_idea": "Your bank account has been frozen by the cyber cell. What now?",
    "brief": "Practical explainer: when police can freeze accounts (BNSS s.106 seizure powers), the Karnataka HC ruling in State of Karnataka v. JAR Gold Retail Pvt Ltd (2026) on the scope of investigative freezing, other High Court rulings on freezing whole accounts vs disputed amounts, NCRP/1930 complaints, and remedies (representation to the IO and bank, application before the Magistrate, writ). General information only, not advice."},
-  {"id": "ai-rulebook", "status": "pending", "not_before": "2026-12-04", "topic": "ai-courts", "kicker": "AI Regulation",
+  {"id": "ai-rulebook", "status": "published", "key": "46", "published_on": "2026-12-04", "not_before": "2026-12-04", "topic": "ai-courts", "kicker": "AI Regulation",
    "title_idea": "India's AI rulebook today: what applies now, and what may come next",
    "brief": "Standing guide: IT Rules amendments on synthetically generated information (notified Feb 2026), MeitY India AI Governance Guidelines (Nov 2025), DPDP Act and Rules, CERT-In 2022 directions, RBI FREE-AI framework, SEBI AI/ML rules, and reports that MeitY will release a consultation paper on a dedicated AI law. Check for the consultation paper's release first and include it if out."},
   {"id": "nbfc-face-db", "status": "pending", "not_before": "2026-12-05", "needs": "Report of the 4 Dec 2026 Delhi HC Division Bench hearing in Dhananjay Bhole v. RBI (W.P.(C) 17468/2026)", "topic": "surveillance", "kicker": "Facial Recognition",
