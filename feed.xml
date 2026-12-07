@@ -7,7 +7,66 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Does India need its own AI law? Five questions the Government is about to ask</title>
+<link>https://custoslaw.github.io/posts/does-india-need-its-own-ai-law-five-questions-the-government.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/does-india-need-its-own-ai-law-five-questions-the-government.html</guid>
+<pubDate>Mon, 07 Dec 2026 09:00:00 +0530</pubDate>
+<category>AI &amp; the Courts</category>
+<description>India has no AI law. It has rules about deepfakes, a data protection law that is still being phased in, cyber security directions and guidelines from sector regulators. Last week we learned…</description>
+<content:encoded><![CDATA[<p>India has no AI law. It has rules about deepfakes, a data protection law that is still being phased in, cyber security directions and guidelines from sector regulators. Last week we learned what the Government may ask next.</p>
+<p>On 5 December 2026, The Indian Express reported that the Ministry of Electronics and Information Technology (MeitY) is reviewing a consultation paper that asks whether India needs a dedicated AI law, or changes to existing laws, and what such a framework should cover. A day later, the Hindustan Times quoted a ministry official saying the paper has been delayed again.</p>
+<p>The paper has not been published. Everything below is based on news reports of what it may contain, not on an official text. But the questions it reportedly asks are the right ones to start thinking about now, because the answers will decide who carries the risk when AI goes wrong in India.</p>
+<p>For a map of the AI rules that already apply in India, see my earlier piece, &quot;India&#x27;s AI rulebook today&quot;: <a href="https://custoslaw.github.io/p/46" rel="noopener">https://custoslaw.github.io/p/46</a></p>
+<h2>Where things stand</h2>
+<p>→ 8 October 2026: IT Minister Ashwini Vaishnaw said a regulation-focused consultation paper on AI, with safety as a priority, would be released within a month.<br>
+→ 25 November: the paper was reported to be in its final stages.<br>
+→ 5 December: The Indian Express reported on the questions it may ask.<br>
+→ 6 December: a ministry official told the Hindustan Times that the paper is being revised because of fast global developments in advanced AI models and encryption, including new research on post-quantum cryptography and AI safety. No new date was given. The official said the framework will set broad principles, with detailed rules left to sector regulators.</p>
+<h2>Question 1: Should foreign AI companies have a representative in India?</h2>
+<p>What is reportedly being considered: overseas AI providers serving Indian users may have to designate a local representative.</p>
+<p>India has done this before. Under Rule 4 of the IT Rules, 2021, large social media platforms must appoint a Chief Compliance Officer, a nodal contact person for law enforcement and a Resident Grievance Officer, all resident in India.</p>
+<p>For: a person in India who can receive notices, respond to users and answer to courts and regulators. Today, an Indian user harmed by a foreign AI tool often has no one to write to.</p>
+<p>Against: it raises the cost of serving India, especially for smaller foreign developers and open-source projects, and a local officer can become a target of pressure in content disputes.</p>
+<p>My view: a contact point for grievances and legal process is reasonable. Personal liability for that representative should be narrow and clearly defined.</p>
+<h2>Question 2: Should regulators get near-real-time access to AI systems?</h2>
+<p>What is reportedly being considered: statutory powers for designated authorities to seek access to AI systems, documentation, operational logs, audit trails and incident data, with safeguards.</p>
+<p>There is a precedent here too. CERT-In&#x27;s 2022 directions already require service providers to keep logs for 180 days within India and provide them when asked.</p>
+<p>For: when an AI system causes harm, such as a fraud, a discriminatory decision or a leak, investigators need records to find out what happened. Without logs, a regulator is left taking the company&#x27;s word for it.</p>
+<p>Against: &quot;real-time access&quot; to systems that process millions of private conversations is a serious privacy question. It also puts trade secrets at risk.</p>
+<p>My view: this is where the Puttaswamy test matters most. Any access power should be written into a statute, limited to a defined purpose, approved by an independent authority, proportionate to the harm being investigated and open to review. Access to incident records and audit trails is very different from a live window into what users are asking a chatbot.</p>
+<h2>Question 3: Should the most powerful models be safety-tested before release?</h2>
+<p>What is reportedly being considered: pre-deployment safety evaluations for certain highly capable &quot;frontier&quot; models, with risk assessments, safety reports and mitigations, possibly independent testing. A blanket licensing regime is reportedly not planned, and evaluations already done abroad may be accepted.</p>
+<p>Abroad, the EU AI Act already requires providers of general-purpose AI models with systemic risk to evaluate their models, including adversarial testing, assess and mitigate risks, report serious incidents and maintain cyber security (Article 55).</p>
+<p>For: the most capable systems carry risks, such as cyber attacks and large-scale misuse, that no single user or court can manage after the fact.</p>
+<p>Against: India hosts few frontier developers. A testing regime needs technical capacity the State is still building, and badly designed rules could keep the newest models out of India or slow Indian labs.</p>
+<p>My view: accepting credible overseas evaluations, combined with a duty to report serious incidents in India, is a practical start. A test is only as good as the people running it, so building testing capacity should come before mandates.</p>
+<h2>Question 4: Should AI data be kept in India?</h2>
+<p>What is reportedly being considered: whether copies of relevant AI data should be stored in, or made available in, India, with different treatment for training data, user-interaction data, inferences about individuals and model weights.</p>
+<p>India&#x27;s approach to cross-border data has varied. The RBI&#x27;s 2018 directive requires payment system data to be stored only in India. The DPDP Act takes a lighter approach: under Section 16, personal data can be transferred abroad except to countries the Government restricts by notification.</p>
+<p>For: Indian authorities can access the data when they need it, and Indian users&#x27; data stays under Indian law.</p>
+<p>Against: storing a copy in India does not by itself make data safer, and duplicating storage adds cost. Forcing model weights to be stored locally may be impractical and could discourage launches in India.</p>
+<p>My view: the reported distinction between kinds of data is sensible. Data about identifiable Indian users is the strongest case for local availability. Model weights are the weakest.</p>
+<h2>Question 5: Who is responsible when AI causes harm?</h2>
+<p>What is reportedly being considered: how responsibility should be divided among model developers, those who build applications on top of them and those who deploy them, whether conditional &quot;safe harbour&quot; protection fits, and when a higher duty of care applies.</p>
+<p>This is the hardest question, and the most important one. Under Section 79 of the IT Act, an intermediary that only hosts or transmits other people&#x27;s content is protected from liability if it follows due diligence. But a generative AI system creates the output itself. Whether a chatbot provider is an &quot;intermediary&quot; for what its model says has never been settled in India.</p>
+<p>Consider a simple example. A bank uses a chatbot built by a start-up on top of a foreign model. The chatbot gives a customer wrong advice about a loan. Who answers to the customer: the bank, the start-up or the model developer? Today, the customer&#x27;s best route is against the bank, under consumer and banking law. A clear allocation of duties would help everyone, including the companies.</p>
+<p>My view: duties should follow control. The deployer who chooses to use AI in a decision about a person should answer to that person first. Developers should be responsible for what they can control: testing, documentation and honest disclosure of limits. Safe harbour should be earned through those duties, not granted automatically.</p>
+<h2>The bigger question: a new law, or better use of existing ones?</h2>
+<p>There is a fair case on both sides.</p>
+<p>For a dedicated law: the IT Act dates from 2000, when today&#x27;s AI was not imagined. Many current obligations sit in rules made by the executive, not in an Act of Parliament. A statute would give clear duties to companies and clear remedies to people.</p>
+<p>Against a dedicated law: AI in a hospital, a bank and a film studio raises very different risks. Sector regulators such as the RBI and SEBI already know their fields. A broad AI statute written in a hurry could age quickly, as the Government&#x27;s own delay suggests.</p>
+<p>The reported approach, broad principles with detailed rules from sector regulators, is a middle path. Its success will depend on two things: whether Parliament, not only rule-making, sets the core principles, and whether people harmed by AI get a real remedy.</p>
+<h2>What you can do now</h2>
+<p>→ If you build or deploy AI: map where you use it, keep logs and documentation, and test for errors and bias. These are likely to be required in some form.<br>
+→ If you are a lawyer or policy professional: read the paper when it is published and respond. Consultations are where the details are decided.<br>
+→ If you are a user: you already have rights under consumer law and, as it comes into force, the DPDP Act. Keep records when an AI system affects a decision about you.</p>
+<h2>My take</h2>
+<p>The delay is frustrating, but there is a reason for caution: rules that are wrong are worse than rules that are late. What matters is that the consultation is genuine, with enough time and published responses, and that the final framework answers the question every user will eventually ask: when an AI system harms me, who do I go to?</p>
+<p>Which of the five questions do you think matters most?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: The Indian Express (5 December 2026), as summarised in secondary reports; Hindustan Times (6 December 2026), as summarised; MediaNama (October 2026); IT Rules, 2021; CERT-In Directions, 2022; RBI payment data directive, 2018; DPDP Act, 2023; EU AI Act.</p>]]></content:encoded>
+</item>
 <item>
 <title>India&#x27;s AI rulebook today: what applies now, and what may come next</title>
 <link>https://custoslaw.github.io/posts/india-s-ai-rulebook-today-what-applies-now-and-what-may-come.html</link>
@@ -870,37 +929,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Should India have a statute on personality rights, or leave it to courts?</p>
 <p>Views are personal; for general information only. This is an interim order; contesting defendants are yet to be heard.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7525426188106915840/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>A cartoon exaggerates. A deepfake convinces. Where does political satire end?</title>
-<link>https://custoslaw.github.io/posts/a-cartoon-exaggerates-a-deepfake-convinces-where-does.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/a-cartoon-exaggerates-a-deepfake-convinces-where-does.html</guid>
-<pubDate>Sat, 07 Nov 2026 09:00:00 +0530</pubDate>
-<category>Deepfakes &amp; Personality Rights</category>
-<description>The Delhi High Court gave an early answer on 6 November in Rekha Gupta v. Aam Aadmi Party &amp; Ors. (Justice Manoj Jain). The Delhi Chief Minister sued over AI-generated videos and images…</description>
-<content:encoded><![CDATA[<p>The Delhi High Court gave an early answer on 6 November in Rekha Gupta v. Aam Aadmi Party &amp; Ors. (Justice Manoj Jain). The Delhi Chief Minister sued over AI-generated videos and images posted from the party&#x27;s verified accounts, allegedly showing her as a liquor vendor serving drinks and as head of a &quot;Ghar Ghar Theka&quot; scheme. The court described the visuals as a &quot;near-perfect imitation.&quot;</p>
-<p>What the court said:<br>
-🔹 Public figures must accept criticism and political humour, and parties remain free to attack government policies<br>
-🔹 But there is a &quot;thin line&quot;: satire &quot;cannot be permitted to create irreparable wound on someone&#x27;s dignity&quot;<br>
-🔹 AI makes realistic fakes easy, but responsibility for making and posting them stays with humans<br>
-🔹 Content that spreads fast on social media risks irreparable harm</p>
-<p>It ordered six URLs taken down immediately and listed the case for 4 December. This is an interim order; the defendants&#x27; case is yet to be heard.</p>
-<p>Why AI changes the satire question: satire works because the audience knows it isn&#x27;t real. A cartoon or mimicry is obviously exaggeration. A realistic AI video can pass as real, and once shared without context, the joke disappears and only the false impression remains.</p>
-<p>The legal frame: Article 19(1)(a) protects satire; Article 19(2) permits restrictions for defamation. Civil suits, criminal defamation (BNS s. 356), the February 2026 IT Rules on labelling synthetic content, and Election Commission advisories on deepfakes all apply.</p>
-<p>My take, a five-question test:<br>
-1️⃣ Would a reasonable viewer know it isn&#x27;t real?<br>
-2️⃣ Is it clearly labelled as AI-generated or parody, on the content itself?<br>
-3️⃣ Does it target a policy, or fabricate conduct by a person?<br>
-4️⃣ Who posted it? An official party account carries more responsibility<br>
-5️⃣ Would it be acceptable as a cartoon? If only the realism makes it hurt, the realism is the problem</p>
-<p>For every party, campaigner and creator (slide 7): label AI content visibly, avoid realistic fabricated acts by real people, aim at policies, and act on takedown requests promptly. If you&#x27;re targeted: save URLs and screenshots, report under the IT Rules, send a legal notice and seek urgent interim relief.</p>
-<p>The same rules apply whichever party is in power.</p>
-<p>📎 Resources:<br>
-• LiveLaw on the order: <a href="https://lnkd.in/dkiGWm2b" rel="noopener">https://lnkd.in/dkiGWm2b</a><br>
-• Bar &amp; Bench: <a href="https://lnkd.in/dqaV-rYd" rel="noopener">https://lnkd.in/dqaV-rYd</a></p>
-<p>Where would you draw the line between AI satire and a deepfake?</p>
-<p>Views are personal; for general information only. This post takes no political side.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7524751934470221824/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
