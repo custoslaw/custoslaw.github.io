@@ -22,7 +22,7 @@
   {"id": "children-online-safety", "status": "pending", "not_before": "2026-12-11", "needs": "Report of the 10 Dec 2026 Supreme Court hearing on children's online safety", "topic": "data", "kicker": "Children's Data",
    "title_idea": "Verifiable parental consent: can it work in India?",
    "brief": "DPDP Act s.9 and the Rules on verifiable parental consent, age-gating, what the Supreme Court did on 10 Dec, and comparisons (UK Age Appropriate Design Code, US COPPA)."},
-  {"id": "delimitation-part-2", "status": "pending", "not_before": "2026-12-07", "needs": "The Rajya Sabha vote on the Constitution (132nd Amendment) Bill and Delimitation (Second) Bill, 2026", "topic": "other", "kicker": "Constitution",
+  {"id": "delimitation-part-2", "status": "published", "key": "48", "published_on": "2026-12-07", "not_before": "2026-12-07", "needs": "The Rajya Sabha vote on the Constitution (132nd Amendment) Bill and Delimitation (Second) Bill, 2026", "topic": "other", "kicker": "Constitution",
    "title_idea": "Delimitation, part 2: the vote and the court challenge ahead",
    "brief": "Rajya Sabha outcome, state ratification under Article 368(2), and how 'one person, one vote' and basic-structure arguments may be argued in court. Strictly even-handed: present both sides, no personal political view. Also update post 42 if useful by linking to this follow-up."},
   {"id": "ani-openai-appeal", "status": "pending", "not_before": "2026-12-14", "needs": "A reported hearing in OpenAI's appeal before the Delhi High Court Division Bench in the ANI copyright case", "topic": "copyright", "kicker": "Copyright & AI",
