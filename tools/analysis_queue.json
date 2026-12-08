@@ -28,7 +28,7 @@
   {"id": "ani-openai-appeal", "status": "pending", "not_before": "2026-12-14", "needs": "A reported hearing in OpenAI's appeal before the Delhi High Court Division Bench in the ANI copyright case", "topic": "copyright", "kicker": "Copyright & AI",
    "title_idea": "Can Indian copyright law reach AI training done abroad?",
    "brief": "OpenAI's territoriality argument, the July 2026 single-judge ruling (fair dealing for research, but Indian law applies because content was accessed from India), and what the appeal hearing did."},
-  {"id": "dpdp-countdown-1", "status": "pending", "not_before": "2026-12-03", "topic": "data", "kicker": "DPDP Countdown",
+  {"id": "dpdp-countdown-1", "status": "published", "key": "49", "published_on": "2026-12-08", "not_before": "2026-12-03", "topic": "data", "kicker": "DPDP Countdown",
    "title_idea": "DPDP countdown to May 2027, part 1: the privacy notice",
    "brief": "First of a monthly series. Section 5 notice requirements and the Rules' notice format, with a practical checklist for businesses. Mention the free DPDP readiness checker in the site's Tools section."},
   {"id": "ai-in-courtrooms", "status": "pending", "not_before": "2026-12-03", "topic": "ai-courts", "kicker": "AI & the Courts",

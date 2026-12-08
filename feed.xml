@@ -7,7 +7,52 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>DPDP countdown to May 2027, part 1: the privacy notice</title>
+<link>https://custoslaw.github.io/posts/dpdp-countdown-to-may-2027-part-1-the-privacy-notice.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/dpdp-countdown-to-may-2027-part-1-the-privacy-notice.html</guid>
+<pubDate>Tue, 08 Dec 2026 09:00:00 +0530</pubDate>
+<category>Data Protection</category>
+<description>India&#x27;s data protection law is arriving in stages. The Digital Personal Data Protection Rules, 2025 were notified on 13 November 2025. The definitions, the Data Protection Board and a few…</description>
+<content:encoded><![CDATA[<p>India&#x27;s data protection law is arriving in stages. The Digital Personal Data Protection Rules, 2025 were notified on 13 November 2025. The definitions, the Data Protection Board and a few other provisions started that day. The consent manager provisions started a year later, on 13 November 2026. The main obligations on businesses, including the duty to give a privacy notice, start 18 months after notification, on 13 May 2027 (some advisers count it as 14 May).</p>
+<p>That leaves about five months. This is the first post in a monthly series that takes one obligation at a time and asks a simple question: what does a business actually have to do? We start with the privacy notice, because almost everything else depends on it. If the notice is wrong, the consent that follows it is open to challenge.</p>
+<p>A note on the date. In January 2026, Business Standard and others reported that MeitY was considering cutting the 18-month window to 12 months, at least for some data fiduciaries. As far as I can find, no notification changing the dates has been issued, and the 13 November 2026 phase began on schedule. Businesses should still watch the Gazette, and should not plan for the last week.</p>
+<h2>What the Act says</h2>
+<p>Section 5 of the Digital Personal Data Protection Act, 2023 deals with notice. In plain terms:</p>
+<p>→ Every request for consent must be accompanied or preceded by a notice. The notice must tell the person (the Act calls them the Data Principal) what personal data will be processed and for what purpose.</p>
+<p>→ It must explain how the person can withdraw consent and use the grievance process (Sections 6(4) and 13).</p>
+<p>→ It must explain how the person can complain to the Data Protection Board.</p>
+<p>→ The person must have the option to read the notice in English or in any of the 22 languages in the Eighth Schedule to the Constitution (Section 5(3)).</p>
+<p>There is also a rule for old customers. Where someone gave consent before the Act&#x27;s commencement, the business must send them a notice &quot;as soon as it is reasonably practicable&quot; (Section 5(2)). It may keep processing their data until they withdraw consent. There is no fixed deadline for these legacy notices, but &quot;reasonably practicable&quot; will not stretch forever once the obligations are in force.</p>
+<p>Notice is tied to consent. Where a business processes data on a &quot;legitimate use&quot; under Section 7 (for example, where a person voluntarily gives data for a specified purpose and has not objected, or to comply with a law or court order), Section 5 does not require a notice in the same way. Many businesses will rely on both consent and legitimate uses, and it helps to map which is which before writing the notice.</p>
+<h2>What the Rules add</h2>
+<p>Rule 3 of the DPDP Rules fills in the detail. The notice must:</p>
+<p>→ Be presented and be understandable on its own, independently of any other information. A privacy notice buried inside general terms and conditions, or one that only makes sense if you also read three other documents, will struggle to meet this.</p>
+<p>→ Give, in clear and plain language, a fair account of the details needed for specific and informed consent. At a minimum, this means an itemised description of the personal data, the specified purpose or purposes, and a specific description of the goods, services or uses that the processing enables.</p>
+<p>→ Give the particular communication link to the business&#x27;s website or app (or both), and describe any other means, by which the person can withdraw consent (with ease comparable to giving it), exercise their rights under the Act, and complain to the Board.</p>
+<p>Two words in Rule 3 deserve attention. &quot;Itemised&quot; means a list of the actual data fields, not a phrase like &quot;information you provide to us&quot;. &quot;Specified&quot; means the purpose is stated clearly at the time of collection, not &quot;and other business purposes&quot;. Notices drafted for Section 43A of the IT Act and the 2011 SPDI Rules were often written broadly. They will need rewriting, not just a new heading.</p>
+<h2>Why it matters</h2>
+<p>The notice is the foundation for consent. Section 6 requires consent to be free, specific, informed, unconditional and unambiguous, and limited to the data needed for the specified purpose. If the notice does not tell people clearly what is collected and why, the consent may not be &quot;informed&quot; or &quot;specific&quot;, and processing based on it may not be lawful.</p>
+<p>The penalties are significant. A breach of a provision not specifically listed in the Schedule to the Act, which would cover a defective notice, can attract a penalty of up to ₹50 crore. The Board must consider factors such as the nature, gravity and duration of the breach, and whether the business took steps to mitigate it, so a careful, documented effort to comply should count for something.</p>
+<h2>A practical checklist for businesses</h2>
+<p>→ Map your data first. List each point where you collect personal data (website forms, apps, call centres, stores, HR onboarding) and, for each, the fields collected and the purpose.</p>
+<p>→ Separate consent from legitimate uses. Decide which processing relies on consent and which on Section 7, and say so honestly.</p>
+<p>→ Write a standalone notice. Keep it apart from terms of service, marketing copy and cookie banners, even if you link them.</p>
+<p>→ Itemise. Name the data fields (name, mobile number, PAN, location, device ID and so on), not categories in the abstract.</p>
+<p>→ State specific purposes, and link each purpose to the service it enables. Drop vague catch-alls.</p>
+<p>→ Make withdrawal as easy as giving consent. If consent takes one tap in the app, withdrawal should not need an email to a postal address.</p>
+<p>→ Give the rights and complaint routes. Include the link or other means to exercise rights, your grievance contact, and how to approach the Data Protection Board.</p>
+<p>→ Prepare language versions. Decide which Eighth Schedule languages your customers actually use, and get proper translations, not machine output nobody has checked.</p>
+<p>→ Plan the legacy notice. Identify existing customers whose consent predates the Act, and plan how and when they will receive a Section 5(2) notice.</p>
+<p>→ Keep records. Version your notices, log when each person saw which version, and keep evidence of consent. Under the Act, the burden of proving that notice was given and consent obtained falls on the business where consent is in dispute (Section 6(10)).</p>
+<p>→ Test it on a real reader. Ask someone outside the legal team to read the notice and explain back what you collect and why.</p>
+<p>If you want a quick sense of where your organisation stands across the wider DPDP framework, the free DPDP readiness checker in the Tools section of this site (custoslaw.github.io/toolkit/dpdp-checker.html) walks through the main obligations. It is a self-assessment aid, not legal advice.</p>
+<h2>My take</h2>
+<p>The privacy notice is often treated as a drafting exercise for the last month before a deadline. Under the DPDP Act, that approach is risky. Rule 3 asks for something most Indian businesses have not done before: an honest, itemised account of what they collect and why. That cannot be written until the business knows the answer, and finding out usually takes longer than drafting. The organisations that start with data mapping now will find the notice the easy part. Those that start with a template will likely find the gaps later, possibly when a complaint reaches the Board.</p>
+<p>Is your organisation&#x27;s current privacy notice something an ordinary customer could read and understand on its own?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Does India need its own AI law? Five questions the Government is about to ask</title>
 <link>https://custoslaw.github.io/posts/does-india-need-its-own-ai-law-five-questions-the-government.html</link>
@@ -910,36 +955,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Should police need a judge&#x27;s warrant before copying your phone?</p>
 <p>Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526143405492645889/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>A farmer&#x27;s land dispute. An order he says he was never heard on. And, allegedly, an AI tool doing the drafting.</title>
-<link>https://custoslaw.github.io/posts/a-farmer-s-land-dispute-an-order-he-says-he-was-never-heard.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/a-farmer-s-land-dispute-an-order-he-says-he-was-never-heard.html</guid>
-<pubDate>Tue, 10 Nov 2026 09:00:00 +0530</pubDate>
-<category>AI &amp; the Courts</category>
-<description>On 3 November, Justice N.V. Shravan Kumar of the Telangana High Court suspended the Jangaon District Collector&#x27;s order of 8 September in a land dispute. The farmer says it was passed ex…</description>
-<content:encoded><![CDATA[<p>On 3 November, Justice N.V. Shravan Kumar of the Telangana High Court suspended the Jangaon District Collector&#x27;s order of 8 September in a land dispute. The farmer says it was passed ex parte, without examining land records, and generated with AI tools; reportedly, staff photographed grievance applications and fed them into AI tools.</p>
-<p>What the court did:<br>
-🔹 Took &quot;serious exception&quot; to relying on AI-generated material without verifying facts<br>
-🔹 Noted that negligence over property rights can have severe consequences for farmers and ordinary citizens<br>
-🔹 Questioned how a Collector could act without hearing the parties, relying only on automation tools<br>
-🔹 Issued notice to the Revenue Principal Secretary, the Collector and the Tahsildar, and asked the Advocate-General what action is proposed against officials</p>
-<p>The next hearing is 18 November. These are allegations the authorities are yet to answer.</p>
-<p>It isn&#x27;t a one-off. In September, the Supreme Court set aside a ₹425 crore customs penalty built on non-existent cases, saying AI &quot;may well serve as training wheels&quot; but not the pilot&#x27;s seat. This month, the Bombay High Court quashed a Mumbai customs order citing two untraceable Supreme Court judgments.</p>
-<p>Why an AI-made order can&#x27;t stand:<br>
-✔ Natural justice: the affected person must be heard<br>
-✔ Application of mind: a power given to the Collector can&#x27;t be handed to a tool<br>
-✔ Reasoned orders: invented facts or cases aren&#x27;t reasons<br>
-✔ Articles 14 and 300A: no arbitrary action, no loss of property except by law</p>
-<p>There&#x27;s a privacy problem too. A grievance application carries names, phone numbers, survey numbers and ID documents. Uploading it to a public AI tool may place citizens&#x27; data on a private company&#x27;s servers. Under the DPDP Act the State can be a data fiduciary, and most of its duties apply from May 2027.</p>
-<p>My take: AI can help draft, but only the officer can decide. Revenue offices need a written AI policy (verify, disclose, sign, and no citizens&#x27; data in public chatbots), and quashing orders isn&#x27;t enough without accountability.</p>
-<p>Received such an order? Slide 7 has a checklist.</p>
-<p>📎 Resources:<br>
-• The News Minute: <a href="https://lnkd.in/d_K8v8Dq" rel="noopener">https://lnkd.in/d_K8v8Dq</a><br>
-• Deccan Chronicle: <a href="https://lnkd.in/dfwPJYC5" rel="noopener">https://lnkd.in/dfwPJYC5</a></p>
-<p>Should government offices be allowed to use AI tools at all for orders that affect citizens&#x27; rights?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7525809742640996353/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
