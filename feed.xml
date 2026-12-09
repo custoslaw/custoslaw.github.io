@@ -7,7 +7,50 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Tue, 08 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>AI in Indian courtrooms: what judges have said so far</title>
+<link>https://custoslaw.github.io/posts/ai-in-indian-courtrooms-what-judges-have-said-so-far.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/ai-in-indian-courtrooms-what-judges-have-said-so-far.html</guid>
+<pubDate>Wed, 09 Dec 2026 09:00:00 +0530</pubDate>
+<category>AI &amp; the Courts</category>
+<description>Two years ago, the question of artificial intelligence in Indian courts was mostly asked at conferences. Today it turns up in orders. Judges have flagged petitions that look…</description>
+<content:encoded><![CDATA[<p>Two years ago, the question of artificial intelligence in Indian courts was mostly asked at conferences. Today it turns up in orders. Judges have flagged petitions that look machine-written, imposed costs for citing judgments that do not exist, allowed an AI tool to help with a heavy arbitration record, and, in one case, had to deal with a trial court order that relied on AI-invented Supreme Court rulings. The Supreme Court has also published draft rules for the whole court system. This piece pulls together what the courts have actually said, and what a sensible AI-use policy for lawyers could look like.</p>
+<h2>The warning from the Kerala High Court</h2>
+<p>In December 2025, Justice M.A. Abdul Hakhim of the Kerala High Court was dealing with a stream of writ petitions asking courts to &quot;de-freeze&quot; bank accounts frozen in cyber-fraud investigations (Blue Star Aluminium &amp; Door House v. Federal Bank Ltd, WP(C) 43123 of 2025). As reported by LiveLaw and Bar &amp; Bench, the judge observed that some of these petitions appeared to be AI-generated and did not contain the basic material facts, and that in several instances the advocates could not answer or explain the Court&#x27;s queries.</p>
+<p>The Court&#x27;s practical response was procedural: it directed that the local police station&#x27;s SHO be made a party in all such de-freezing petitions, so that the Court would hear from someone who actually knew the facts. The message to the Bar was simple. A petition is the lawyer&#x27;s own statement to the Court. If the lawyer cannot explain it, the tool that drafted it will not be in the witness box.</p>
+<p>Kerala had already moved on the judges&#x27; side. In July 2025, the Kerala High Court issued a &quot;Policy Regarding Use of Artificial Intelligence Tools in District Judiciary&quot;. As reported, it bars judicial officers from using AI to arrive at any finding, relief, order or judgment, restricts the use of cloud-based AI tools with case data, permits only approved tools, and requires every AI output, including citations, to be verified by a person.</p>
+<h2>Fake citations: from embarrassment to &quot;misconduct&quot;</h2>
+<p>The most serious episode reached the Supreme Court in early 2026. A junior civil judge in Vijayawada had passed an order in August 2025 that relied on four Supreme Court judgments which, it turned out, do not exist. The Andhra Pradesh High Court accepted that the mistake was made in good faith, reportedly urging &quot;actual intelligence over artificial intelligence&quot;, but upheld the order on its merits.</p>
+<p>On 27 February 2026, a Bench of Justices P.S. Narasimha and Alok Aradhe took a sterner view (Gummadi Usha Rani v. Sure Mallikarjuna Rao, SLP (C) 7575/2026). As reported, the Court said that a decision based on non-existent, fake judgments &quot;is not an error in the decision making&quot;, and that it would be &quot;a misconduct and legal consequence shall follow&quot;. The Court granted a stay, appointed senior advocate Shyam Divan as amicus curiae, and issued notice to the Attorney General, the Solicitor General and the Bar Council of India. The case raises a question that goes beyond one trial court: who carries responsibility when an AI tool invents law, and what consequences should follow.</p>
+<p>High Courts have also started using costs. In January 2026, Justice Milind Sathaye of the Bombay High Court reportedly imposed costs of ₹50,000 on a litigant in a rent dispute whose written submissions relied on a judgment that neither the Court nor its staff could trace, and which bore signs of AI drafting. The Court is reported to have stressed that anyone using such tools, including an advocate, has a great responsibility to cross-verify the references.</p>
+<h2>A cautious &quot;yes&quot;: the Madras arbitration order</h2>
+<p>Not every order has been a warning. In January 2026, the Madras High Court (Justice N. Anand Venkatesh, in an arbitration matter between Gammon and Chennai Metro Rail Corporation) permitted, reportedly for the first time, the use of an AI tool to assist with analysing a large case record. The limits were the point. As reported by Bar &amp; Bench, the Court made clear that the tool would not draw legal inferences, assess credibility, interpret intent or express legal opinions. In other words, AI was allowed to help find things in the record, not to decide what they mean.</p>
+<p>That distinction, between AI as a clerk and AI as a judge, runs through almost every judicial statement so far.</p>
+<h2>The Supreme Court&#x27;s position and the draft regulations</h2>
+<p>On the judicial side, the Supreme Court has been reluctant to issue sweeping directions. In December 2025, a Bench led by Chief Justice Surya Kant, hearing a petition seeking regulation of AI in the justice system, reportedly assured that judges were exercising the utmost caution and that AI would never take over judicial decision-making, but declined to issue directions on the judicial side.</p>
+<p>Instead, the Court has worked administratively. In June 2026, it released draft &quot;Regulations for Use of Artificial Intelligence (AI) in Courts, 2026&quot; for public comment. As reported by LawBeat and others, the draft:<br>
+→ treats AI as assistive only, with human verification before any output is relied on;<br>
+→ requires parties and lawyers who use AI to prepare or file material to disclose that at the time of filing, and allows courts to ask which tool was used and how it was checked;<br>
+→ makes the person filing fully responsible for any false or misleading content, whatever its source;<br>
+→ permits uses such as research, citation checking, summarising, translation, transcription and case management;<br>
+→ prohibits AI from deciding cases, sentencing or bail, risk-scoring litigants or accused persons, assessing witness credibility, and monitoring judges, lawyers or litigants;<br>
+→ proposes AI committees in the Supreme Court and each High Court, audits, and a register of AI tools and incidents.</p>
+<p>As of early December 2026, these regulations are reported to remain in draft, without a commencement notification. Some High Courts, including Gujarat and Punjab &amp; Haryana, are reported to have issued their own instructions limiting AI use by judges and court staff, while many others have no published policy.</p>
+<h2>What a sensible AI-use policy for lawyers could look like</h2>
+<p>There is no Bar Council of India rule on AI yet, but the existing duties already do most of the work. An advocate owes candour to the court and confidentiality to the client, and is answerable for every word filed. Drawing on what the courts have said, a workable policy for a chamber or law firm could include:<br>
+→ Verify every authority against an official or reliable source (the judgment itself, not a summary) before it goes into a filing. No exceptions for &quot;well-known&quot; cases.<br>
+→ Read what you sign. The person who files should be able to explain every fact and every proposition in the document, as the Kerala High Court expected.<br>
+→ Keep client data out of public chatbots. Confidential facts, names and documents should go only into tools whose data handling is understood and contractually controlled, which also matters under the DPDP Act.<br>
+→ Record AI use. A short internal note of which tool was used, for what, and who checked it will make disclosure easy if the Supreme Court&#x27;s draft rule is notified.<br>
+→ Use AI where it is strong (summarising long records, first-draft chronologies, translation checks) and keep it away from where it is weakest (finding case law it cannot show you, and judging credibility).<br>
+→ Train juniors. Many of the problem filings appear to come from young advocates under time pressure; a clear office rule protects them as much as the client.</p>
+<h2>My take</h2>
+<p>The courts have so far drawn a sensible line. AI can help lawyers and judges handle volume, but it cannot be the source of law or the maker of decisions, and the professional who files or signs carries the responsibility. The Supreme Court&#x27;s treatment of fake citations as potential misconduct is the clearest signal yet that &quot;the software did it&quot; will not be accepted as a defence.</p>
+<p>What remains unsettled is consistency. Judges&#x27; rules currently vary from state to state, the Supreme Court&#x27;s regulations are still in draft, and the Bar has no specific rule. Until there is a uniform framework, the safest course for any lawyer is to assume that every court will expect full human verification, and to work as if disclosure were already mandatory.</p>
+<p>Should disclosure of AI use in court filings be mandatory in India, or is the existing duty of verification enough?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>DPDP countdown to May 2027, part 1: the privacy notice</title>
 <link>https://custoslaw.github.io/posts/dpdp-countdown-to-may-2027-part-1-the-privacy-notice.html</link>
@@ -925,36 +968,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Should a privacy law be allowed to limit RTI about public officials?</p>
 <p>Views are personal; for general information only. The case is pending.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526497103830011904/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Your phone holds your chats, photos, bank apps, health records and contacts. Who can unlock it and copy everything, and under what law?</title>
-<link>https://custoslaw.github.io/posts/your-phone-holds-your-chats-photos-bank-apps-health-records.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/your-phone-holds-your-chats-photos-bank-apps-health-records.html</guid>
-<pubDate>Wed, 11 Nov 2026 09:00:00 +0530</pubDate>
-<category>Surveillance &amp; Privacy</category>
-<description>Documents made public by the Internet Freedom Foundation on 10 November show the Home Minister approved a ₹4.98 crore Cellebrite tool for the NIA in January, with a one-time exemption from…</description>
-<content:encoded><![CDATA[<p>Documents made public by the Internet Freedom Foundation on 10 November show the Home Minister approved a ₹4.98 crore Cellebrite tool for the NIA in January, with a one-time exemption from &quot;Make in India&quot; procurement rules. The specification: full extraction from Android phones and iPhones, including encrypted devices, with brute-force passcode attempts.</p>
-<p>It&#x27;s not just the NIA. IFF counts 15 listings naming Cellebrite products in 2026 government tenders, from SFIO and Kerala&#x27;s Home Department to Karnataka Police. Delhi Police has had such tools since at least 2020. (Purchase records show procurement, not confirmed use on anyone.)</p>
-<p>The legal gap:<br>
-🔹 BNSS ss. 105–106 cover search, seizure and video recording, not unlocking or copying a phone<br>
-🔹 IT Act s. 69 needs a written Home Secretary order to decrypt, and has been under challenge in the Supreme Court since 2019<br>
-🔹 BSA s. 63 certifies electronic records for court; it doesn&#x27;t make the extraction lawful<br>
-🔹 DPDP Act s. 17 exempts processing for investigation (from May 2027)<br>
-🔹 Guidelines on seizing digital devices, promised to the Supreme Court in 2023, still haven&#x27;t been placed before it</p>
-<p>Under Puttaswamy, any intrusion on privacy needs a law, a legitimate aim and proportionality. Investigating crime is a legitimate aim. But there&#x27;s no specific law, and full extraction copies far more than any offence needs.</p>
-<p>If your phone is seized (slide 6):<br>
-✔ Get the seizure memo listing the device<br>
-✔ Ask that the hash value be recorded at seizure<br>
-✔ Take legal advice before giving passwords; the law on compelled passwords is unsettled<br>
-✔ Lawyers and journalists: flag privileged and source material in writing<br>
-✔ Apply for return of the device (BNSS s. 497) and deletion of copied data if you&#x27;re not charged</p>
-<p>My take: investigators need these tools, but the rules should come before the purchase orders. A judicial warrant for extraction, scope limited to the offence, a log of every extraction, deletion when no charge is filed, independent audits, and extra protection for lawyers and journalists.</p>
-<p>📎 Resources:<br>
-• MediaNama: <a href="https://lnkd.in/dMHvsfwf" rel="noopener">https://lnkd.in/dMHvsfwf</a><br>
-• Internet Freedom Foundation: <a href="https://lnkd.in/dAmUxMXY" rel="noopener">https://lnkd.in/dAmUxMXY</a></p>
-<p>Should police need a judge&#x27;s warrant before copying your phone?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526143405492645889/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
