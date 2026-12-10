@@ -7,7 +7,50 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Can an AI be an author in India?</title>
+<link>https://custoslaw.github.io/posts/can-an-ai-be-an-author-in-india.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/can-an-ai-be-an-author-in-india.html</guid>
+<pubDate>Thu, 10 Dec 2026 09:00:00 +0530</pubDate>
+<category>Copyright &amp; AI</category>
+<description>An American scientist says his machine painted a picture all by itself, and he wants Indian law to say so. On 26 November 2026, the Delhi High Court issued notice on Dr Stephen Thaler&#x27;s…</description>
+<content:encoded><![CDATA[<p>An American scientist says his machine painted a picture all by itself, and he wants Indian law to say so. On 26 November 2026, the Delhi High Court issued notice on Dr Stephen Thaler&#x27;s challenge to the Copyright Office&#x27;s refusal to name his AI system, DABUS, as the author of an artwork called &quot;A Recent Entrance to Paradise&quot;. The case returns to court in March 2027. It raises a question that matters well beyond one painting: when a machine produces a song, an image or a piece of text, who, if anyone, owns it?</p>
+<h2>The painting and the refusal</h2>
+<p>Dr Thaler is a computer scientist who has spent years testing, in court after court, whether the law will recognise an AI as a creator. His system, DABUS, has been named as an &quot;inventor&quot; on patent applications around the world, and as the &quot;author&quot; of the artwork at the centre of this case.</p>
+<p>According to reports by MediaNama and Trademark Lawyer magazine, Dr Thaler applied to register the artwork in India in May 2022, naming DABUS as its author. The application stayed pending for about four years. In April 2026, the Delhi High Court, as reported by ThePrint, directed the Copyright Office to decide it within a fixed time.</p>
+<p>The Registrar of Copyrights decided on 31 August 2026. The order, as reported, has two halves:</p>
+<p>→ The artwork itself passed the test of originality under Section 13 of the Copyright Act, 1957.<br>
+→ DABUS could not be entered as the author, because it is &quot;not a natural or juristic person recognised in law&quot;. The Office treated Dr Thaler, who built the system and chose what it was trained on, as the person who caused the work to be created.</p>
+<p>The application failed because Dr Thaler would not simply amend it to name himself. He was willing to be named only if DABUS was also acknowledged as the work&#x27;s generator, and the Registrar did not accept that. In effect, the door was left open for a registration in his own name; he declined to walk through it.</p>
+<p>Before the High Court, which has issued notice (Justice Purushaindra Kumar Kaurav, as reported), Dr Thaler argues that DABUS conceived the work on its own and that crediting him merely because he built the machine is a &quot;legal fiction&quot;. The Court has not yet said anything on the merits.</p>
+<h2>What Indian law actually says</h2>
+<p>India is unusual here, because its Copyright Act already mentions computer-generated works. Section 2(d) defines &quot;author&quot; for each kind of work. Clause (vi), added in 1994, says that for a literary, dramatic, musical or artistic work &quot;which is computer-generated&quot;, the author is &quot;the person who causes the work to be created&quot;.</p>
+<p>Read plainly, this does two things at once:</p>
+<p>→ It accepts that a work can be protected even if a computer produced it.<br>
+→ It gives authorship to a person, not to the computer.</p>
+<p>That is exactly the route the Registrar took. The harder question is the one Section 2(d)(vi) does not answer: who is &quot;the person who causes the work to be created&quot; when an AI system is used? It could be the developer who built the model, the company that runs it, or the user who typed the prompt. With a system like DABUS, which is built and operated by the same person, the answer is easy. With a commercial chatbot used by millions, it is not.</p>
+<p>There is a second hurdle. Indian courts require a &quot;modicum of creativity&quot; for a work to be original, a standard the Supreme Court set out in Eastern Book Company v. D.B. Modak (2008). Courts have generally linked creativity to human skill and judgment. If a user types a one-line prompt and the machine does the rest, it is open to argument whether the user has contributed enough to be called an author at all.</p>
+<h2>The RAGHAV episode</h2>
+<p>This is not India&#x27;s first brush with an AI author. In November 2020, the Copyright Office registered &quot;Suryast&quot;, an artwork made by combining a sunset photograph with the style of Van Gogh&#x27;s &quot;The Starry Night&quot;, listing as co-authors Ankit Sahni (a lawyer, who is reportedly also counsel for Dr Thaler in the present case) and an AI tool called RAGHAV.</p>
+<p>The registration drew international attention. As reported by Managing IP, the Copyright Office then issued a notice towards the end of 2021 asking about RAGHAV&#x27;s legal status, citing Sections 2(d)(iii) and 2(d)(vi). Mr Sahni replied that the Act gives the Registrar no power to withdraw a registration once granted. As of a SpicyIP report in December 2023, the work still appeared on the register. In the United States, by contrast, the Copyright Office refused the same work for lack of human authorship. In Canada, where it was also registered, a legal clinic has applied to the Federal Court to have the registration expunged or corrected; that case is still pending.</p>
+<p>The episode showed a weakness in the system: registration in India is largely an administrative step, and an entry on the register is not a court ruling that the law recognises AI authorship. The DABUS case is the first time an Indian court is being asked to decide the point directly.</p>
+<h2>How other countries have answered</h2>
+<p>The United States has drawn the firmest line. In Thaler v. Perlmutter, the Court of Appeals for the D.C. Circuit held in 2025 that the Copyright Act requires a work to be authored in the first instance by a human being. It added that this rule is satisfied if the author is the human who created, operated or used the AI, not the machine itself. On 2 March 2026, the US Supreme Court declined to hear Dr Thaler&#x27;s appeal. The US Copyright Office&#x27;s guidance also says that prompts alone usually do not make a person the author of the output, though human selection, arrangement and editing can be protected.</p>
+<p>The United Kingdom has a rule very similar to India&#x27;s. Section 9(3) of the Copyright, Designs and Patents Act 1988 makes the author of a computer-generated work &quot;the person by whom the arrangements necessary for the creation of the work are undertaken&quot;. The UK government&#x27;s recent consultation on copyright and AI asked whether this protection should be kept, changed or removed, which shows that even the countries that wrote such rules are unsure they still fit. On the patent side, the UK Supreme Court held in 2023, in Thaler&#x27;s DABUS patent case, that an inventor must be a natural person.</p>
+<p>India&#x27;s own patent question is also before the Delhi High Court: as reported by Bar &amp; Bench in July 2026, the Court sought the Patent Office&#x27;s response to Dr Thaler&#x27;s plea that DABUS can be named as an inventor.</p>
+<h2>Why this matters to ordinary people</h2>
+<p>Most people will never paint with DABUS, but many already use AI tools for logos, music, marketing copy and reels. The answer to the authorship question decides practical things:</p>
+<p>→ Whether you can stop someone from copying an image you made with an AI tool.<br>
+→ Whether a business can safely use AI-made content as its brand or product.<br>
+→ Whether the AI company could claim rights in what its users create (most tools deal with this in their terms of use, which are worth reading).<br>
+→ How long protection lasts, since the term for most works runs from the author&#x27;s death, which makes little sense for a machine.</p>
+<h2>My take</h2>
+<p>On the law as it stands, the Registrar&#x27;s reasoning is difficult to fault. The Copyright Act gives rights to authors who can own, license and enforce them, and every one of those acts needs a legal person. Section 2(d)(vi) already answers the DABUS question in Parliament&#x27;s words: a computer-generated work belongs to the person who causes it to be created. Recognising the machine itself as an author would be a policy choice, and policy choices of that size are better made by Parliament than by stretching a definition.</p>
+<p>The more useful question for the High Court, and eventually for the legislature, is the one the DABUS case touches only lightly: how much human contribution is enough? A clear standard, one that protects real human creative choices made with AI tools while not granting monopolies over output produced at the press of a button, would serve creators, businesses and the public far better than a debate about whether software can be an author.</p>
+<p>If you create something with an AI tool, who do you think should own it: you, the company behind the tool, or no one?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>AI in Indian courtrooms: what judges have said so far</title>
 <link>https://custoslaw.github.io/posts/ai-in-indian-courtrooms-what-judges-have-said-so-far.html</link>
@@ -939,35 +982,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Is your organisation on track for May 2027?</p>
 <p>Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526911672662425600/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Can a privacy law quietly weaken the Right to Information? The Supreme Court hears that question again on 17 November.</title>
-<link>https://custoslaw.github.io/posts/can-a-privacy-law-quietly-weaken-the-right-to-information.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/can-a-privacy-law-quietly-weaken-the-right-to-information.html</guid>
-<pubDate>Thu, 12 Nov 2026 09:00:00 +0530</pubDate>
-<category>Data Protection</category>
-<description>Last month I wrote about the news publishers&#x27; challenge to the DPDP Act. But the larger case, Venkatesh Nayak v. Union of India, goes well beyond journalism. RTI activist Venkatesh Nayak…</description>
-<content:encoded><![CDATA[<p>Last month I wrote about the news publishers&#x27; challenge to the DPDP Act. But the larger case, Venkatesh Nayak v. Union of India, goes well beyond journalism. RTI activist Venkatesh Nayak, NCPRI, The Reporters&#x27; Collective and Nitin Sethi filed in February. The Court issued notice, refused an interim stay and referred the matter to a larger bench. The publishers&#x27; plea (DNPA) joined in October.</p>
-<p>The central challenge is s. 44(3), which rewrote RTI s. 8(1)(j):<br>
-🔹 Before: personal information was exempt only if unrelated to public activity or an unwarranted invasion of privacy, and could be disclosed if a larger public interest justified it<br>
-🔹 After: &quot;information which relates to personal information&quot; is exempt, full stop<br>
-🔹 The clause&#x27;s own public-interest test is gone, and so is the proviso that what can&#x27;t be denied to Parliament can&#x27;t be denied to a citizen</p>
-<p>Why RTI users worry: officials&#x27; assets and qualifications, welfare beneficiary lists used in social audits, contractor payments and recruitment records can all now be refused as &quot;personal information&quot;.</p>
-<p>Five more provisions are under challenge:<br>
-1️⃣ s. 17: wide exemptions for State agencies<br>
-2️⃣ s. 36 with Rule 23(2): the Centre can demand data from any fiduciary, and the person may not be told<br>
-3️⃣ s. 18 with Rule 17: Board members chosen by an executive-led committee<br>
-4️⃣ s. 33(1): penalties for a &quot;significant&quot; breach, a term the Act doesn&#x27;t define<br>
-5️⃣ No journalism exemption (the publishers&#x27; plea)</p>
-<p>Both sides have a case. Petitioners call it a &quot;sledgehammer&quot; where a &quot;chisel&quot; was needed, relying on Subhash Chandra Agarwal (2019). Defenders point to Puttaswamy, to RTI misuse in private disputes, and to s. 8(2), which still allows disclosure where public interest outweighs harm. The CJI said &quot;some ironing out of the creases&quot; might be needed.</p>
-<p>My take: privacy and transparency aren&#x27;t opposites. Restore a public-interest test inside s. 8(1)(j), at least for public functionaries, and bring back the Parliament proviso. Put independent oversight on s. 36 demands, and make the Board truly independent.</p>
-<p>What to watch on 17 November: the Union&#x27;s reply, whether a larger bench is constituted, and a timeline before May 2027, when most of the Act&#x27;s duties begin.</p>
-<p>📎 Resources:<br>
-• Supreme Court Observer case page: <a href="https://lnkd.in/drmvGmED" rel="noopener">https://lnkd.in/drmvGmED</a><br>
-• LiveLaw on the larger-bench reference: <a href="https://lnkd.in/djWAy6eH" rel="noopener">https://lnkd.in/djWAy6eH</a></p>
-<p>Should a privacy law be allowed to limit RTI about public officials?</p>
-<p>Views are personal; for general information only. The case is pending.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526497103830011904/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>

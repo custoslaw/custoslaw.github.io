@@ -23,7 +23,7 @@ TOPIC = {
     "6": "ai-courts", "50": "ai-courts", "21": "ai-courts", "22": "ai-courts", "25": "ai-courts", "28": "ai-courts", "35": "ai-courts", "36": "ai-courts",
     "7": "deepfakes", "8": "deepfakes", "13": "deepfakes", "27": "deepfakes", "33": "deepfakes",
     "9": "platforms", "16": "platforms", "44": "platforms", "18": "platforms", "19": "platforms", "37": "platforms",
-    "23": "copyright", "30": "copyright", "31": "copyright", "34": "copyright",
+    "51": "copyright", "23": "copyright", "30": "copyright", "31": "copyright", "34": "copyright",
     "1": "other", "10": "other", "12": "other", "17": "other", "24": "other", "26": "other", "38": "other", "40": "other", "42": "other", "48": "other",
 }
 TOPIC_LABEL = {
@@ -36,7 +36,7 @@ TOPIC_LABEL = {
     "other": "Tech Law",
 }
 KICKER = {
-    "50": "AI & the Courts", "49": "DPDP Countdown", "48": "Constitution", "46": "AI Regulation", "47": "AI Law", "45": "Cyber Fraud", "38": "Constitution Day", "40": "Weekly Roundup", "41": "Facial Recognition", "42": "Constitution", "43": "Neurorights", "44": "Mental Sovereignty", "39": "Criminal Law", "1": "Weekly Roundup", "10": "Legal Practice", "12": "Gaming Law", "17": "Cyber Fraud",
+    "51": "Copyright & AI", "50": "AI & the Courts", "49": "DPDP Countdown", "48": "Constitution", "46": "AI Regulation", "47": "AI Law", "45": "Cyber Fraud", "38": "Constitution Day", "40": "Weekly Roundup", "41": "Facial Recognition", "42": "Constitution", "43": "Neurorights", "44": "Mental Sovereignty", "39": "Criminal Law", "1": "Weekly Roundup", "10": "Legal Practice", "12": "Gaming Law", "17": "Cyber Fraud",
     "24": "Cybersecurity", "26": "Child Safety Online",
 }
 TOPIC_PAGE = {

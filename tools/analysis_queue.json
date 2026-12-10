@@ -34,7 +34,7 @@
   {"id": "ai-in-courtrooms", "status": "published", "key": "50", "published_on": "2026-12-09", "not_before": "2026-12-03", "topic": "ai-courts", "kicker": "AI & the Courts",
    "title_idea": "AI in Indian courtrooms: what judges have said so far",
    "brief": "Kerala HC caution on AI-drafted petitions, Madras HC permitting limited AI use in arbitration, Supreme Court and High Court AI policies, fake-citation incidents; what a sensible AI-use policy for lawyers could look like."},
-  {"id": "ai-author", "status": "pending", "not_before": "2026-12-03", "topic": "copyright", "kicker": "Copyright & AI",
+  {"id": "ai-author", "status": "published", "key": "51", "published_on": "2026-12-10", "not_before": "2026-12-03", "topic": "copyright", "kicker": "Copyright & AI",
    "title_idea": "Can an AI be an author in India?",
    "brief": "Thaler/DABUS appeal before the Delhi HC (notice issued; hearing March 2027), Copyright Act s.2(d)(vi), the 2020 RAGHAV registration episode, and comparisons with the US and UK."},
   {"id": "lawyer-ai-confidentiality", "status": "pending", "not_before": "2026-12-03", "topic": "ai-courts", "kicker": "Legal Ethics",

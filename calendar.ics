@@ -6,18 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Tech-law hearings (Custos)
 X-WR-TIMEZONE:Asia/Kolkata
 BEGIN:VEVENT
-UID:dpdp-rti-20261209@custoslaw.github.io
-DTSTAMP:20261209T090955Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:Supreme Court: DPDP Act and RTI amendment challenge
-DESCRIPTION:Hearing dates change\; check the court cause list. https://custoslaw.github.io/cases/dpdp-rti.html
-URL:https://custoslaw.github.io/cases/dpdp-rti.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:child-safety-20261210@custoslaw.github.io
-DTSTAMP:20261209T090955Z
+DTSTAMP:20261210T091009Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Supreme Court: children's online safety directions
@@ -27,7 +17,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:livelaw-rule-4-4-20270118@custoslaw.github.io
-DTSTAMP:20261209T090955Z
+DTSTAMP:20261210T091009Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Delhi HC: LiveLaw's challenge to automated blocking (Rule 4(4)\, IT Rules)
@@ -37,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dpb-20270513@custoslaw.github.io
-DTSTAMP:20261209T090955Z
+DTSTAMP:20261210T091009Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
 SUMMARY:Most DPDP Act duties take effect
