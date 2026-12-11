@@ -7,7 +7,53 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Thu, 10 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Client files in a chatbot: confidentiality and a lawyer&#x27;s duty</title>
+<link>https://custoslaw.github.io/posts/client-files-in-a-chatbot-confidentiality-and-a-lawyer-s.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/client-files-in-a-chatbot-confidentiality-and-a-lawyer-s.html</guid>
+<pubDate>Fri, 11 Dec 2026 09:00:00 +0530</pubDate>
+<category>AI &amp; the Courts</category>
+<description>It takes a few seconds. A junior advocate has a 40-page agreement to summarise before a conference, so she pastes it into a free AI chatbot and asks for the key risks. The summary is good.…</description>
+<content:encoded><![CDATA[<p>It takes a few seconds. A junior advocate has a 40-page agreement to summarise before a conference, so she pastes it into a free AI chatbot and asks for the key risks. The summary is good. But the agreement belonged to a client, it named the other side, and it contained bank details and a draft settlement figure. Where did all of that just go, and did she breach a duty by sending it there?</p>
+<p>Indian law has no rule written specifically for this situation yet. But it does have old, firm rules on client confidentiality, and a data protection law that is about to bite. Read together, they give a fairly clear answer.</p>
+<h2>The privilege: Section 132 of the Sakshya Adhiniyam</h2>
+<p>Section 132 of the Bharatiya Sakshya Adhiniyam, 2023, which carries forward Section 126 of the old Evidence Act, says that an advocate shall not, without the client&#x27;s express consent, disclose any communication made to them in the course of their professional work, the contents of documents they came to know of in that work, or the advice they gave. The duty continues even after the engagement ends. Section 132(3) extends it to the advocate&#x27;s clerks and employees, and Section 134 protects the client&#x27;s own confidential communications with a legal adviser.</p>
+<p>The Supreme Court underlined how seriously it takes this in In Re: Summoning Advocates who give legal opinion or represent parties during investigation (31 October 2025, Bench of Chief Justice B.R. Gavai and Justices K. Vinod Chandran and N.V. Anjaria). The Court said that Section 132 obligates &quot;absolute confidentiality&quot; on the part of the advocate, and held that investigators cannot summon a lawyer merely for advising or representing a client, except within the narrow exceptions in Section 132. As reported, it also laid down safeguards for an advocate&#x27;s digital devices, so that other clients&#x27; confidential material is not exposed.</p>
+<p>Two points matter for AI:</p>
+<p>→ Section 132 is a duty not to disclose. Uploading a client&#x27;s documents to an outside service that may store, read or reuse them is, at the very least, a step towards disclosure without consent.<br>
+→ The privilege protects communications between client and lawyer. It was never designed to cover a conversation with a third party&#x27;s software.</p>
+<h2>The professional rules</h2>
+<p>The Bar Council of India&#x27;s Standards of Professional Conduct reinforce this. Rule 17 says an advocate shall not, directly or indirectly, commit a breach of the obligations imposed by the evidence law&#x27;s professional communications section. Rule 24 says an advocate shall not do anything whereby they abuse or take advantage of the confidence reposed in them by the client.</p>
+<p>What the Bar Council has not done is issue any rule or advisory on generative AI. Commentators tracking the field (LawSikho in June 2026, The Cyber Blog India in August 2026 and Lawgix in December 2026) all report that there is still no BCI guidance on AI use by advocates. As noted in my earlier piece on AI in Indian courtrooms, the Supreme Court in July 2026 reportedly asked the Bar Council to frame principles on AI use, but no rules have been published so far. Until they are, the general duties above are the standard.</p>
+<h2>A warning from New York</h2>
+<p>The clearest judicial statement so far comes from the United States. In United States v. Heppner, decided on 13 February 2026, Judge Jed Rakoff of the federal court in Manhattan held that a defendant&#x27;s conversations with a public AI chatbot (Anthropic&#x27;s Claude) about his own case were not protected by attorney-client privilege. As summarised by the law firm Orrick, the reasons were:</p>
+<p>→ The chatbot is not a lawyer, so no privileged relationship existed.<br>
+→ The consumer privacy policy allowed the provider to collect, use and in some cases disclose what users typed, so there was no reasonable expectation of confidentiality.<br>
+→ Putting a lawyer&#x27;s advice into a public AI tool was treated as disclosure to a third party, which risks waiving the privilege over that advice.<br>
+→ The defendant used the tool on his own, not at his lawyers&#x27; direction, so work-product protection did not apply either.</p>
+<p>Heppner is not binding in India, and it concerned a client rather than a lawyer. But the logic travels easily. An Indian court asked whether privilege survives a trip through a consumer chatbot would look at the same things: who could see the data, on what terms, and at whose direction the tool was used. Commentators have pointed out that enterprise AI services with contractual confidentiality terms may be treated differently, but that has not yet been tested in court.</p>
+<h2>The DPDP Act: lawyers as data fiduciaries</h2>
+<p>The Digital Personal Data Protection Act, 2023 adds a second layer, with its main obligations due to take effect on 13 May 2027. A law firm or advocate that decides why and how a client&#x27;s personal data is processed is a Data Fiduciary. Case files are full of personal data: names, addresses, phone numbers, medical records, bank statements, and details of opponents and witnesses who never agreed to anything.</p>
+<p>Section 17(1)(a) gives a significant exemption where processing is &quot;necessary for enforcing any legal right or claim&quot;. Most litigation work will fall within it, and the exemption switches off much of the Act, including the consent and notice requirements. But it expressly keeps two duties alive:</p>
+<p>→ Section 8(1): the fiduciary remains responsible for compliance &quot;in respect of any processing undertaken by it or on its behalf by a Data Processor&quot;. An AI vendor processing client files for a lawyer is, in substance, a Data Processor.<br>
+→ Section 8(5): the fiduciary must protect personal data in its possession or control, including data handled by a processor, &quot;by taking reasonable security safeguards to prevent personal data breach&quot;. The Act allows a penalty of up to ₹250 crore for failing to do so.</p>
+<p>Advisory and transactional work, such as due diligence, contract review or compliance opinions, may not always be &quot;necessary for enforcing&quot; a legal right or claim. Where the exemption does not apply, the rest of the Act applies too, including Section 8(2), which allows a fiduciary to engage a Data Processor only under a valid contract. A free chatbot account opened with a personal email address is not that contract.</p>
+<h2>What sensible practice looks like</h2>
+<p>None of this means lawyers must avoid AI. It means AI should be treated like any other outside service that handles client material, the way a careful lawyer already treats a typist, a translator or a cloud storage provider. A reasonable approach:</p>
+<p>→ Know the terms. Before using a tool, read whether inputs are stored, for how long, who can access them, and whether they are used to train models. Business and enterprise plans often offer better terms than free consumer accounts.<br>
+→ Prefer tools under contract. Where client personal data is involved, use services with a written agreement covering confidentiality, security, data location and deletion.<br>
+→ Strip before you paste. Remove names, account numbers, addresses and other identifiers when the task does not need them. Most drafting and summarising does not.<br>
+→ Never paste privileged advice into a public tool. Heppner shows how quickly that can be treated as disclosure.<br>
+→ Tell the client. Where a matter involves sensitive material, explain how AI tools will be used and take the client&#x27;s consent. Section 132 itself speaks of the client&#x27;s &quot;express consent&quot;.<br>
+→ Keep a firm-wide policy. Juniors and staff use these tools too, and Section 132(3) extends the duty to clerks and employees.<br>
+→ Plan for breaches. From May 2027, a breach involving client personal data will have to be reported to the Data Protection Board and to the affected individuals under Section 8(6).</p>
+<h2>My take</h2>
+<p>The duty of confidentiality is older than the Evidence Act, and it does not change because the tool is new. The question an advocate should ask is the same one they would ask about any outsider: would I hand this file to this person, on these terms, without asking my client? With a free consumer chatbot that keeps and may reuse what it is given, the honest answer will often be no. With a properly contracted tool, careful redaction and an informed client, the answer can be yes.</p>
+<p>What would help most now is clarity from the Bar Council of India: short, practical guidance on confidentiality, client consent and vendor contracts, rather than a ban. Lawyers are already using these tools, and clear standards would protect clients better than silence.</p>
+<p>If you were a client, would you want your lawyer to ask your permission before running your case papers through an AI tool?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Can an AI be an author in India?</title>
 <link>https://custoslaw.github.io/posts/can-an-ai-be-an-author-in-india.html</link>
@@ -950,38 +996,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>What safeguard would you want first?</p>
 <p>Views are personal; for general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7527242206110445568/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>One year ago today, India notified its data protection rules. Today, the next phase begins. But there&#x27;s still no one in charge.</title>
-<link>https://custoslaw.github.io/posts/one-year-ago-today-india-notified-its-data-protection-rules.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/one-year-ago-today-india-notified-its-data-protection-rules.html</guid>
-<pubDate>Fri, 13 Nov 2026 09:00:00 +0530</pubDate>
-<category>Data Protection</category>
-<description>The DPDP Rules were notified on 13 November 2025. That day, the Data Protection Board was established in law, with four Members besides a Chairperson. A year later, as of early November…</description>
-<content:encoded><![CDATA[<p>The DPDP Rules were notified on 13 November 2025. That day, the Data Protection Board was established in law, with four Members besides a Chairperson. A year later, as of early November, none of those posts had been filled.</p>
-<p>What starts today: consent manager registration (s. 6(9) and Rule 4). Consent managers are registered platforms through which you give, manage and withdraw consent across many businesses. To register, a company must be incorporated in India, have a net worth of at least ₹2 crore and run an independently certified platform. Applications go to the Board, which has no members to decide them.</p>
-<p>The gap is already showing:<br>
-🔹 In April, the Madhya Pradesh High Court sent a petitioner to the Board, to be decided within 15 days. There was no one to decide it<br>
-🔹 On 7 October, the Kerala High Court recorded that the Board wasn&#x27;t functional and expected it to be working within eight weeks, roughly by 2 December<br>
-🔹 The Board&#x27;s selection process is itself under challenge in the Supreme Court, listed on 17 November</p>
-<p>What starts on 13 May 2027 (slide 5):<br>
-✔ Security safeguards: penalty up to ₹250 crore<br>
-✔ Breach notice to the Board and users: up to ₹200 crore<br>
-✔ Children&#x27;s data and parental consent: up to ₹200 crore<br>
-✔ Significant data fiduciary duties: up to ₹150 crore<br>
-✔ Notice, consent, erasure and user rights: up to ₹50 crore</p>
-<p>MeitY floated shortening some timelines, but nothing has been notified. In law, 13 May 2027 stands.</p>
-<p>My take: a law without a regulator is a law on hold. No approvals, no standards, and very little time to build capacity before complaints start arriving in May. The government should appoint independent members now, through a published process.</p>
-<p>For businesses, six months to go (slide 7):<br>
-1️⃣ Now to February: map your data, flag children&#x27;s data, add processing clauses to vendor contracts, and draft clear notices<br>
-2️⃣ March to May: make consent easy to withdraw, put in encryption, access controls and logs, and set up a 72-hour breach playbook and a grievance contact</p>
-<p>The duties apply from May 2027 whether or not the regulator is ready.</p>
-<p>📎 Resources:<br>
-• PPC Land on the empty Board: <a href="https://lnkd.in/dBY9-U4b" rel="noopener">https://lnkd.in/dBY9-U4b</a><br>
-• What starts on 13 November: <a href="https://lnkd.in/dBVt8_YR" rel="noopener">https://lnkd.in/dBVt8_YR</a></p>
-<p>Is your organisation on track for May 2027?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7526911672662425600/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>

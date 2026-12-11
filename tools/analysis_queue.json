@@ -37,7 +37,7 @@
   {"id": "ai-author", "status": "published", "key": "51", "published_on": "2026-12-10", "not_before": "2026-12-03", "topic": "copyright", "kicker": "Copyright & AI",
    "title_idea": "Can an AI be an author in India?",
    "brief": "Thaler/DABUS appeal before the Delhi HC (notice issued; hearing March 2027), Copyright Act s.2(d)(vi), the 2020 RAGHAV registration episode, and comparisons with the US and UK."},
-  {"id": "lawyer-ai-confidentiality", "status": "pending", "not_before": "2026-12-03", "topic": "ai-courts", "kicker": "Legal Ethics",
+  {"id": "lawyer-ai-confidentiality", "status": "published", "key": "52", "published_on": "2026-12-11", "not_before": "2026-12-03", "topic": "ai-courts", "kicker": "Legal Ethics",
    "title_idea": "Client files in a chatbot: confidentiality and a lawyer's duty",
    "brief": "Section 132 BSA (professional communications), Bar Council of India Rules on confidentiality, DPDP obligations when client data is processed by AI vendors, and practical safeguards."},
   {"id": "state-data-fiduciary", "status": "pending", "not_before": "2026-12-03", "topic": "data", "kicker": "Government Data",
