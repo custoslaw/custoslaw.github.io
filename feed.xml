@@ -111,6 +111,51 @@
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7539601011468922880/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 <item>
+<title>Can Indian copyright law reach AI training done abroad?</title>
+<link>https://custoslaw.github.io/posts/can-indian-copyright-law-reach-ai-training-done-abroad.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/can-indian-copyright-law-reach-ai-training-done-abroad.html</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 +0530</pubDate>
+<category>Copyright &amp; AI</category>
+<description>An AI company copies Indian news articles, sends them to servers in the United States and trains its model there. Has anything happened that an Indian court can judge under Indian law? In…</description>
+<content:encoded><![CDATA[<p>An AI company copies Indian news articles, sends them to servers in the United States and trains its model there. Has anything happened that an Indian court can judge under Indian law? In July 2026, the Delhi High Court said, on a first look, that it has. OpenAI now wants that part of the ruling overturned. On 8 December 2026, a Division Bench formally took OpenAI&#x27;s objections on record in ANI&#x27;s appeal and listed the case for 15 March 2027. This piece explains the argument, and why it matters beyond one news agency.</p>
+<h2>The case so far</h2>
+<p>ANI, the news agency, sued OpenAI in the Delhi High Court in 2024 (CS(COMM) 1028/2024). It says its news reports were copied without permission to train the models behind ChatGPT. OpenAI denies infringement.</p>
+<p>On 24 July 2026, Justice Amit Bansal refused ANI&#x27;s request for an interim injunction, which is a temporary order while the case is being decided. That ruling did two separate things:</p>
+<p>→ On fair dealing, OpenAI won. The judge held, prima facie (on a first look), that storing ANI&#x27;s works for training is covered by Section 52(1)(a) of the Copyright Act, 1957, which allows fair dealing for &quot;private or personal use, including research&quot;.<br>
+→ On territory, OpenAI lost. The judge did not accept that the training was beyond the reach of an Indian court because it took place abroad.</p>
+<p>ANI appealed against the first part. OpenAI has now challenged the second. The judge also said that his observations were only for deciding the interim application and will not affect the final outcome of the suit.</p>
+<h2>OpenAI&#x27;s argument: the law stops at the border</h2>
+<p>Copyright is territorial. The Indian Act &quot;extends to the whole of India&quot;, in the words of Section 1(2), and no further. Before the single judge, OpenAI argued that the training took place outside India, on data stored on servers outside India, and that the Act &quot;was not intended to have extra-territorial jurisdiction&quot;.</p>
+<p>Its challenge in the appeal, first reported by Reuters on 30 November, makes the same point. As quoted in those reports, OpenAI says the training claim &quot;admittedly concerns acts occurring entirely outside the territory of India&quot;. It is also reported to argue that merely accessing content does not infringe copyright. I have relied on press reports here, since the filing itself is not something I have been able to read.</p>
+<p>This is a serious argument, and it had support in court. One of the two court-appointed experts (amici curiae), Prof. Arul George Scaria, submitted that accessing data from India would not by itself bring the alleged infringement under the Indian Act. The other, Adarsh Ramanujan, took the opposite view: the training process involves accessing data in India and transmitting it out of India.</p>
+<h2>What the single judge said</h2>
+<p>The judge dealt with two questions that are easy to mix up.</p>
+<p>The first is whether the Delhi High Court can hear the case at all. He held that it can, under Section 20 of the Code of Civil Procedure and Section 62(2) of the Copyright Act. Section 62(2) lets a copyright owner sue where it carries on business, and ANI is based in Delhi. OpenAI also offers its services to users across India.</p>
+<p>The second is whether applying the Indian Act to training means stretching it beyond India. Here the judge accepted OpenAI&#x27;s starting point, that the Act has no force outside the country. But he refused to look only at the last step. Storing ANI&#x27;s works on US servers, he said, is &quot;a terminal step in the chain of events&quot; that begins with accessing them from India. The Act does not require a court &quot;to sever the chain of events and examine only the last step&quot;. Otherwise, infringers could escape Indian law by shifting the final link to servers abroad.</p>
+<p>He drew on Neetu Singh v. Telegram (2022), where the Delhi High Court held that Telegram&#x27;s choice to keep its servers in Singapore did not leave Indian copyright owners without a remedy.</p>
+<p>He was also careful about how far he went. His conclusion was that it cannot be said &quot;at this stage&quot; that the training claim involves applying Indian law outside India. That keeps the door open. It is not a final ruling that Indian law governs whatever happens on a server in another country.</p>
+<h2>What happened on 8 December</h2>
+<p>The hearing before Justices Vivek Chaudhary and Nisha Sahay Saxena was short and procedural, but it set the shape of the appeal (FAO(OS) (COMM) 237/2026). The order does the following:</p>
+<p>→ It condones a 28-day delay in filing OpenAI&#x27;s cross-objections and a 30-day delay in its reply. ANI did not oppose this. Cross-objections let a party that won overall challenge the findings that went against it, without filing a separate appeal.<br>
+→ It leaves all intervention applications, and the objections to them, to be taken up when the appeal is heard. Lawyers for the intervenors will get a chance to address the Court then.<br>
+→ It lists the appeal for 15 March 2027.</p>
+<p>The Court said nothing on who is right about territory or about fair dealing. Those waiting to be heard include the Digital News Publishers Association, the Broadband India Forum, and the music companies T-Series, Sony, Universal and Warner. The music companies argue that training commercial AI models cannot be treated as private research.</p>
+<h2>How other countries are answering</h2>
+<p>Three recent rulings show how unsettled this is.</p>
+<p>→ Canada, Federal Court: on 24 November 2026, in Clare v. Meta Platforms, the Court struck out a claim by four authors over the training of Meta&#x27;s Llama models, for lack of jurisdiction. The servers and the staff involved were outside Canada, and the Court said Canada&#x27;s Act does not apply to infringement &quot;occurring solely outside of Canada&quot;. An appeal was possible when this was reported.<br>
+→ Canada, Ontario: on 13 November 2026, the Court of Appeal for Ontario let news publishers continue their case against OpenAI, finding a real and substantial connection with Ontario. It did not decide whether Canadian copyright law covers training abroad. It treated that as a question for a different stage of the case.<br>
+→ United Kingdom: in Getty Images v. Stability AI, Getty dropped its main training claim during the trial in 2025, because there was no evidence that the training took place in the UK. On 10 December 2026, the Court of Appeal rejected its remaining copyright argument, that the AI model itself is an &quot;infringing copy&quot;.</p>
+<p>The lesson is that a court&#x27;s power to hear a case and the reach of its copyright law are different things. A claimant can win on the first and still lose on the second.</p>
+<h2>Why it matters in India</h2>
+<p>If OpenAI succeeds on this point, the fair dealing debate could matter much less for models trained abroad. Indian owners might have to sue in the country where the training happened, under that country&#x27;s law, or focus on what the chatbot produces for users in India. AI companies that train in India would face Indian copyright law, while those that train elsewhere might not.</p>
+<p>If ANI&#x27;s side of the argument prevails, foreign developers could be answerable in India whenever they collect Indian content from here. Their concern is a practical one: the same training run could then be judged under the laws of many countries at once, with different answers in each.</p>
+<h2>My take</h2>
+<p>Both sides have a fair point. Territorial limits are a real feature of copyright law, not a technicality, and the single judge accepted that. Equally, a rule that looks only at where the server sits would let the choice of data centre decide whose law applies.</p>
+<p>The question I would watch is a factual one: what exactly was copied in India? If copies were made or transmitted here, even briefly, there is an act on Indian soil for the Act to address. If everything, including the copying, happened abroad, the claim becomes harder, as the Canadian and British cases show. That may need evidence at trial, which is a good reason for caution at the interim stage. In the longer run, Parliament is better placed than the courts to say clearly when training abroad on Indian works should count.</p>
+<p>If an AI model is trained abroad on Indian content and then sold in India, which country&#x27;s copyright law should apply?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
+<item>
 <title>Client files in a chatbot: confidentiality and a lawyer&#x27;s duty</title>
 <link>https://custoslaw.github.io/posts/client-files-in-a-chatbot-confidentiality-and-a-lawyer-s.html</link>
 <guid isPermaLink="true">https://custoslaw.github.io/posts/client-files-in-a-chatbot-confidentiality-and-a-lawyer-s.html</guid>
@@ -994,36 +1039,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Which approach should India take: fair dealing, an opt-out exception, or licensing?</p>
 <p>Views are personal; for general information only. The AG opinion is non-binding and the other matters are pending.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528032040869457920/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>&quot;Right to privacy in a public place? What kind of PILs are being filed?&quot;</title>
-<link>https://custoslaw.github.io/posts/right-to-privacy-in-a-public-place-what-kind-of-pils-are.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/right-to-privacy-in-a-public-place-what-kind-of-pils-are.html</guid>
-<pubDate>Sun, 15 Nov 2026 09:00:00 +0530</pubDate>
-<category>Surveillance &amp; Privacy</category>
-<description>That was the Centre&#x27;s response in the Supreme Court on 3 November. Justice Joymalya Bagchi answered with a question of his own: &quot;When I am standing in a public place, what&#x27;s my reasonable…</description>
-<content:encoded><![CDATA[<p>That was the Centre&#x27;s response in the Supreme Court on 3 November. Justice Joymalya Bagchi answered with a question of his own: &quot;When I am standing in a public place, what&#x27;s my reasonable expectation?&quot;</p>
-<p>The case: SFLC.in has challenged facial recognition at protest sites, including the 10 October Jantar Mantar protest. It points to Delhi Police&#x27;s DP-Drishti and Ikshana vans, which allegedly run AI facial recognition on live CCTV feeds. A bench of CJI Surya Kant and Justices Bagchi and V. Mohana issued notice. A similar plea by MP A.A. Rahim on July&#x27;s protests is pending.</p>
-<p>Why the numbers worry (as cited in the petition):<br>
-🔹 Police reportedly claimed to identify 2,873 people at July&#x27;s Jantar Mantar protests<br>
-🔹 Of 205 &quot;matches&quot; examined, 25 were already in jail when flagged as present<br>
-🔹 An RTI reply reportedly confirms no privacy impact assessment was done<br>
-🔹 Organisers&#x27; addresses, phone numbers and social media accounts were allegedly collected</p>
-<p>The Centre argued that CCTV prevents untoward incidents and protects women&#x27;s safety. The bench called that &quot;very simplistic&quot; and drew the key line: seeing a face is different from what is later done with the data.</p>
-<p>Why public doesn&#x27;t mean unprotected:<br>
-1️⃣ Puttaswamy (2017) attached privacy to the person, not the place<br>
-2️⃣ Being seen isn&#x27;t being identified. Technology turns a face in a crowd into a name in a database<br>
-3️⃣ Aggregation matters: the US Supreme Court (Carpenter, 2018) required a warrant for records tracking a person&#x27;s movements, even in public<br>
-4️⃣ Article 19 protects peaceful assembly, and fear of being logged chills it</p>
-<p>The gap: no law authorises facial recognition at protests. The Criminal Procedure (Identification) Act, 2022 covers biometrics of convicts and arrested persons, not people who simply attend a protest. Phone tapping got safeguards in PUCL (1997); face scanning has none. Telangana&#x27;s own challenge, S.Q. Masood&#x27;s PIL, has been pending since notice in 2022.</p>
-<p>My take: a statute first. No face matching at peaceful protests without a specific threat and written authorisation. Delete non-matches within days, audit accuracy, and require independent oversight. All six safeguards are on slide 7.</p>
-<p>A crowd is not a suspect list.</p>
-<p>📎 Resources:<br>
-• LiveLaw: <a href="https://lnkd.in/dm5h7ACP" rel="noopener">https://lnkd.in/dm5h7ACP</a><br>
-• LawChakra: <a href="https://lnkd.in/dJpDSkfn" rel="noopener">https://lnkd.in/dJpDSkfn</a></p>
-<p>Do you think standing in a crowd should mean giving up your privacy?</p>
-<p>Views are personal; for general information only. The case is at the notice stage.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7527620837013659648/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>

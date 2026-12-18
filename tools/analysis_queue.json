@@ -25,7 +25,7 @@
   {"id": "delimitation-part-2", "status": "published", "key": "48", "published_on": "2026-12-07", "not_before": "2026-12-07", "needs": "The Rajya Sabha vote on the Constitution (132nd Amendment) Bill and Delimitation (Second) Bill, 2026", "topic": "other", "kicker": "Constitution",
    "title_idea": "Delimitation, part 2: the vote and the court challenge ahead",
    "brief": "Rajya Sabha outcome, state ratification under Article 368(2), and how 'one person, one vote' and basic-structure arguments may be argued in court. Strictly even-handed: present both sides, no personal political view. Also update post 42 if useful by linking to this follow-up."},
-  {"id": "ani-openai-appeal", "status": "pending", "not_before": "2026-12-14", "needs": "A reported hearing in OpenAI's appeal before the Delhi High Court Division Bench in the ANI copyright case", "topic": "copyright", "kicker": "Copyright & AI",
+  {"id": "ani-openai-appeal", "status": "published", "key": "55", "published_on": "2026-12-18", "not_before": "2026-12-14", "needs": "A reported hearing in OpenAI's appeal before the Delhi High Court Division Bench in the ANI copyright case", "topic": "copyright", "kicker": "Copyright & AI",
    "title_idea": "Can Indian copyright law reach AI training done abroad?",
    "brief": "OpenAI's territoriality argument, the July 2026 single-judge ruling (fair dealing for research, but Indian law applies because content was accessed from India), and what the appeal hearing did."},
   {"id": "dpdp-countdown-1", "status": "published", "key": "49", "published_on": "2026-12-08", "not_before": "2026-12-03", "topic": "data", "kicker": "DPDP Countdown",
