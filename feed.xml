@@ -7,7 +7,58 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>When the State builds an AI stack: UP&#x27;s Family ID and the limits of exemption</title>
+<link>https://custoslaw.github.io/posts/when-the-state-builds-an-ai-stack-up-s-family-id-and-the.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/when-the-state-builds-an-ai-stack-up-s-family-id-and-the.html</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 +0530</pubDate>
+<category>Data Protection</category>
+<description>Imagine every department of a State government drawing on one shared artificial intelligence platform: the police, the revenue courts, the stamp and registration office, schools, health…</description>
+<content:encoded><![CDATA[<p>Imagine every department of a State government drawing on one shared artificial intelligence platform: the police, the revenue courts, the stamp and registration office, schools, health workers, municipal grievance cells. Now imagine that the data underneath is joined up using a single household number given to almost every family in the State. That is, broadly, what Uttar Pradesh has put out to tender. It raises a question Indian law has not fully answered: when the State itself becomes the biggest processor of personal data, what keeps it within limits?</p>
+<h2>What Uttar Pradesh has proposed</h2>
+<p>On 29 October 2026, the Centre for e-Governance, Uttar Pradesh, published a request for proposals of about 178 pages on behalf of the UP AI Mission, according to reports by ThePrint, Elets eGov and the Internet Freedom Foundation (IFF). The State Cabinet had approved the Mission on 9 October 2026. Bids were to close on 7 December 2026, and the contract is for 36 months (12 to build, 24 to run), extendable by two more years. ThePrint and IFF report a budget provision of Rs 225 crore for the Mission in 2026-27.</p>
+<p>The reported design has several layers:<br>
+→ Government cloud, and a registry of self-hosted, open-weight AI models.<br>
+→ AI agents and an integration gateway connecting department systems.<br>
+→ A data exchange called &quot;UP AI Data Setu&quot;, with a central &quot;lakehouse&quot;. Departments may keep data with themselves, move it to the centre, or do a mix of both.<br>
+→ Twelve first-phase uses, reportedly including a police data and knowledge assistant, social media monitoring for urban grievances, a revenue court case assistant, risk scoring in stamps and registration, a teacher assistant, an ASHA worker assistant and drafting tools for RTI replies and Assembly questions.</p>
+<p>There are safeguards on paper. ThePrint reports that government data, logs and backups must stay in India, that commercial &quot;frontier&quot; models may be used only in a coding sandbox with synthetic data, and that AI providers must offer zero data retention and no training on government content. IFF reports that the police assistant may not determine guilt, recommend arrest or surveillance, or produce individual risk scores.</p>
+<h2>The Family ID as the linking key</h2>
+<p>The part that has drawn the most attention is a single clause. As quoted by IFF, the platform must &quot;use Family ID as the linking key in the data layer, wherever applicable&quot;.</p>
+<p>The Family ID, under the State&#x27;s &quot;Ek Parivar Ek Pahchan&quot; scheme, is a 12-digit household identifier. For families with ration cards, the ration card number serves as the ID. Figures cited from the State&#x27;s 2026-27 budget put coverage at about 4 crore families and over 15 crore people, and IFF reports that close to a hundred Central and State schemes are linked to it.</p>
+<p>What is the legal basis for the Family ID? IFF points to a Government Order of July 2022 and a gazette notification of October 2022, and says it found no State law for the AI Mission, the AI stack or the Family ID. That point matters more than it may seem.</p>
+<h2>The concerns raised</h2>
+<p>IFF, in a detailed analysis published on 18 November 2026, and other commentators have raised several concerns:<br>
+→ No statute. The project rests on executive orders and a tender document, not on a law passed by the legislature.<br>
+→ Unclear linkage. The tender does not say which datasets may be joined through the Family ID, who approves a new linkage, or whether a family can see and correct what is linked to them.<br>
+→ Oversight. The tender reportedly requires no data protection impact assessment and names no independent body to check how the system is used.<br>
+→ Profiling and function creep. A social media monitoring tool and a police assistant able to search FIRs and complaints, built on shared components, could later be put to uses beyond those first described.<br>
+→ Exclusion. Errors in a household database can cut people off from rations and benefits, and IFF cites experience from other States where large numbers were wrongly removed.</p>
+<p>According to ThePrint, the Centre for e-Governance and the UP AI Mission did not respond to its questions. The State&#x27;s position, as reflected in the tender itself, is that the platform will make services faster and more consistent, with guardrails on data location, model use and police functions. A fair reading is that the tender does contain real safeguards; the debate is about whether contract terms are enough without a law behind them.</p>
+<h2>What the DPDP Act says about the State</h2>
+<p>The Digital Personal Data Protection Act, 2023 applies to government bodies as data fiduciaries. Most of its main duties come into force in May 2027, so a platform built in 2027 will be designed in the shadow of the Act. But the Act gives the State several openings:</p>
+<p>→ Section 7(b) lets the State and its instrumentalities process personal data without fresh consent to provide a subsidy, benefit, service, certificate, licence or permit, where the person has earlier consented to such processing or the data is in notified government databases, subject to standards the Central Government lays down.<br>
+→ Section 17(1)(c) exempts processing &quot;in the interests of prevention, detection, investigation or prosecution of any offence&quot; from most duties and from the person&#x27;s rights. A police assistant would likely be argued to fall here.<br>
+→ Section 17(2)(a) lets the Central Government, by notification, exempt any instrumentality of the State from the Act altogether on grounds such as sovereignty, security of the State and public order.<br>
+→ Section 17(4) removes, for processing by the State, the duty to erase data once its purpose is served and the person&#x27;s right to erasure, and in some cases the right to correction.<br>
+→ Impact assessments under Section 10 apply only to bodies notified as Significant Data Fiduciaries.</p>
+<p>Three points follow. First, a State government cannot exempt itself: the broad Section 17(2)(a) exemption is a Central Government power, exercised by notification. Second, an exemption under the DPDP Act only switches off the Act&#x27;s duties. It does not switch off the Constitution. Third, the exemptions in Section 17 are themselves under challenge before the Supreme Court in the pending petitions against the DPDP Act, so their final shape is not settled.</p>
+<h2>The Puttaswamy test</h2>
+<p>In K.S. Puttaswamy v. Union of India (2017), nine judges of the Supreme Court held that privacy is a fundamental right. Any State intrusion must satisfy, at the least:<br>
+→ Legality: there must be a law.<br>
+→ Legitimate aim: the State must pursue a proper public purpose.<br>
+→ Proportionality: the intrusion must be suitable, necessary and balanced against the harm.<br>
+→ Procedural safeguards against abuse, a point stressed in the opinions in that case and in the 2018 Aadhaar judgment.</p>
+<p>In the Aadhaar judgment, the Court upheld the scheme largely because it rested on a statute, the Aadhaar Act, 2016, with limits on purpose and use, and it struck down or read down parts that went too far, including use by private companies under Section 57.</p>
+<p>Measured against this, the first requirement is the hardest for the UP project. An executive order can support a welfare scheme. It is less clear that it can support linking a household&#x27;s data across police, revenue, education and health systems and running AI over it. The usual answer is that &quot;law&quot; in the Puttaswamy sense means enacted law, not a tender or an office memorandum. The State may argue that each department already has its own legal powers and that the platform only makes those powers more efficient. That argument is stronger for welfare delivery than for police search or social media monitoring.</p>
+<p>Necessity and proportionality raise their own questions. Is a single linking key needed for each use, or would department-by-department access do? Is there a way for a family to know what has been joined and to correct errors? Who audits the agents and their autonomy after go-live? A tender can answer some of this by contract, but a contract binds the vendor, not the State.</p>
+<h2>My take</h2>
+<p>The aim here is legitimate, and better use of the State&#x27;s own data can help people get benefits faster and with fewer errors. Uttar Pradesh&#x27;s tender also contains limits that many such projects lack. But the scale, a single household key across nearly every department, is exactly the kind of power that Puttaswamy said needs a law, clear purposes and independent checks. The DPDP Act&#x27;s exemptions do not fill that gap; they only make the constitutional questions more important.</p>
+<p>The simplest fix is also the most durable: a short State law that defines what the Family ID can be used for, which linkages are allowed and who approves them, how people can see and correct their records, and who audits the system. That would protect citizens and give the project firmer legal footing.</p>
+<p>Should a State need a law passed by its legislature before it links your family&#x27;s data across departments, or is an executive order with good contract terms enough?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Client files in a chatbot: confidentiality and a lawyer&#x27;s duty</title>
 <link>https://custoslaw.github.io/posts/client-files-in-a-chatbot-confidentiality-and-a-lawyer-s.html</link>
@@ -960,42 +1011,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Which of these matters most to you? Links to sources are in the comments.</p>
 <p>For general information only.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7527254826368544768/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Hyderabad Police now has an AI that maps &quot;criminal networks&quot;. Which law tells it where to stop?</title>
-<link>https://custoslaw.github.io/posts/hyderabad-police-now-has-an-ai-that-maps-criminal-networks.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/hyderabad-police-now-has-an-ai-that-maps-criminal-networks.html</guid>
-<pubDate>Sat, 14 Nov 2026 09:00:00 +0530</pubDate>
-<category>Surveillance &amp; Privacy</category>
-<description>On 12 November, Commissioner V.C. Sajjanar launched Dooradrishti, an AI platform built in-house by Hyderabad City Police. It compiles profiles of accused persons, analyses their activities…</description>
-<content:encoded><![CDATA[<p>On 12 November, Commissioner V.C. Sajjanar launched Dooradrishti, an AI platform built in-house by Hyderabad City Police. It compiles profiles of accused persons, analyses their activities and identifies links between individuals and criminal networks, using police databases and data from other departments. The stated aim: faster evidence, faster charge sheets, and a shift &quot;from reactive to proactive policing&quot;.</p>
-<p>Organised crime and cyber fraud do run through networks, so the aim is legitimate. But five questions haven&#x27;t been answered publicly:<br>
-1️⃣ Does it include people never convicted, or acquitted?<br>
-2️⃣ How does it make links, and how are false links caught?<br>
-3️⃣ Does it reach beyond criminal records, to movements or activity?<br>
-4️⃣ Who can access it, for how long, and is it audited?<br>
-5️⃣ Must officers verify its findings before acting?</p>
-<p>The legal frame:<br>
-🔹 Puttaswamy: State intrusion on privacy needs a law, a legitimate aim, proportionality and safeguards<br>
-🔹 DPDP Act s. 17: processing to prevent, detect or investigate offences is largely exempt (from May 2027)<br>
-🔹 Malak Singh (1981): police surveillance registers must be limited to people reasonably suspected<br>
-🔹 Criminal Procedure (Identification) Act, 2022: records of people never convicted must be destroyed on release, discharge or acquittal</p>
-<p>And Telangana has been here before. In 2022, the High Court issued notice in S.Q. Masood&#x27;s PIL, India&#x27;s first court challenge to police facial recognition without a law.</p>
-<p>The risk with network mapping is guilt by link: a relative, neighbour or client flagged by association, old FIRs and acquittals that never leave the system, and no way to know or correct your profile. Being linked to someone isn&#x27;t evidence of a crime.</p>
-<p>My take: six safeguards before scale (slide 7):<br>
-✔ A published legal basis and SOP<br>
-✔ Scope limited to charge-sheeted and convicted persons, for specific cases<br>
-✔ Human verification: AI output is a lead, never evidence on its own<br>
-✔ Deletion for the acquitted and discharged<br>
-✔ Logs and independent audits of every search<br>
-✔ A right to know and correct one&#x27;s profile, with an annual transparency report</p>
-<p>Hyderabad can lead on AI policing. It should also lead on the rules.</p>
-<p>📎 Resources:<br>
-• MediaNama: <a href="https://lnkd.in/d-icHntj" rel="noopener">https://lnkd.in/d-icHntj</a><br>
-• NewsMeter: <a href="https://lnkd.in/dZfXF2UC" rel="noopener">https://lnkd.in/dZfXF2UC</a></p>
-<p>What safeguard would you want first?</p>
-<p>Views are personal; for general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7527242206110445568/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
