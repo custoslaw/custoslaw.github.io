@@ -60,6 +60,56 @@
 <p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
 </item>
 <item>
+<title>Can a court make you give a voice sample?</title>
+<link>https://custoslaw.github.io/posts/can-a-court-make-you-give-a-voice-sample.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/can-a-court-make-you-give-a-voice-sample.html</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 +0530</pubDate>
+<category>Surveillance &amp; Privacy</category>
+<description>Yes, says the Rajasthan High Court. And the reason why tells us a lot about the harder question still waiting in the Delhi High Court: can a court make you give your phone&#x27;s password?</description>
+<content:encoded><![CDATA[<p>Yes, says the Rajasthan High Court. And the reason why tells us a lot about the harder question still waiting in the Delhi High Court: can a court make you give your phone&#x27;s password?</p>
+<h2>What happened</h2>
+<p>The case is Gaurav Gupta v. Central Bureau of Investigation, decided by Justice Anil Kumar Upman and reported on 17 December 2026.</p>
+<p>The CBI was investigating the petitioners under the Prevention of Corruption Act, 1988. It had recordings of conversations and wanted voice samples from the accused to compare with them. The Special Judge for CBI cases allowed its application.</p>
+<p>The accused challenged the order. Their argument was narrow: Section 349 of the Bharatiya Nagarik Suraksha Sanhita (BNSS) gives the power to order voice samples to a Judicial Magistrate of the first class, so a Special Judge cannot use it.</p>
+<p>The High Court disagreed. As reported, it held that a Special Judge is a court of original criminal jurisdiction, and that the word &quot;Magistrate&quot; in Section 349 cannot be read apart from the jurisdiction the special law gives. It relied on the Supreme Court&#x27;s decision in A.R. Antulay v. Ramdas Sriniwas Nayak, which looks at the nature of the jurisdiction conferred rather than procedural labels. With no express bar, the Special Judge could use the power. The petitions were dismissed.</p>
+<p>The full judgment is not freely available, so this summary relies on LiveLaw&#x27;s report.</p>
+<h2>How we got here</h2>
+<p>For years, Indian law had a gap. Section 311A of the old Code of Criminal Procedure, added in 2005, allowed a Magistrate to order specimen signatures and handwriting. It said nothing about voice.</p>
+<p>In Ritesh Sinha v. State of Uttar Pradesh (2019), a three-judge Bench of the Supreme Court filled that gap. It held that until Parliament acted, a Magistrate could order a person to give a voice sample for an investigation.</p>
+<p>Parliament acted in the BNSS. Section 349 now expressly covers specimen signatures, finger impressions, handwriting and voice samples. It applies to &quot;any person, including an accused&quot;. The order is normally made only if the person was arrested at some point in the investigation, but the Magistrate can, for reasons recorded in writing, order a sample without arrest.</p>
+<p>The Rajasthan decision answers a narrower question: which judge can use that power in a special law case.</p>
+<h2>Why a voice sample is not self-incrimination</h2>
+<p>Article 20(3) of the Constitution says that no person accused of an offence shall be compelled to be a witness against himself.</p>
+<p>In State of Bombay v. Kathi Kalu Oghad (1961), an eleven-judge Bench drew the line that still governs. Being a &quot;witness&quot; means conveying personal knowledge about the facts of the case. Giving fingerprints, a handwriting sample or a signature does not convey any knowledge; it only provides material for comparison.</p>
+<p>A voice sample fits the same logic. The accused usually reads out a text chosen by the investigator. The words are not theirs. What is being collected is the sound of their voice, a physical characteristic, like a fingerprint. Ritesh Sinha also held that the right to privacy must yield to such a direction, because it is not absolute and the order serves a lawful purpose.</p>
+<p>Compare this with Selvi v. State of Karnataka (2010), where the Supreme Court held that forced narco-analysis, polygraph and brain-mapping tests violate Articles 20(3) and 21. Those tests try to extract what is in a person&#x27;s mind. A voice sample does not.</p>
+<h2>The harder case: passwords</h2>
+<p>This is where the voice-sample cases help with a question that is still open.</p>
+<p>In Virendra Khanna v. State of Karnataka (2021), the Karnataka High Court held that giving a password or biometrics to unlock a phone is not testimonial compulsion. On 20 November 2026, in Prashant Chaubey v. State (NCT of Delhi), the Supreme Court declined to decide the point and left it to the Delhi High Court, where the bail matter is pending.</p>
+<p>Apply the Kathi Kalu Oghad test:<br>
+→ A fingerprint or face used to unlock a phone exists in the body. It looks like a voice sample: physical, not knowledge.<br>
+→ A password or pattern exists only in memory. To give it, the accused must disclose something they know. That looks more like testimony.</p>
+<p>So the logic that allows voice samples does not automatically extend to passwords. That is the line the Delhi High Court now has to draw.</p>
+<h2>Three questions the judgment does not answer</h2>
+<p>1. How long is the sample kept, and who can use it? Neither Section 349 nor the judgment, as reported, says how long a voice sample may be stored, who may access it, or when it must be deleted. The DPDP Act will not help much: it exempts processing for the prevention, detection and investigation of offences.</p>
+<p>2. What if the sample is misused? A few seconds of clear audio is enough for today&#x27;s tools to clone a voice. A voice sample in a case file is sensitive biometric data, and it should be protected like one.</p>
+<p>3. How reliable is the comparison? Voice comparison is forensic opinion, not certainty. And the recordings it is compared against are now open to a new challenge: was the audio itself genuine, or AI-generated? Courts will need to look closely at how recordings were made and kept, including the certificate the Bharatiya Sakshya Adhiniyam requires for electronic records.</p>
+<h2>What this means in practice</h2>
+<p>For the accused:<br>
+→ An order to give a voice sample is unlikely to be set aside on Article 20(3) grounds after Kathi Kalu Oghad and Ritesh Sinha.<br>
+→ Challenges now focus on procedure: who passed the order, whether the conditions of Section 349 were met and whether reasons were recorded.<br>
+→ Ask how the sample will be taken, stored and compared, and insist that the process be recorded.</p>
+<p>For investigators and courts:<br>
+→ Record reasons, especially when ordering a sample from someone who has not been arrested.<br>
+→ Keep a clear chain of custody for both the sample and the recordings.<br>
+→ Treat voice samples as sensitive data, with limited access and deletion after the case.</p>
+<h2>My take</h2>
+<p>The Rajasthan High Court&#x27;s reading is sensible. A special court trying corruption cases should not have to send the parties to a Magistrate just to record a voice sample.</p>
+<p>But the law has moved faster on collecting samples than on protecting them. Parliament gave the power in Section 349 without saying what happens to the sample afterwards. In the age of voice cloning, that silence is a gap worth closing.</p>
+<p>Should the law set a time limit for keeping voice samples and other biometric material collected during investigations?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: Gaurav Gupta v. CBI (Rajasthan High Court), as reported by LiveLaw on 17 December 2026; Section 349, BNSS, 2023; Ritesh Sinha v. State of U.P. (2019); State of Bombay v. Kathi Kalu Oghad (1961); Selvi v. State of Karnataka (2010); Virendra Khanna v. State of Karnataka (Karnataka HC, 2021); Prashant Chaubey v. State (NCT of Delhi) (SC, 20 November 2026).</p>]]></content:encoded>
+</item>
+<item>
 <title>Client files in a chatbot: confidentiality and a lawyer&#x27;s duty</title>
 <link>https://custoslaw.github.io/posts/client-files-in-a-chatbot-confidentiality-and-a-lawyer-s.html</link>
 <guid isPermaLink="true">https://custoslaw.github.io/posts/client-files-in-a-chatbot-confidentiality-and-a-lawyer-s.html</guid>
@@ -973,44 +1023,6 @@ In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held trainin
 <p>Do you think standing in a crowd should mean giving up your privacy?</p>
 <p>Views are personal; for general information only. The case is at the notice stage.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7527620837013659648/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>This week in AI, tech and law (8–14 November), in one place.</title>
-<link>https://custoslaw.github.io/posts/this-week-in-ai-tech-and-law-8-14-november-in-one-place.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/this-week-in-ai-tech-and-law-8-14-november-in-one-place.html</guid>
-<pubDate>Sat, 14 Nov 2026 09:00:00 +0530</pubDate>
-<category>Tech Law</category>
-<description>⚖️ In the courts</description>
-<content:encoded><![CDATA[<p>⚖️ In the courts<br>
-• Madras HC orders a DVAC FIR and account freezes over &quot;AI-generated&quot; books bought for Tamil Nadu&#x27;s public libraries<br>
-• AAP&#x27;s deepfake posts on CM Rekha Gupta, ordered removed on 6 November, were still live on X four days later<br>
-• Supreme Court (order of 29 October, reported this week): banks should compensate digital-arrest victims where they fail in due diligence<br>
-• Delhi HC asks the Centre why a political cartoonist&#x27;s Instagram account was withheld in India</p>
-<p>🔍 Policing and surveillance<br>
-• The Home Minister approved a ₹4.98 crore Cellebrite phone-cracking tool for the NIA, with a &quot;Make in India&quot; waiver<br>
-• Reuters: DoT blocked 129 betting sites on forged Rajasthan and Allahabad High Court orders; police are probing<br>
-• Hyderabad Police launch &quot;Dooradrishti&quot;, an AI tool that profiles accused persons and maps criminal networks</p>
-<p>🔐 Data protection<br>
-• Consent manager registration under the DPDP Rules opens on 13 November, but the Data Protection Board still has no members<br>
-• MeitY questions Pronto and other home-services platforms over in-home footage used to train robots<br>
-• NCPCR plans draft social media guidelines for children, to be finalised in 2027 (report)</p>
-<p>📱 Platforms and consumers<br>
-• CCPA fines Ola ₹10 lakh: advance tips are a &quot;pre-service toll&quot; and a dark pattern<br>
-• The Centre steps back from a &quot;kill switch&quot; for long calls, favouring WhatsApp&#x27;s warnings-first plan against scams<br>
-• The government is likely to push indigenous AI models in critical sectors (report)</p>
-<p>🌍 Around the world<br>
-• EU proposes the Digital Fairness Act: bans on manipulative design and stealth influencer ads, fines up to 6% of turnover<br>
-• Japan flags privacy risks in AI and ad practices at Google, Meta, TikTok and LINE Yahoo</p>
-<p>📅 Dates to watch<br>
-17 Nov: Supreme Court hears the DPDP Act and RTI challenges<br>
-18 Nov: Telangana HC on the Jangaon Collector&#x27;s AI-drafted order<br>
-23 Nov: Supreme Court on digital-arrest scams<br>
-30 Nov: RBI&#x27;s KYC directions due<br>
-13 May 2027: most DPDP duties begin</p>
-<p>The thread this week: powers over our phones, data and feeds are growing faster than the rules. Courts are filling the gaps one case at a time.</p>
-<p>Which of these matters most to you? Links to sources are in the comments.</p>
-<p>For general information only.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7527254826368544768/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
