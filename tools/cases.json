@@ -13,18 +13,18 @@
   "cases": [
     {
       "id": "nbfc-facial-recognition",
-      "status": "pending",
+      "status": "decided",
       "name": "AI facial-recognition cameras in NBFC stores",
       "parties": "Dhananjay Bhole v. Reserve Bank of India",
       "court": "Delhi High Court",
       "topic": "surveillance",
       "issue": "Whether NBFCs may use AI-enabled cameras in their stores to identify customers and non-customers by matching faces against Aadhaar-sourced data, and whether the RBI should bar them from taking facial biometrics without express and informed consent.",
-      "stands": "On 27 November 2026 Justice Jasmeet Singh issued notice and, by an interim order, barred the three NBFCs from collecting or using facial-recognition camera data for any purpose other than KYC and from sharing it with any other entity, including group companies. The Court declined to extend this to all customers; the challenge to the privacy policy and the directions sought against the RBI are left to the main petition.",
-      "next": "2026-12-04",
-      "next_note": "Division Bench-1, further orders",
-      "posts": ["the-camera-in-the-loan-store-knows-your-face"],
+      "stands": "On 27 November 2026 Justice Jasmeet Singh issued notice and, by an interim order, barred the three NBFCs from collecting or using facial-recognition camera data for any purpose other than KYC and from sharing it with any other entity, including group companies. The Court declined to extend this to all customers; the challenge to the privacy policy and the directions sought against the RBI were left to the Division Bench. On 4 December 2026 the Division Bench (Acting CJ Sambre and Sanjay Sharma J) recorded the RBI's statement that the petitioner's representation is under active consideration and will be decided within four weeks, expressed reservations about a writ against the private respondents, and disposed of the petition with liberty to return if a fresh cause arises (as reported).",
+      "decided": "2026-12-04",
+      "posts": ["the-camera-in-the-loan-store-knows-your-face", "follow-up-the-nbfc-face-recognition-case-leaves-court-and"],
       "sources": [
-        ["SCC Online", "https://www.scconline.com/blog/post/2026/11/30/delhi-high-court-ai-facial-recognition-nbfcs-privacy-kyc/"]
+        ["SCC Online", "https://www.scconline.com/blog/post/2026/11/30/delhi-high-court-ai-facial-recognition-nbfcs-privacy-kyc/"],
+        ["Tech Policy Law", "https://www.techpolicylaw.org/updates/india-delhi-high-court-disposes-of-store-facial-recognition-petition-after-rbi-s"]
       ]
     },
     {

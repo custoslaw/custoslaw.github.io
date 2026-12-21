@@ -7,7 +7,60 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Follow-up: the NBFC face-recognition case leaves court and goes to the RBI</title>
+<link>https://custoslaw.github.io/posts/follow-up-the-nbfc-face-recognition-case-leaves-court-and.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/follow-up-the-nbfc-face-recognition-case-leaves-court-and.html</guid>
+<pubDate>Mon, 21 Dec 2026 09:00:00 +0530</pubDate>
+<category>Surveillance &amp; Privacy</category>
+<description>Three weeks ago I wrote about a petition in the Delhi High Court against AI cameras in lenders&#x27; stores that allegedly recognise visitors&#x27; faces and match them against Aadhaar-linked data…</description>
+<content:encoded><![CDATA[<p>Three weeks ago I wrote about a petition in the Delhi High Court against AI cameras in lenders&#x27; stores that allegedly recognise visitors&#x27; faces and match them against Aadhaar-linked data (custoslaw.github.io/p/41). A single judge had stopped three NBFCs from using that data for anything except KYC, but only for the petitioner. The larger questions went to a Division Bench on 4 December 2026. The Bench did not decide them. It sent the matter to the Reserve Bank of India and closed the case. This piece explains what happened, and what it means for everyone else who walks into such a store.</p>
+<h2>Where we left off</h2>
+<p>The case is Dhananjay Bhole v. Reserve Bank of India (W.P.(C) 17468 of 2026). The petitioner alleged that AI-enabled cameras in the stores of three non-banking financial companies (NBFCs) profile customers and non-customers alike, by matching facial features against Aadhaar-sourced data, and that a privacy policy of 2 November 2026 bundled consent for facial recognition with authentication and marketing permissions. These are allegations; no court has yet found them to be true.</p>
+<p>On 27 November 2026, Justice Jasmeet Singh issued notice and passed an interim order. Until further orders, the NBFCs were not to collect or use facial-recognition data of the petitioner for any purpose other than KYC, or share it with any other entity, including group companies. The Court said it could not pass a similar order for all customers. Two prayers were left for the Division Bench because they were in the nature of public interest:</p>
+<p>→ a challenge to the privacy policy itself; and<br>
+→ a direction to the RBI to stop NBFCs from taking facial biometrics without express and informed consent.</p>
+<h2>What the Division Bench did on 4 December</h2>
+<p>According to a report of the order by Tech Policy Law, the matter came before a Division Bench of Acting Chief Justice Nitin Wasudeo Sambre and Justice Sanjay Sharma. I have relied on that report, as I have not been able to read the order itself. As reported:</p>
+<p>→ The Bench recorded the RBI&#x27;s statement that the petitioner&#x27;s representation of 23 November 2026 is under active consideration, and that its decision will be communicated within four weeks.<br>
+→ The RBI said it is also considering the stand of the other respondents, that is, the NBFCs.<br>
+→ The Bench said it had its own reservations about whether a writ petition lies against respondents other than the RBI.<br>
+→ It accepted the RBI&#x27;s statement and disposed of the petition and all pending applications, with liberty to approach the Court afresh if a fresh cause arises.</p>
+<p>The report adds that the order does not address the interim restraint passed on 27 November. Ordinarily, an interim order lasts only while a case is pending. Whether that protection continues after disposal is therefore unclear on what has been reported, and the petitioner may need to seek clarity if the issue arises.</p>
+<p>The Bench did not rule on the privacy policy, on whether facial recognition by NBFCs is lawful, or on whether protection should extend beyond the petitioner.</p>
+<h2>Why the Court sent it to the RBI</h2>
+<p>Two legal ideas explain this outcome.</p>
+<p>The first is about who can be sued in a writ petition. Article 226 lets High Courts issue writs mainly against the State and bodies performing public functions. The NBFCs are private companies. Courts have generally been slow to issue writs against private businesses on commercial matters, and the Bench&#x27;s reservation reflects that. The RBI, a statutory regulator, is plainly amenable to writ jurisdiction.</p>
+<p>The second is about the right forum. The RBI regulates NBFCs under Chapter IIIB of the Reserve Bank of India Act, 1934, which allows it to issue directions to them. It also frames KYC rules for regulated entities. When a regulator says it is actively considering a complaint and gives a time frame, courts often let it decide first rather than decide the question themselves on an incomplete record. If the regulator&#x27;s decision is unreasonable, it can be challenged.</p>
+<h2>Should protection go beyond one petitioner?</h2>
+<p>This was the real question the Division Bench was asked to address, and it remains open. There are fair arguments on both sides.</p>
+<p>For wider protection:<br>
+→ The alleged harm is not personal to one man. Everyone who walks into such a store, including people who never become customers, is said to be scanned.<br>
+→ A face cannot be changed after a leak. Once data is shared or used for profiling, the harm is hard to undo, which is why the single judge found that money could not compensate it.<br>
+→ Leaving the question to individual petitions means only those who can afford to litigate get protected.</p>
+<p>For caution:<br>
+→ The facts are disputed. The NBFCs have not had a full hearing on what the cameras actually do, and whether any Aadhaar data is used at all.<br>
+→ A sweeping order affecting all customers is better made on a full record, ideally in a properly framed public interest petition or by the regulator with industry-wide rules.<br>
+→ The RBI can issue directions that bind all NBFCs, not just three, which a court order in one case may not achieve.</p>
+<h2>The RBI&#x27;s position</h2>
+<p>On what has been reported, the RBI has not taken a public position on the merits. It has said the representation is under active consideration and that it is weighing the NBFCs&#x27; stand. Four weeks from 4 December takes us to about the first week of January 2027.</p>
+<p>Whatever the RBI decides, it will be measured against existing law:</p>
+<p>→ Privacy is a fundamental right under Article 21 (K.S. Puttaswamy, 2017). Any intrusion needs a legal basis, a legitimate aim and proportionality.<br>
+→ In the 2018 Aadhaar judgment, the Supreme Court struck down Section 57 of the Aadhaar Act, which had allowed private entities to use Aadhaar authentication merely by contract.<br>
+→ Under the SPDI Rules, 2011, biometric information is sensitive personal data, which needs consent for a specified purpose and prior permission before it is disclosed to third parties.<br>
+→ From May 2027, the DPDP Act&#x27;s consent, notice, purpose-limitation and erasure duties will apply in full.</p>
+<h2>What to watch</h2>
+<p>→ The RBI&#x27;s decision on the representation, due around early January 2027, and whether it is a letter to one petitioner or directions for all NBFCs.<br>
+→ Whether the petitioner returns to court, which the Bench expressly allowed if a fresh cause arises.<br>
+→ Whether a separate public interest petition is filed on facial recognition in retail lending.<br>
+→ Whether lenders change their store notices and consent forms before the DPDP duties begin in May 2027.</p>
+<h2>My take</h2>
+<p>The Division Bench&#x27;s approach is orthodox. Courts are right to be careful about issuing writs against private companies, and a regulator that can bind the whole sector is often the better forum. But the outcome leaves an uncomfortable gap. The only judicial protection granted so far was limited to one petitioner, and on the reported text, it is not even clear that it survives. Everyone else depends on the RBI&#x27;s decision.</p>
+<p>That puts the burden on the RBI to give a reasoned answer, not a one-line reply. A clear statement on whether NBFCs may use facial recognition beyond KYC, whether they may scan people who are not customers, and whether consent can be bundled with marketing would help lenders and customers alike. If the RBI is silent or vague, the question will come back to court, and next time the Court may have less patience for waiting.</p>
+<p>Should the RBI issue sector-wide rules on facial recognition in lenders&#x27; stores, or should this be left to the DPDP Act from May 2027?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>When the State builds an AI stack: UP&#x27;s Family ID and the limits of exemption</title>
 <link>https://custoslaw.github.io/posts/when-the-state-builds-an-ai-stack-up-s-family-id-and-the.html</link>
@@ -1005,40 +1058,6 @@ Who should be able to search a dead person&#x27;s money? A name-searchable list 
 <p>Have you or your family tried claiming a deceased relative&#x27;s money? What was the hardest part?</p>
 <p>Views are personal; for general information only. Order reserved; figures are approximate.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528394526432894977/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>AI training and copyright: three courts, three answers</title>
-<link>https://custoslaw.github.io/posts/ai-training-and-copyright-three-courts-three-answers.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/ai-training-and-copyright-three-courts-three-answers.html</guid>
-<pubDate>Mon, 16 Nov 2026 09:00:00 +0530</pubDate>
-<category>Copyright &amp; AI</category>
-<description>In ten days, courts in Europe, Canada and the US each moved on the same question: can an AI company train on copyrighted work without permission?</description>
-<content:encoded><![CDATA[<p>In ten days, courts in Europe, Canada and the US each moved on the same question: can an AI company train on copyrighted work without permission?</p>
-<p>🇪🇺 European Union (3 November)<br>
-In Like Company v. Google (C-250/25), Advocate General Szpunar said training is &quot;as a rule, freely permitted&quot; under the text-and-data-mining exception, if developers:<br>
-• use only lawfully accessible sources<br>
-• respect machine-readable opt-outs such as robots.txt<br>
-• take steps to stop the model reproducing specific works<br>
-But a chatbot fetching and reusing news in real time may still infringe press publishers&#x27; rights.</p>
-<p>🇨🇦 Canada (13 November)<br>
-The Ontario Court of Appeal unanimously held that OpenAI must defend the Canadian news publishers&#x27; suit in Ontario. OpenAI argued that its training happened outside the province. The Court found &quot;a real and substantial connection&quot;. Canadian fair dealing, not US fair use, will apply, and there is no text-and-data-mining exception. This decides venue only.</p>
-<p>🇺🇸 United States (pending)<br>
-In In re OpenAI Copyright Infringement Litigation, Judge Sidney Stein will decide fair use on cross-motions for summary judgment, without a trial. On 6 November he allowed 56 amicus briefs.</p>
-<p>🇮🇳 And India?<br>
-In ANI v. OpenAI, the Delhi High Court (24 July) kept jurisdiction, held training-related storage prima facie covered by Section 52(1)(a)(i), and refused an interim injunction. ANI&#x27;s appeal is pending. Indonesia is legislating instead, and Google, Meta and TikTok opposed its bill on 11 November.</p>
-<p>Three patterns across the courts:<br>
-1️⃣ Location isn&#x27;t a shield. Delhi and Ontario both rejected &quot;we trained abroad&quot;.<br>
-2️⃣ Opt-outs matter. The EU makes them the line, and the Delhi HC weighed the unused crawler opt-out against ANI.<br>
-3️⃣ Outputs are the weak point. Regurgitation is where liability sits.</p>
-<p>My take: India shouldn&#x27;t leave this to one interim order. Stretching &quot;private use, including research&quot; to cover commercial AI training is a fragile base for a whole industry. A clear statutory rule with opt-outs, transparency and anti-memorisation duties would serve creators and developers better.</p>
-<p>📎 Resources:<br>
-• CJEU press release: <a href="https://curia.europa.eu/site/jcms/p1_1000088855" rel="noopener">https://curia.europa.eu/site/jcms/p1_1000088855</a><br>
-• CTV on Ontario: <a href="https://ctvnews.ca/sci-tech/article/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead" rel="noopener">https://ctvnews.ca/sci-tech/article/court-allows-news-publishers-copyright-lawsuit-against-openai-to-go-ahead</a><br>
-• IPWatchdog on the US briefs: <a href="https://ipwatchdog.com/2026/11/02/openai-touts-briefs-backing-fair-use-for-ai-training/" rel="noopener">https://ipwatchdog.com/2026/11/02/openai-touts-briefs-backing-fair-use-for-ai-training/</a><br>
-• LiveLaw on ANI: <a href="https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-rejects-ani-copyright-suit-open-ai-chatgpt-542736" rel="noopener">https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-rejects-ani-copyright-suit-open-ai-chatgpt-542736</a></p>
-<p>Which approach should India take: fair dealing, an opt-out exception, or licensing?</p>
-<p>Views are personal; for general information only. The AG opinion is non-binding and the other matters are pending.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528032040869457920/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
