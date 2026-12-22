@@ -68,6 +68,60 @@
 <p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
 </item>
 <item>
+<title>Who owns your voice when AI can copy it in seconds?</title>
+<link>https://custoslaw.github.io/posts/who-owns-your-voice-when-ai-can-copy-it-in-seconds.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/who-owns-your-voice-when-ai-can-copy-it-in-seconds.html</guid>
+<pubDate>Tue, 22 Dec 2026 09:00:00 +0530</pubDate>
+<category>Deepfakes &amp; Personality Rights</category>
+<description>&quot;A voice is as personal to a singer as her face and body.&quot;</description>
+<content:encoded><![CDATA[<p>&quot;A voice is as personal to a singer as her face and body.&quot;</p>
+<p>That is how the Bombay High Court put it on 17 December 2026, when it protected the playback singer Shreya Ghoshal against AI voice cloning. The order is interim and was passed without hearing the other side. But one feature sets it apart from most personality-rights orders: the court restrained the AI voice-cloning services themselves, not only the people uploading fake content.</p>
+<p>On Friday I wrote about the State taking a sample of your voice for an investigation (custoslaw.github.io/p/54). This is the other side of the same problem: private platforms copying your voice without asking.</p>
+<h2>What happened</h2>
+<p>Shreya Ghoshal filed a suit after finding, in late June 2026, AI services that offered voice models using her name and voice, along with unauthorised GIFs and merchandise.</p>
+<p>The defendants named in reports include five AI voice platforms: VoiceStars (Starbar Corporation), Lalals, ModelsLab, Jammable and Any Voice Lab. Also included were merchandise sellers, GIF-hosting websites, the operators of three domains using her name, and unidentified persons.</p>
+<p>On 17 December, Justice Kamal Khata granted an ex parte ad-interim injunction. As reported, the court:</p>
+<p>→ restrained the use of her name, voice, image, likeness and moral rights under the Copyright Act without her permission;<br>
+→ directed removal of the specified links;<br>
+→ ordered social media and e-commerce platforms and domain registrars to disclose the details of uploaders and registrants within two weeks;<br>
+→ suspended three domains using her name until the next hearing.</p>
+<p>The matter returns to court on 30 March 2027. The written order is not yet freely available, so this summary relies on news reports.</p>
+<h2>What the court said</h2>
+<p>As reported, Justice Khata held that converting any voice into Shreya Ghoshal&#x27;s without her permission prima facie violates her personality rights, and also her privacy and dignity under Article 21.</p>
+<p>He noted that AI content can be made and spread so quickly that it is hard to remove, and observed that such content &quot;reduces an accomplished performer to an object, takes away her control over her own face, voice and body.&quot;</p>
+<p>The court relied on its own earlier order in Arijit Singh&#x27;s suit (2024), which extended personality protection to AI-generated voice clones.</p>
+<h2>Why this order matters</h2>
+<p>1. It targets the tools, not just the output.<br>
+Most deepfake orders so far go after uploaders and ask platforms to take down URLs. That is a race the victim cannot win: for every link removed, another appears. Naming the services that sell a &quot;Shreya Ghoshal&quot; voice model goes to the source.</p>
+<p>2. It treats voice as part of the person.<br>
+Indian law has no statute on personality rights. Courts have built them from privacy, dignity, passing off and copyright. This order puts voice on the same footing as face and body, which matters because voice is now the easiest thing to clone.</p>
+<p>3. It brings in the Copyright Act&#x27;s moral rights.<br>
+The order, as reported, protects her moral rights under the Copyright Act. Under Section 38B of the Copyright Act, a performer has a moral right to be identified and to object to any distortion or modification of their performance that would harm their reputation. An AI model that makes a singer appear to sing words she never sang fits that concern closely.</p>
+<h2>The questions still open</h2>
+<p>→ What exactly is restrained? If a platform lets users build any voice model, is it liable for every model of a famous singer, or only after notice? The full order will matter here.<br>
+→ Can these platforms be reached? Several are reportedly based outside India. Enforcement may depend on intermediaries, app stores and payment providers in India.<br>
+→ What about lawful uses? Personality-rights orders usually exclude news, criticism, satire and parody. Reports do not say whether this one does. Courts have been careful about this balance in earlier cases.<br>
+→ Is the singing voice copyrightable? A voice as such is not a &quot;work&quot; under copyright law. Protection comes from personality rights and performers&#x27; rights, which is why these cases are fought on privacy and dignity, not ordinary copyright.</p>
+<h2>What about the rest of us?</h2>
+<p>Most people whose voices are cloned are not famous. Their cloned voice is used in a different way: a call to a parent asking for urgent money, or a voice note to a colleague asking for an OTP.</p>
+<p>If your voice is misused, the law gives you some tools today:<br>
+→ Section 66D of the IT Act punishes cheating by personation using a computer resource.<br>
+→ Section 319 of the Bharatiya Nyaya Sanhita covers cheating by personation.<br>
+→ Since February 2026, the IT Rules require platforms to label AI-generated content and act on complaints within strict time limits.<br>
+→ Your voice is personal data. From May 2027, the DPDP Act will require consent to process it, with limited exceptions.<br>
+→ Report fraud on the National Cyber Crime Reporting Portal (cybercrime.gov.in) or by calling 1930.</p>
+<p>But a suit in the High Court is costly and slow. A celebrity can get a John Doe order; an ordinary person usually cannot. (I wrote about that gap here: custoslaw.github.io/p/33.)</p>
+<h2>What you can do now</h2>
+<p>→ Agree on a family code word to use when someone calls asking for urgent money.<br>
+→ Be careful with public voice notes and long voice recordings of yourself online.<br>
+→ If you are a creator or performer: keep records of your original work, watch for AI models using your name and act early.</p>
+<h2>My take</h2>
+<p>This order gets one thing right: it treats the voice as part of the person, and goes after the tools that sell copies of it. But it is still a remedy for people who can afford to sue.</p>
+<p>The harder task is making the same protection practical for ordinary people, through faster platform complaints, clearer duties for voice-cloning services and real enforcement of the DPDP Act.</p>
+<p>Should AI voice-cloning services need proof of consent before they create a model of a real person&#x27;s voice?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: Shreya Ghoshal&#x27;s suit (Bombay High Court, order of 17 December 2026), as reported by the Free Press Journal and others; Arijit Singh&#x27;s suit (Bombay High Court, 2024); Copyright Act, 1957 (s. 38B); IT Act, 2000 (s. 66D); Bharatiya Nyaya Sanhita, 2023 (s. 319); IT Rules (as amended in 2026); DPDP Act, 2023.</p>]]></content:encoded>
+</item>
+<item>
 <title>Follow-up: the NBFC face-recognition case leaves court and goes to the RBI</title>
 <link>https://custoslaw.github.io/posts/follow-up-the-nbfc-face-recognition-case-leaves-court-and.html</link>
 <guid isPermaLink="true">https://custoslaw.github.io/posts/follow-up-the-nbfc-face-recognition-case-leaves-court-and.html</guid>
@@ -1046,40 +1100,6 @@ A seller bids on &quot;KENT&quot;. A shopper searches &quot;KENT&quot;. A rival&
 <p>When you search a brand and see a rival&#x27;s product first, do you feel misled, or is it just shopping?</p>
 <p>Views are personal; for general information only. Suit pending; no interim order yet.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7529169598399782912/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Personality rights aren&#x27;t only for celebrities</title>
-<link>https://custoslaw.github.io/posts/personality-rights-aren-t-only-for-celebrities.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/personality-rights-aren-t-only-for-celebrities.html</guid>
-<pubDate>Wed, 18 Nov 2026 09:00:00 +0530</pubDate>
-<category>Deepfakes &amp; Personality Rights</category>
-<description>On 16 November, the Madras High Court restrained Blinkit from using the persona of Saravanan Hari, the Chennai Super Kings superfan, without his written consent.</description>
-<content:encoded><![CDATA[<p>On 16 November, the Madras High Court restrained Blinkit from using the persona of Saravanan Hari, the Chennai Super Kings superfan, without his written consent.</p>
-<p>📰 The facts<br>
-• Since around 2013, Hari has appeared at CSK matches with a yellow-painted face, curly wig, moustache, Dhoni&#x27;s No. 7 and a thumbs-up pose. It is widely covered on TV.<br>
-• On 23 March 2025, a Blinkit ad on the front page of the Sunday Times showed a cartoon figure with the same look and pose.<br>
-• People he knew asked whether he was endorsing Blinkit. Pre-suit mediation failed, and he sued, claiming ₹1.1 crore.</p>
-<p>⚖️ Blinkit&#x27;s defence: the characters were fictional and didn&#x27;t resemble him.<br>
-The court found a clear resemblance: the same pose was reproduced, and the public was likely to be misled into thinking it was him.</p>
-<p>💬 The key line (Justice P.B. Balaji):<br>
-&quot;The constitution protects the rights of every individual and it need not be restricted or limited to celebrities like actors and sportspersons.&quot;<br>
-Blinkit could not exploit his personality rights, &quot;whatever little it may be&quot;, for commercial gain without consent.</p>
-<p>📌 Relief (interim): no commercial use without written consent; the ad&#x27;s artwork and emails must be preserved. The publisher&#x27;s liability will be decided at trial. Next hearing: 14 December.</p>
-<p>🧭 Where this fits<br>
-In T. Rangaraj (January 2026), the Madras High Court refused takedowns where posts merely circulated, insisting on commercial exploitation. Hari&#x27;s case applies the same test to a non-celebrity. Read together, the test is identifiability plus commercial use without consent, not fame.</p>
-<p>🔐 The privacy-law gap<br>
-Why not the DPDP Act? Section 3(c)(ii) excludes personal data that the person made publicly available, and a fan appearing on TV at matches may fall within that exclusion. Most of the Act also only applies from 13 May 2027. Personality rights and passing off fill that gap.</p>
-<p>✅ For brands and agencies<br>
-1️⃣ Get written consent for any recognisable person, even as a cartoon or look-alike.<br>
-2️⃣ Don&#x27;t recreate a known pose or signature look.<br>
-3️⃣ AI-generated look-alikes carry the same risk.</p>
-<p>My take: if people recognise you, a brand needs your permission. That protects ordinary people without turning the right into a tool to silence fans, critics or the news.</p>
-<p>📎 Resources:<br>
-• LiveLaw Biz: <a href="https://www.livelawbiz.com/personality-rights/madras-high-court-protects-csk-fan-personality-rights-restraining-blinkit-from-using-image-without-consent-558695" rel="noopener">https://www.livelawbiz.com/personality-rights/madras-high-court-protects-csk-fan-personality-rights-restraining-blinkit-from-using-image-without-consent-558695</a><br>
-• SpicyIP on T. Rangaraj: <a href="https://spicyip.com/2026/01/a-course-correction-what-rangaraj-and-kamal-haasan-get-right-about-personality-rights.html" rel="noopener">https://spicyip.com/2026/01/a-course-correction-what-rangaraj-and-kamal-haasan-get-right-about-personality-rights.html</a></p>
-<p>Should a local &quot;famous face&quot; have the same rights as a film star when a brand copies them?</p>
-<p>Views are personal; for general information only. Interim order; the suit is pending.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528695523395133441/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
