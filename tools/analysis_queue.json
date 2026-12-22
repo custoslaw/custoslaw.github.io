@@ -10,7 +10,7 @@
   {"id": "nbfc-face-db", "status": "published", "key": "56", "published_on": "2026-12-21", "not_before": "2026-12-05", "needs": "Report of the 4 Dec 2026 Delhi HC Division Bench hearing in Dhananjay Bhole v. RBI (W.P.(C) 17468/2026)", "topic": "surveillance", "kicker": "Facial Recognition",
    "title_idea": "Follow-up: the NBFC face-recognition case before the Division Bench",
    "brief": "What the Division Bench did on 4 Dec; whether protection should extend beyond the petitioner; the RBI's position. Link to the earlier post the-camera-in-the-loan-store-knows-your-face and update the case tracker entry nbfc-facial-recognition (cases.json, case_details.json, updates.json)."},
-  {"id": "rekha-gupta-deepfake", "status": "pending", "not_before": "2026-12-05", "needs": "Report of the 4 Dec 2026 Delhi HC hearing in Rekha Gupta v. AAP (AI deepfake suit)", "topic": "deepfakes", "kicker": "Deepfakes",
+  {"id": "rekha-gupta-deepfake", "status": "published", "key": "57", "published_on": "2026-12-22", "not_before": "2026-12-05", "needs": "Report of the 4 Dec 2026 Delhi HC hearing in Rekha Gupta v. AAP (AI deepfake suit)", "topic": "deepfakes", "kicker": "Deepfakes",
    "title_idea": "A Chief Minister sues over an AI deepfake: where parody ends",
    "brief": "Facts of the suit and the 4 Dec hearing; personality rights and defamation; the 2026 IT Rules labelling and takedown regime; political satire and Article 19(1)(a). Even-handed on the politics."},
   {"id": "kent-amazon-keywords", "status": "pending", "not_before": "2026-12-09", "needs": "Report of the 8 Dec 2026 Delhi HC hearing in Kent RO v. Amazon", "topic": "platforms", "kicker": "Trade Marks",

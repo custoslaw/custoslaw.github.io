@@ -7,7 +7,66 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>A Chief Minister sues over AI videos: where parody ends, and what the court has done so far</title>
+<link>https://custoslaw.github.io/posts/a-chief-minister-sues-over-ai-videos-where-parody-ends-and.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/a-chief-minister-sues-over-ai-videos-where-parody-ends-and.html</guid>
+<pubDate>Tue, 22 Dec 2026 09:00:00 +0530</pubDate>
+<category>Deepfakes &amp; Personality Rights</category>
+<description>In November I wrote about an interim order of the Delhi High Court in a suit filed by Delhi Chief Minister Rekha Gupta against the Aam Aadmi Party (custoslaw.github.io/p/8). The court had…</description>
+<content:encoded><![CDATA[<p>In November I wrote about an interim order of the Delhi High Court in a suit filed by Delhi Chief Minister Rekha Gupta against the Aam Aadmi Party (custoslaw.github.io/p/8). The court had ordered six AI-generated videos and posts taken down. On 21 December 2026 the same judge extended that order to four more posts. This piece sets out what has happened in the case so far, the law that applies to AI-made political content, and the open question at its centre: when does a joke about a politician stop being satire?</p>
+<h2>The suit and the November order</h2>
+<p>The case is Smt. Rekha Gupta v. Aam Aadmi Party &amp; Ors., before Justice Manoj Jain. It is a civil suit for defamation. The Chief Minister seeks a permanent injunction against the publication of allegedly defamatory AI-generated content, and damages.</p>
+<p>The content, as described in the reports of the order by LiveLaw, LawBeat and SCC Online, included AI-generated images, videos and posters posted from AAP&#x27;s official social media accounts. They showed the Chief Minister as a liquor vendor, hawker and delivery agent, and as the face of a non-existent &quot;Har Har Rekha, Ghar Ghar Theka&quot; scheme. One video, which the court called a &quot;near-perfect imitation&quot;, showed her and the Deputy Chief Minister pouring liquor.</p>
+<p>On 6 November 2026 the court passed an interim order. As reported:</p>
+<p>→ Six URLs on X and Facebook were to be taken down &quot;forthwith&quot;.<br>
+→ Summons were issued, and the defendants were given 30 days to file written statements.<br>
+→ No one appeared for the defendants at that hearing, according to LawBeat, so the order was passed without hearing AAP&#x27;s side.</p>
+<p>The court&#x27;s reasoning turned on dignity rather than on any special rule for AI. Some of the lines quoted in the reports:</p>
+<p>→ &quot;There is always a thin line between a political satire and offensive depiction.&quot;<br>
+→ Satire &quot;may though hurt conscience of any individual but it cannot be permitted to create irreparable wound on someone&#x27;s dignity.&quot;<br>
+→ The content &quot;can, by no stretch of imagination, be said to be in the realm of permissible political satire.&quot;</p>
+<p>The court accepted that parties are free to criticise government policy and that public office invites closer scrutiny. It also noted that AI can produce realistic visuals at speed, but that responsibility for creating and posting the content lies with human beings. It relied on its own earlier decision in Raghav Chadha v. Ashok Kumar John Doe &amp; Ors. (2026), as reported by LawBeat and SCC Online.</p>
+<p>The matter was next listed on 4 December 2026. I have not been able to find any report of what happened that day, so I say nothing about it.</p>
+<h2>What happened on 21 December</h2>
+<p>According to a report based on ANI, published on 22 December, the Chief Minister applied to extend the interim order to five more URLs, which she said carried virtually identical content. One of them, a YouTube Shorts link, had already been removed by the person who uploaded it. On the remaining four (three posts on AAP&#x27;s official X account and one Instagram Reel), the court:</p>
+<p>→ directed AAP to remove them within 24 hours;<br>
+→ said that if AAP does not comply, the Chief Minister may approach the platform concerned, which &quot;would be required to act promptly&quot;; and<br>
+→ listed the matter on 5 February 2027 to check compliance.</p>
+<p>AAP&#x27;s counsel told the court it was his first appearance, that he had no instructions from the party yet, and asked for a short adjournment. The Chief Minister&#x27;s counsel opposed any delay because the content was still being shared. The court repeated that public figures must accept criticism and scrutiny, but that &quot;political satire cannot be used to attack an individual&#x27;s dignity&quot;, as reported.</p>
+<p>I have relied on news reports for this order and have not read its text. Both orders are interim. AAP has not yet put its defence on record, and nothing has been finally decided.</p>
+<h2>The law that applies</h2>
+<p>There is no single &quot;deepfake law&quot; in India. Several laws apply together.</p>
+<p>→ Article 19(1)(a) of the Constitution protects free speech, and satire, parody and political cartoons sit at its core. Article 19(2) allows reasonable restrictions on several grounds, including defamation.<br>
+→ Civil defamation: a person can sue for an injunction and damages if a false statement harms their reputation. An AI video that shows someone doing something they never did can be a false statement of fact, even though no words are spoken.<br>
+→ Criminal defamation under Section 356 of the Bharatiya Nyaya Sanhita, 2023, is a separate route. It has not been reported as used in this case.<br>
+→ The IT Rules amendments on &quot;synthetically generated information&quot;, in force since 20 February 2026, require AI content to be labelled. Large platforms must ask users to declare AI content, verify that declaration with reasonable technical measures, and label it. Takedown timelines for lawful orders were cut to a few hours (custoslaw.github.io/p/46).<br>
+→ Section 79 of the IT Act protects platforms from liability for user content only if they follow due diligence and act on court orders. That is why the court&#x27;s direction that platforms &quot;act promptly&quot; carries weight.</p>
+<h2>Personality rights: a different tool</h2>
+<p>Over the last two years, Indian courts have protected actors, journalists and other public figures against AI clones of their face and voice under &quot;personality rights&quot; (custoslaw.github.io/p/27). Those cases are mostly about someone&#x27;s likeness being used without consent, often commercially.</p>
+<p>The reported orders in this case are framed differently, around defamation and dignity. That matters. A personality-rights claim asks: was my likeness used without permission? A defamation claim asks: is what was shown false, and does it harm my reputation? Satire can be a defence to the second question in a way that it rarely is to the first, so how a claim is framed decides how much room the other side has.</p>
+<h2>The two sides of the argument</h2>
+<p>Supporters of the orders make three points:</p>
+<p>→ Realism changes the nature of the content. A cartoon is understood as exaggeration. A convincing video can be believed, especially once it is shared without context.<br>
+→ The posts came from a political party&#x27;s official accounts, which carry more authority than an anonymous meme.<br>
+→ Damage to reputation online spreads fast and cannot easily be undone after a trial years later. Interim relief is the only effective remedy.</p>
+<p>Critics and free-speech advocates raise other concerns:</p>
+<p>→ Politicians, especially those in power, should face the harshest ridicule. Courts in many democracies give more room to criticise public officials, not less.<br>
+→ &quot;Dignity&quot; is a broad standard. If it becomes the test for political humour, sitting office-holders of every party could use it to remove criticism they dislike.<br>
+→ The first order was passed without hearing the defendants. Interim takedowns of political speech before a trial deserve close scrutiny, and the defence should be heard before the reach of the orders grows.</p>
+<p>Both sets of concerns apply whichever party is in power. Similar suits have been brought by politicians of different parties, including the Raghav Chadha case the court relied on.</p>
+<h2>What to watch</h2>
+<p>→ Whether AAP files a defence, and whether it argues satire, fair comment or the absence of any factual claim.<br>
+→ Whether the court treats a visible &quot;AI-generated&quot; or &quot;parody&quot; label as relevant. The IT Rules require labels, but no court has yet said whether a label makes otherwise defamatory content acceptable.<br>
+→ Whether platforms are directly added and bound by the orders, given the 24-hour direction and the reference to intermediaries.<br>
+→ Compliance on 5 February 2027.</p>
+<h2>My take</h2>
+<p>The court has so far drawn the line at fabricated conduct: showing a real person doing something she did not do, realistically enough to be believed. That is a defensible line, and it is closer to defamation than to censorship of opinion. Criticising a liquor policy is protected. Manufacturing video of a Chief Minister selling liquor is a factual claim.</p>
+<p>But the reasoning leans heavily on &quot;dignity&quot;, which is a wider and vaguer word than &quot;falsehood&quot;. For political speech, I would prefer courts to say clearly that the problem is realistic fabrication without a clear label, not offence or insult alone. That test is narrower, applies equally to every party, and leaves open real political satire, including the sharp and unkind kind. The more important ruling will come when the defence is heard and the court decides whether these orders should stay in place until trial.</p>
+<p>Should a clear &quot;AI-generated parody&quot; label on the video itself be enough to protect political satire, or should realistic fakes of real politicians be off-limits altogether?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Follow-up: the NBFC face-recognition case leaves court and goes to the RBI</title>
 <link>https://custoslaw.github.io/posts/follow-up-the-nbfc-face-recognition-case-leaves-court-and.html</link>
@@ -1021,43 +1080,6 @@ Why not the DPDP Act? Section 3(c)(ii) excludes personal data that the person ma
 <p>Should a local &quot;famous face&quot; have the same rights as a film star when a brand copies them?</p>
 <p>Views are personal; for general information only. Interim order; the suit is pending.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528695523395133441/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>₹1 lakh crore that families can&#x27;t trace</title>
-<link>https://custoslaw.github.io/posts/1-lakh-crore-that-families-can-t-trace.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/1-lakh-crore-that-families-can-t-trace.html</guid>
-<pubDate>Tue, 17 Nov 2026 09:00:00 +0530</pubDate>
-<category>Data Protection</category>
-<description>Today (17 November), the Supreme Court reserved its order on Sucheta Dalal&#x27;s PIL (W.P.(C) 185/2022). She is asking for one searchable database so that heirs can find money a deceased person…</description>
-<content:encoded><![CDATA[<p>Today (17 November), the Supreme Court reserved its order on Sucheta Dalal&#x27;s PIL (W.P.(C) 185/2022). She is asking for one searchable database so that heirs can find money a deceased person left behind.</p>
-<p>💰 How much is lying unclaimed?<br>
-About ₹1.04 lakh crore, by figures cited in December 2025:<br>
-• Bank deposits: ~₹78,000 crore (moved to RBI&#x27;s DEAF after 10 years of inactivity)<br>
-• Insurance: ~₹14,000 crore<br>
-• Unpaid dividends: ~₹9,000 crore<br>
-• Mutual funds: ~₹3,000 crore</p>
-<p>🧩 Why heirs give up<br>
-There are five separate portals: UDGAM (banks), MITRA (mutual funds), Bima Bharosa (insurance), IEPF (shares and dividends) and EPFO (PF). Heirs often don&#x27;t know an asset exists, so they don&#x27;t know where to search.</p>
-<p>⏳ A promise three years late<br>
-The government told the Court on affidavit that a centralised database would be ready by July 2023. It still doesn&#x27;t exist.</p>
-<p>⚖️ What each side said today<br>
-Petitioner: one search by the deceased person&#x27;s name should show every account. No effective steps yet on insurance. UDGAM assumes you know which bank held the account.<br>
-Centre, RBI and SEBI: 30 banks are on UDGAM, covering about 90% of unclaimed deposits; users can &quot;select all banks&quot;; banks now allow up to four nominees; no directions are needed.</p>
-<p>🔐 The privacy question<br>
-Who should be able to search a dead person&#x27;s money? A name-searchable list could help impostors, and the Centre has raised privacy and misuse concerns. The answer is careful design: search unlocked by a death certificate plus the claimant&#x27;s KYC, results showing only where an asset is held (not the balance), logged searches, and claims still verified by the institution.</p>
-<p>✅ What families can do now<br>
-1️⃣ Add nominees to every bank account, demat, MF folio, insurance policy and EPF.<br>
-2️⃣ Keep an asset list where your family can find it.<br>
-3️⃣ Searching for a late relative? Use UDGAM with &quot;all banks&quot;, then MITRA and IEPF.<br>
-4️⃣ Section 14 of the DPDP Act will let you nominate someone to exercise your data rights after death once it comes into force on 13 May 2027.</p>
-<p>My take: a deadline the government set for itself should not need a court order. Whatever the Court orders, it should set a timeline.</p>
-<p>📎 Resources:<br>
-• LiveLaw (17 Nov hearing): <a href="https://www.livelaw.in/top-stories/supreme-court-reserves-order-on-sucheta-dalals-plea-seeking-steps-to-help-heirs-claim-unclaimed-financial-assets-558726" rel="noopener">https://www.livelaw.in/top-stories/supreme-court-reserves-order-on-sucheta-dalals-plea-seeking-steps-to-help-heirs-claim-unclaimed-financial-assets-558726</a><br>
-• Moneylife (March hearing): <a href="https://moneylife.in/article/supreme-court-to-govt-and-rbi-why-is-a-promised-central-database-of-unclaimed-financial-assets-still-missing-25-years-after-your-own-deadline/79970.html" rel="noopener">https://moneylife.in/article/supreme-court-to-govt-and-rbi-why-is-a-promised-central-database-of-unclaimed-financial-assets-still-missing-25-years-after-your-own-deadline/79970.html</a><br>
-• RBI UDGAM: <a href="https://udgam.rbi.org.in" rel="noopener">https://udgam.rbi.org.in</a></p>
-<p>Have you or your family tried claiming a deceased relative&#x27;s money? What was the hardest part?</p>
-<p>Views are personal; for general information only. Order reserved; figures are approximate.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7528394526432894977/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
