@@ -191,7 +191,7 @@ for k in order:
         "k": k, "title": title, "blocks": blocks, "tags": tags, "slug": slug,
         "topic": topic, "kicker": KICKER.get(k, TOPIC_LABEL[topic]),
         "date": meta[k]["date"],
-        "url": (f"https://www.linkedin.com/feed/update/urn:li:activity:{meta[k]['id']}/" if meta[k].get("id") else None),
+        "url": ((f"https://www.linkedin.com/feed/update/{meta[k]['id']}/" if meta[k]['id'].startswith("urn:") else f"https://www.linkedin.com/feed/update/urn:li:activity:{meta[k]['id']}/") if meta[k].get("id") else None),
         "summary": summary(blocks),
         "slides": bool(re.search(r"\bslides?\b", posts[k], re.I)),
     })
