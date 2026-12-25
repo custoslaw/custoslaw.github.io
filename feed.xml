@@ -7,7 +7,66 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>A Dutch court just banned Meta&#x27;s smart glasses. Could an Indian court do the same?</title>
+<link>https://custoslaw.github.io/posts/a-dutch-court-just-banned-meta-s-smart-glasses-could-an.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/a-dutch-court-just-banned-meta-s-smart-glasses-could-an.html</guid>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0530</pubDate>
+<category>Surveillance &amp; Privacy</category>
+<description>On 24 December 2026, the Amsterdam District Court ordered Meta to stop selling its camera glasses in the Netherlands, with immediate effect. It also barred Meta from processing footage of…</description>
+<content:encoded><![CDATA[<p>On 24 December 2026, the Amsterdam District Court ordered Meta to stop selling its camera glasses in the Netherlands, with immediate effect. It also barred Meta from processing footage of people living there, including for AI training, without a valid legal basis.</p>
+<p>The court did not say the wearers had done nothing wrong. It said something more interesting: that Meta itself owes a duty to the people standing in front of the glasses.</p>
+<p>India already has its own smart-glasses case, in the Delhi High Court. Here is what the Dutch court decided, and what it means for us.</p>
+<h2>What the Dutch court ordered</h2>
+<p>There were two cases, both heard as urgent interim proceedings. One was brought by the digital rights groups Offlimits and The Firewall, the other by the Dutch consumer association, Consumentenbond.</p>
+<p>→ Sales ban: Meta&#x27;s Irish company may not offer the glasses in the Netherlands, directly or through others. This took effect at once.<br>
+→ Data ban: Meta may not process footage of people living in the Netherlands, AI training included, as long as it has no valid legal basis under the GDPR.<br>
+→ Penalties: €100,000 for every day of breach from 18 January 2027, capped at €10 million per company per case.<br>
+→ What it did not do: people who already own the glasses are not told to stop wearing them. Claims against Luxottica, which makes the Ray-Ban models, were rejected.</p>
+<p>Meta says it will appeal. It told reporters the ruling rests on &quot;an incorrect assessment of how our products and privacy protections work.&quot; The judge made the orders enforceable even while the appeal runs.</p>
+<h2>Why the court blamed Meta, not just the wearer</h2>
+<p>Meta&#x27;s main defence was simple: misuse is by users, and users answer for it. The judge partly agreed. Wearers remain liable for what they film, and selling glasses is not in itself an invasion of privacy.</p>
+<p>But the court found the wrong lies elsewhere: in putting this design on the general market without effective protection for the people in front of it. Its reasoning, in four steps:</p>
+<p>1. The design.<br>
+A small camera at eye level, in frames that look like ordinary glasses, with no technical limit on where it can record.</p>
+<p>2. The foreseeable result.<br>
+That design makes secret filming easy. The court relied on a Dutch newspaper report of women filmed secretly on beaches, at festivals and in supermarkets, with the footage shared in a Telegram group of 32,000 members. Meta did not dispute that such misuse happens.</p>
+<p>3. The safeguards did not work.<br>
+Meta pointed to the small recording light, warnings during set-up and in its terms, and an awareness campaign. The Dutch data protection authority had tested six camera glasses: only one light was noticeable at a distance in everyday conditions, and all but one kept recording with the light covered. As the court put it, seeing an LED light does not mean a bystander agrees to being filmed.</p>
+<p>4. Meta&#x27;s role is not neutral.<br>
+Meta chose the design and the market. Its business interest did not outweigh the public&#x27;s privacy.</p>
+<p>That is a duty of care in tort. The court treated the bystander, not the buyer, as the person the law must protect.</p>
+<h2>The AI training point</h2>
+<p>This is the part every Indian company building AI should read.</p>
+<p>→ Meta said it blurs faces on the device before images reach its assistant. The court did not accept this as anonymisation. Meta had not proved it, and people can be recognised by more than their faces.<br>
+→ Meta accepted that uploaded media helps train AI, but said it does not train on glasses footage unless users share it publicly on its platforms.<br>
+→ The court&#x27;s answer: a user&#x27;s choice to post does not cancel Meta&#x27;s duties to the stranger in the picture. Under the GDPR, Meta needs a legal basis to process that stranger&#x27;s data. Consent from everyone filmed was implausible, and Meta named no other basis.</p>
+<p>In other words: the person in the video has rights against the platform, whether or not the wearer posted it.</p>
+<h2>Meanwhile in India</h2>
+<p>On 7 December 2026, the Delhi High Court took up a suit by a Delhi journalist who says a content creator (&quot;Cringistaan&quot;) filmed him without his knowledge at a café in Khan Market, using Ray-Ban Meta glasses, and posted the video on Instagram.</p>
+<p>→ Justice Tushar Rao Gedela passed an ex-parte interim injunction stopping the creator and others from publishing the recording.<br>
+→ The court issued summons to Meta, Facebook India and three Luxottica entities. The journalist claims ₹2.05 crore in damages.<br>
+→ The court also ordered Meta to hand over basic subscriber information for the creator&#x27;s Instagram account.<br>
+→ The suit argues that Meta should lose its safe harbour and that the recording light gave no real warning.</p>
+<p>That last argument is the Dutch argument. The difference is that the Dutch court has now accepted it, at least at the interim stage.</p>
+<h2>Could an Indian court go as far?</h2>
+<p>Here is where Indian law stands today.</p>
+<p>1. Privacy is a fundamental right.<br>
+K.S. Puttaswamy (2017) recognised informational privacy under Article 21. Civil courts already protect it through injunctions, as the Delhi High Court did here.</p>
+<p>2. The criminal law is narrow.<br>
+Section 66E of the IT Act and Section 77 of the Bharatiya Nyaya Sanhita (voyeurism) cover capturing private acts or private areas. Being filmed in a café, while embarrassing, usually falls outside both.</p>
+<p>3. The DPDP Act has a personal-use gap.<br>
+The Act does not apply to personal data processed by an individual for a personal or domestic purpose. So the wearer filming for fun is largely outside it. Meta, as the company processing that footage, is not. But the Act&#x27;s main duties apply only from 13 May 2027.</p>
+<p>4. Product duty of care is the open question.<br>
+Indian courts have not yet held a device maker liable in tort for privacy harms its design makes easy. The Delhi suit gives them the chance.</p>
+<h2>My take</h2>
+<p>The Dutch ruling moves the question from &quot;who pressed record?&quot; to &quot;who built a camera that strangers cannot see?&quot; That is the right question for AI wearables.</p>
+<p>India does not need a sales ban. But we should expect three things from any company selling camera glasses here: a recording signal that bystanders can actually notice, no AI training on footage of people who never agreed to it, and a fast way for the person filmed to get the video taken down.</p>
+<p>The DPDP Act will cover the second point from May 2027. The other two are for our courts and MeitY to decide.</p>
+<p>Would you notice if the person sitting next to you was recording?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: Amsterdam District Court judgments of 24 December 2026 in Offlimits and The Firewall v Meta and Luxottica and Consumentenbond v Meta, as reported by Al Jazeera, NL Times and TechBag; Delhi High Court order of 7 December 2026, as reported by MediaNama, Bar &amp; Bench and the Internet Freedom Foundation; IT Act, 2000 (s. 66E); Bharatiya Nyaya Sanhita, 2023 (s. 77); DPDP Act, 2023 (s. 3); K.S. Puttaswamy v Union of India (2017).</p>]]></content:encoded>
+</item>
 <item>
 <title>Meta decides which AI you can use on WhatsApp. Now the CCI wants to know why.</title>
 <link>https://custoslaw.github.io/posts/meta-decides-which-ai-you-can-use-on-whatsapp-now-the-cci.html</link>
@@ -1091,42 +1150,6 @@ The order, as reported, protects her moral rights under the Copyright Act. Under
 <p>The full breakdown is in the slides.</p>
 <p>Views are personal and for general information only; not legal advice.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7530915322237980672/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>An AI detector&#x27;s score is not proof</title>
-<link>https://custoslaw.github.io/posts/an-ai-detector-s-score-is-not-proof.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/an-ai-detector-s-score-is-not-proof.html</guid>
-<pubDate>Mon, 23 Nov 2026 09:00:00 +0530</pubDate>
-<category>AI &amp; the Courts</category>
-<description>Speaking in Hyderabad on 21 November at the Commonwealth Legal Education Association&#x27;s conference, CJI Surya Kant said:</description>
-<content:encoded><![CDATA[<p>Speaking in Hyderabad on 21 November at the Commonwealth Legal Education Association&#x27;s conference, CJI Surya Kant said:</p>
-<p>&quot;No student should therefore be held guilty of misconduct on the word of a machine alone.&quot;</p>
-<p>His concern: where many students write in English as a second or third language, an honest student could be &quot;branded a cheat on the strength of a number that no one can explain.&quot;</p>
-<p>📊 The evidence<br>
-The study he cited (Patterns, 2023) tested seven widely used AI detectors:<br>
-• Essays by native English speakers: under 2% wrongly flagged<br>
-• Essays by non-native speakers: over 61% wrongly flagged<br>
-Simpler vocabulary reads as &quot;machine-like&quot;. In India, that bias falls on most students.</p>
-<p>🎓 Already happening<br>
-• 2024: a Jindal LLM student was failed after a detector rated his answers 88% AI-generated. He denied using AI and said there were no AI rules. The Punjab &amp; Haryana High Court issued notice.<br>
-• November 2026: law students in Nepal filed a writ against penalties based solely on detection software.</p>
-<p>⚖️ The legal lens<br>
-A misconduct finding needs a specific charge, evidence the student can see and answer, a hearing, and a reasoned decision.<br>
-A detector gives a probability, no reasons, and no way to cross-examine the tool. A penalty resting only on that score is open to challenge as based on no real evidence.</p>
-<p>🔐 The data protection gap<br>
-GDPR (Art. 22) gives people a right not to be subject to decisions based solely on automated processing, and a right to human review. India&#x27;s DPDP Act has no equivalent. Students, job applicants and borrowers must rely on natural justice instead.</p>
-<p>✅ What the CJI proposed<br>
-1️⃣ No blanket ban on AI; it is &quot;neither practicable nor wise&quot;.<br>
-2️⃣ Clear rules in advance: what&#x27;s allowed, what must be disclosed, what counts as outsourcing the thinking.<br>
-3️⃣ Better assessment: oral explanations, discussing authorities, spotting errors in AI answers.<br>
-4️⃣ Model AI-disclosure guidelines for law schools and journals.</p>
-<p>My take: treat a detector flag as a tip, not a verdict. A flag can justify a conversation, asking the student to explain their work and sources. It can&#x27;t justify a penalty by itself. Universities, employers and journals should write that rule down before the first student is accused.</p>
-<p>📎 Resources:<br>
-• LiveLaw: <a href="https://www.livelaw.in/top-stories/no-student-should-be-penalised-based-on-ai-detection-tool-alone-cji-surya-kant-559448" rel="noopener">https://www.livelaw.in/top-stories/no-student-should-be-penalised-based-on-ai-detection-tool-alone-cji-surya-kant-559448</a><br>
-• The study: <a href="https://doi.org/10.1016/j.patter.2023.100779" rel="noopener">https://doi.org/10.1016/j.patter.2023.100779</a></p>
-<p>Has your college or employer ever relied on an AI detector? Did anyone check the result?</p>
-<p>Views are personal; for general information only. The CJI&#x27;s remarks were made in a speech, not a judgment.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7530543335342739457/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
