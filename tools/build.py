@@ -18,6 +18,7 @@ posts = json.load(open(SRC / "posts.json", encoding="utf-8"))
 meta = json.load(open(SRC / "meta.json", encoding="utf-8"))
 
 TOPIC = {
+    "61": "other",
     "60": "surveillance",
     "59": "platforms",
     "0": "surveillance", "57": "deepfakes", "58": "deepfakes", "56": "surveillance", "45": "surveillance", "46": "ai-courts", "47": "ai-courts", "2": "surveillance", "39": "surveillance", "41": "surveillance", "5": "surveillance", "14": "surveillance",
@@ -38,6 +39,7 @@ TOPIC_LABEL = {
     "other": "Tech Law",
 }
 KICKER = {
+    "61": "AI regulation",
     "60": "Privacy & AI wearables",
     "59": "Competition & AI",
     "57": "Deepfakes", "58": "Voice Cloning", "56": "Facial Recognition", "55": "Copyright & AI", "53": "Government Data", "54": "Criminal Law", "52": "Legal Ethics", "51": "Copyright & AI", "50": "AI & the Courts", "49": "DPDP Countdown", "48": "Constitution", "46": "AI Regulation", "47": "AI Law", "45": "Cyber Fraud", "38": "Constitution Day", "40": "Weekly Roundup", "41": "Facial Recognition", "42": "Constitution", "43": "Neurorights", "44": "Mental Sovereignty", "39": "Criminal Law", "1": "Weekly Roundup", "10": "Legal Practice", "12": "Gaming Law", "17": "Cyber Fraud",

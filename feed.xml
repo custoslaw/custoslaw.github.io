@@ -7,7 +7,79 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>India just asked who pays when an AI agent gets it wrong</title>
+<link>https://custoslaw.github.io/posts/india-just-asked-who-pays-when-an-ai-agent-gets-it-wrong.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/india-just-asked-who-pays-when-an-ai-agent-gets-it-wrong.html</guid>
+<pubDate>Sat, 26 Dec 2026 09:00:00 +0530</pubDate>
+<category>Tech Law</category>
+<description>Here is what MeitY&#x27;s AI consultation paper says, and how to respond by 31 January.</description>
+<content:encoded><![CDATA[<p>Here is what MeitY&#x27;s AI consultation paper says, and how to respond by 31 January.</p>
+<p>On 24 December 2026, in the same week the government told the Lok Sabha it had no immediate plan for a comprehensive AI law, MeitY published its consultation paper, &quot;Regulatory Framework for Artificial Intelligence in India&quot;.</p>
+<p>Both statements can be true. The paper does not propose a law. It asks whether we need one, and what it should look like. Anyone can answer, and the deadline is 31 January 2027.</p>
+<p>Here is what is in it, what is missing, and where your comments could matter most.</p>
+<h2>What the paper is</h2>
+<p>→ A 20-page draft with 15 guiding principles and 26 questions, in six groups.<br>
+→ It says it does not represent a final decision of the government.<br>
+→ The options on the table run from stricter enforcement of existing laws, to targeted amendments, sector rules, a framework law, or a comprehensive AI-specific law, or a mix.<br>
+→ Laws it examines include the IT Act, 2000 and IT Rules, 2021, the Bharatiya Nyaya Sanhita, the DPDP Act, the POCSO Act, the Consumer Protection Act and the Copyright Act.</p>
+<p>The six groups of questions:</p>
+<p>1. Harms, risk levels and prohibited uses (Q1-3)<br>
+2. Gaps in existing law, definitions and foreign providers (Q4-7)<br>
+3. Duties by role, AI agents, incident reporting, liability and pre-release testing (Q8-15)<br>
+4. Deepfakes, labelling, automated decisions, privacy, data transfers and copyright (Q16-19)<br>
+5. Institutions, access to computing power and supervised trials (Q20-22)<br>
+6. The IndiaAI Safety Institute, a safety fund and training (Q23-26)</p>
+<h2>The big idea: duties follow the role</h2>
+<p>The paper does not want &quot;blanket liability for every harmful output&quot;. But it is equally clear that relying on AI is not, by itself, an excuse.</p>
+<p>→ Accountability would reach beyond model builders to application developers, system integrators, companies that deploy AI, platforms and end users.<br>
+→ Each actor&#x27;s duties would depend on what it does, knows and controls, and whether it could have prevented the harm.<br>
+→ Fine-tuning, substantially changing, integrating, rebranding or repurposing a model may shift duties onto you, including those of a provider.<br>
+→ It asks about rebuttable presumptions of responsibility, safe harbours, and consumer rights that no contract should be able to take away.</p>
+<p>For Indian startups that build on foreign models, this is the most important part. If you fine-tune or rebrand a model, you may end up answering for it.</p>
+<h2>AI agents: who answers when the agent goes too far?</h2>
+<p>This is the question in the title, and the paper takes it seriously. It notes that agents which start payments, share data or give consent through India&#x27;s digital public infrastructure complicate accountability, especially when they exceed the authority given to them or are manipulated by someone else.</p>
+<p>Its answer: legal responsibility should remain traceable to whoever grants or exercises the authority. Proposed safeguards for agents:</p>
+<p>→ Verifiable identity<br>
+→ Limited, revocable permissions<br>
+→ Logs of what the agent did<br>
+→ Human approval for specified actions<br>
+→ A way to suspend the agent quickly</p>
+<p>It also asks a question every privacy lawyer should answer: when may an agent give or manage consent on a person&#x27;s behalf?</p>
+<p>This connects directly to this week&#x27;s WhatsApp story. Meta&#x27;s agent, Muse, shops, books travel and handles refunds inside WhatsApp. These are exactly the kinds of delegated actions the paper is worried about.</p>
+<h2>Decisions about people</h2>
+<p>For high-impact decisions in jobs, education, health, finance and public services, the paper floats three safeguards: telling people AI was used, meaningful human review, and a way to challenge the result.</p>
+<p>Two points stand out. Fairness checks should reflect Indian conditions, including caste, gender, language and disability. And if a company cannot give adequate reasons for an AI decision, restrictions on using AI for that decision may be needed.</p>
+<h2>Deepfakes, frontier models and foreign firms</h2>
+<p>→ Synthetic media: visible labels, metadata, watermarking and content credentials are all on the table. The paper accepts that no single detection method will work everywhere, and that satire, research and art need protection.<br>
+→ Frontier models: Q13 asks whether the most capable general-purpose models should face mandatory safety and security testing before release in India, triggered by capability, scale, compute or reach.<br>
+→ Foreign providers: Q7 asks whether they should appoint an Indian representative where appropriate.</p>
+<h2>The IndiaAI Safety Institute</h2>
+<p>The Institute would start as an adviser to the government and sector regulators, doing model evaluations, incident monitoring and safety research. Any power to approve, investigate or enforce would need a clear legal basis. A separate AI Safety Fund is proposed for research and independent testing.</p>
+<h2>What the paper does not say</h2>
+<p>→ No draft legal text.<br>
+→ No fines or penalties.<br>
+→ No timeline for a decision after 31 January.<br>
+→ No licensing or payment model for creators whose work trains AI.</p>
+<p>So this is a list of questions, not a bill. That is the reason to respond now: the answers MeitY receives will shape the first draft.</p>
+<h2>How to respond</h2>
+<p>→ Deadline: 31 January 2027.<br>
+→ File on the MyGov InnovateIndia portal, in PDF or JPEG format, or email ai.regulation@meity.gov.in.<br>
+→ Name the question you are answering. Where possible, set out the harm, the existing law, the gap and your proposed measure, with reasons and evidence.<br>
+→ Submissions are confidential by default. Mark anything commercially sensitive and explain why. MeitY may publish extracts without naming you.</p>
+<h2>My take</h2>
+<p>The paper gets the structure right: duties that follow the role, not the label, and safeguards for agents that act in our name. Three points I would press in a response:</p>
+<p>1. Agent consent must fit the DPDP Act.<br>
+The Act already requires consent to be free, specific, informed and given by a clear affirmative action, and it has its own consent manager system. An AI agent &quot;consenting&quot; for a user must not become a way around that.</p>
+<p>2. A right to reasons, not just review.<br>
+Human review means little if no one can explain the decision. The rule that AI should not be used where reasons cannot be given deserves to be a firm rule, not an option.</p>
+<p>3. The Safety Institute needs a statute.<br>
+The paper itself says enforcement powers need a clear legal basis. If the Institute is to test models or demand logs, Parliament should give it those powers, with limits, rather than leave them to executive guidelines.</p>
+<p>If you build, deploy or advise on AI in India, this is your chance to shape the first draft.</p>
+<p>Which question would you answer first?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: MeitY consultation paper &quot;Regulatory Framework for Artificial Intelligence in India&quot; (24 December 2026), as reported by PPC Land, Business Standard, PTI (via ETV Bharat and The Hans India), Elets and Digit; MeitY written reply in the Lok Sabha (23 December 2026), as reported by ANI; DPDP Act, 2023 (s. 6).</p>]]></content:encoded>
+</item>
 <item>
 <title>A Dutch court just banned Meta&#x27;s smart glasses. Could an Indian court do the same?</title>
 <link>https://custoslaw.github.io/posts/a-dutch-court-just-banned-meta-s-smart-glasses-could-an.html</link>
@@ -1121,36 +1193,6 @@ The order, as reported, protects her moral rights under the Copyright Act. Under
 <p>Should a machine ever restrict a news report before a person has looked at it?</p>
 <p>Views are personal and for general information only; not legal advice. The petition&#x27;s claims are yet to be answered by the Union and Meta.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531227846032257024/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Human in the loop, or human rubber stamp?</title>
-<link>https://custoslaw.github.io/posts/human-in-the-loop-or-human-rubber-stamp.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/human-in-the-loop-or-human-rubber-stamp.html</guid>
-<pubDate>Tue, 24 Nov 2026 09:00:00 +0530</pubDate>
-<category>AI &amp; the Courts</category>
-<description>Last week, Lord Sales, Deputy President of the UK Supreme Court, said something most judges avoid saying out loud: AI could one day decide some court cases.</description>
-<content:encoded><![CDATA[<p>Last week, Lord Sales, Deputy President of the UK Supreme Court, said something most judges avoid saying out loud: AI could one day decide some court cases.</p>
-<p>&quot;For low-value civil disputes, we may eventually accept forms of automated determination, particularly where parties agree.&quot;</p>
-<p>His reason is practical. Courts are facing a &quot;tsunami&quot; of claims written and filed with AI, and he thinks courts may have to use AI to cope.</p>
-<p>But the more important part of his speech was a warning:</p>
-<p>&quot;The &#x27;human in the loop&#x27; can gradually become the human rubber stamp.&quot;</p>
-<p>He calls it automation bias: &quot;the tendency to accept the machine&#x27;s answer precisely because the machine usually gets things right.&quot; The long-term danger, he said, is that people &quot;gradually lose the ability to know whether it has got the answer wrong.&quot;</p>
-<p>He also asked a question every law firm should answer. If AI does the research and first drafts that juniors used to do, &quot;Where does the experienced senior lawyer come from?&quot; In his words, the slower human process was producing &quot;today&#x27;s legal work and tomorrow&#x27;s lawyer.&quot;</p>
-<p>India has drawn a harder line:<br>
-→ July 2025: the Kerala High Court&#x27;s AI policy bars district courts from using AI to arrive at findings, reliefs, orders or judgments.<br>
-→ June 2026: the Supreme Court&#x27;s AI Committee published draft Regulations for Use of AI in Courts, 2026, proposing a complete ban on AI deciding judicial outcomes, built on &quot;human primacy&quot;. Lawyers would have to disclose AI-assisted filings.<br>
-→ The CJI has said AI can help with research and managing work, but judgment must stay with judges.</p>
-<p>I think India is right to keep AI out of deciding cases for now. But a ban on AI verdicts does not solve the quieter problem Lord Sales describes. That problem sits with us: lawyers who accept a polished draft because it is usually right.</p>
-<p>For young lawyers like me, a few habits help:<br>
-1. Do some work the slow way. Draft a few pleadings and research notes yourself.<br>
-2. Read AI output like the other side&#x27;s draft. Look for what is wrong, missing or invented.<br>
-3. Verify every citation and quotation against the official report.<br>
-4. Expect to disclose AI use. The draft rules would require it.</p>
-<p>Speed is useful. Judgment is the job.</p>
-<p>Would you accept an AI decision in a small claim if both sides agreed? I&#x27;d like to hear from lawyers and non-lawyers.</p>
-<p>The full breakdown is in the slides.</p>
-<p>Views are personal and for general information only; not legal advice.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7530915322237980672/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
