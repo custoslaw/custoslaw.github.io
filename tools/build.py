@@ -18,6 +18,7 @@ posts = json.load(open(SRC / "posts.json", encoding="utf-8"))
 meta = json.load(open(SRC / "meta.json", encoding="utf-8"))
 
 TOPIC = {
+    "62": "other",
     "61": "other",
     "60": "surveillance",
     "59": "platforms",
@@ -39,6 +40,7 @@ TOPIC_LABEL = {
     "other": "Tech Law",
 }
 KICKER = {
+    "62": "Weekly Roundup",
     "61": "AI regulation",
     "60": "Privacy & AI wearables",
     "59": "Competition & AI",

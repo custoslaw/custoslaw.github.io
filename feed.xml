@@ -7,7 +7,53 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>The week in AI and tech law: 21–27 December 2026</title>
+<link>https://custoslaw.github.io/posts/the-week-in-ai-and-tech-law-21-27-december-2026.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/the-week-in-ai-and-tech-law-21-27-december-2026.html</guid>
+<pubDate>Sun, 27 Dec 2026 09:00:00 +0530</pubDate>
+<category>Tech Law</category>
+<description>Five stories from this week that matter for privacy, free speech and AI in India, with what each one means and what to watch next.</description>
+<content:encoded><![CDATA[<p>Five stories from this week that matter for privacy, free speech and AI in India, with what each one means and what to watch next.</p>
+<h2>1. India&#x27;s two big consultation papers: AI and online safety</h2>
+<p>On 24 December, MeitY published two consultation papers on the same day. Both are open for comments until 31 January 2027.</p>
+<p>The AI paper, &quot;Regulatory Framework for Artificial Intelligence in India&quot;, asks 26 questions, from whether India needs an AI law at all to who answers when an AI agent pays, shares data or gives consent for you and goes too far. It proposes that duties follow each actor&#x27;s role, rejects blanket liability for every harmful output, and says relying on AI is not, by itself, an excuse. It came in the same week the government told the Lok Sabha it had no immediate plan for a comprehensive AI law. Both are true: the paper asks questions, it does not propose a bill.</p>
+<p>The online safety paper is far larger, at about 2,140 pages. Among its proposals:</p>
+<p>→ Ten categories of &quot;online service providers&quot;, with safe harbour kept only for those that meet their safety duties<br>
+→ VPN providers to register with the government and give law enforcement data under their control<br>
+→ Messaging apps to let users reach people on rival services, where technically feasible<br>
+→ Feeds that users can switch off at any time, published source code, and independent audits<br>
+→ Paid recommendations labelled, with the amount received disclosed<br>
+→ Complaints to go first to the platform, then a State-level officer, then a Central authority</p>
+<p>Why it matters: these two papers are the first draft of how India will govern AI and platforms for the next decade. Comments sent now shape what comes next. To respond: ai.regulation@meity.gov.in for the AI paper, onlinesafety@gov.in for the online safety paper, or the MyGov Innovate India portal.</p>
+<p>Read the full analysis of the AI paper: &quot;India just asked who pays when an AI agent gets it wrong&quot; on this site.</p>
+<h2>2. WhatsApp, Meta&#x27;s AI agent and the CCI</h2>
+<p>The Competition Commission of India said it will examine allegations that Meta abuses its dominance by blocking rival AI agents from WhatsApp. Since January 2026, WhatsApp&#x27;s Business API has barred providers whose main product is AI, with Meta deciding who qualifies. On 16 December, Meta launched its own agent, Muse, in India, and Muse stays on WhatsApp. A Jaipur non-profit has asked for an interim order to lift the ban.</p>
+<p>On 24 December, IT Minister Ashwini Vaishnaw said Big Tech companies must comply with the law of the land and cannot place their corporate policies above the Constitution.</p>
+<p>Why it matters: the online safety paper&#x27;s push for messaging apps to connect with rival services, and the CCI&#x27;s review, point the same way. Whoever controls WhatsApp access controls a large part of India&#x27;s AI agent market. Reports also say Muse will share chat summaries and shopping habits with Facebook and Instagram for ads, which raises DPDP questions from May 2027.</p>
+<p>Read the full analysis: &quot;Meta decides which AI you can use on WhatsApp. Now the CCI wants to know why.&quot; on this site.</p>
+<h2>3. A Dutch court bans Meta&#x27;s smart glasses</h2>
+<p>On 24 December, the Amsterdam District Court ordered Meta to stop selling its camera glasses in the Netherlands and barred it from processing footage of people living there, AI training included, without a valid legal basis. Fines of €100,000 a day apply from 18 January 2027. The court found that Meta owes a duty to the people in front of the camera, and that a small recording light is not a real warning. Meta says it will appeal.</p>
+<p>Why it matters: India has its own case. In December, the Delhi High Court stopped a content creator from publishing a video he allegedly recorded secretly of a journalist at a Khan Market café using Ray-Ban Meta glasses, and summoned Meta. Indian law has gaps here: the DPDP Act does not cover personal or domestic use, and no Indian court has yet held a device maker responsible for privacy harms its design makes easy.</p>
+<p>Read the full analysis: &quot;A Dutch court just banned Meta&#x27;s smart glasses. Could an Indian court do the same?&quot; on this site.</p>
+<h2>4. Deepfakes: Madhuri Dixit and Shreya Ghoshal</h2>
+<p>On 23 December, actor Madhuri Dixit asked the Delhi High Court to protect her name, voice, likeness and signature dance steps, and to remove deepfake and explicit AI content. Her plea lists around 400 to 500 URLs. Meta&#x27;s counsel asked for time to check the links. Justice Vikas Mahajan listed the case for 7 January 2027.</p>
+<p>A week earlier, on 17 December, the Bombay High Court gave Shreya Ghoshal interim protection against AI voice cloning. It observed that labelling content as AI-generated does not by itself remove the harm of an unauthorised depiction.</p>
+<p>Why it matters: personality rights have become India&#x27;s working deepfake law, but they are built case by case, mostly for celebrities who can afford to sue. The online safety paper lists deepfakes among the serious harms that should be removed at once. Whether that reaches ordinary people faster than a High Court suit is the question to watch.</p>
+<h2>5. AI in court filings: ₹10,000 costs on a lawyer</h2>
+<p>On 22 December, a Delhi High Court Bench of Justices Prathiba M. Singh and Dinesh Bhatt imposed costs of ₹10,000 on a lawyer whose petition for two Janpath street vendors appeared to be drafted with AI. The list of dates had blanks and still contained an unfilled prompt. The Bench said errors were &quot;writ large&quot; across the synopsis and list of dates, and directed the lawyer to pay the costs to the NDMC within two weeks.</p>
+<p>Why it matters: this follows an order earlier this month in which a judge was asked to explain an order containing an unfilled drafting prompt. AI is now in every chamber. Courts will not punish the use of AI. They will punish filings no one checked.</p>
+<h2>Coming up</h2>
+<p>→ 4 January: Supreme Court reopens after the winter holidays<br>
+→ 7 January: Delhi HC, Madhuri Dixit personality rights case<br>
+→ 18 January: penalties in the Dutch smart-glasses case begin to apply<br>
+→ 20 January: NCPCR draft guidelines for children online, last date for comments<br>
+→ 31 January: last date for comments on MeitY&#x27;s AI and online safety papers</p>
+<p>Dates can change; the case tracker on this site is updated as hearings happen.</p>
+<p>Which of these stories will matter most a year from now?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: MeitY consultation papers of 24 December 2026, as reported by PPC Land, Business Standard, PTI, Business Today and TechBag; ANI (24 December 2026); MediaNama (23 December 2026); Al Jazeera and TechBag on the Amsterdam District Court judgments; Industry Wired and Avenue Mail on the Madhuri Dixit case; Lapaas Voice on the Shreya Ghoshal order; Hindustan Times on the Delhi High Court costs order.</p>]]></content:encoded>
+</item>
 <item>
 <title>India just asked who pays when an AI agent gets it wrong</title>
 <link>https://custoslaw.github.io/posts/india-just-asked-who-pays-when-an-ai-agent-gets-it-wrong.html</link>
@@ -1165,35 +1211,6 @@ The order, as reported, protects her moral rights under the Copyright Act. Under
 <p>Happy Constitution Day.</p>
 <p>Views are personal and for general information only; not legal advice. CJI quotes are from published translations of a Hindi interview.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531599547953926146/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Blocked in 15 minutes. No order. No reasons.</title>
-<link>https://custoslaw.github.io/posts/blocked-in-15-minutes-no-order-no-reasons.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/blocked-in-15-minutes-no-order-no-reasons.html</guid>
-<pubDate>Wed, 25 Nov 2026 09:00:00 +0530</pubDate>
-<category>Platforms &amp; Free Speech</category>
-<description>That is what LiveLaw says happened to its Instagram reels reporting Supreme Court hearings. A reel on the Election Commission&#x27;s affidavit on the electoral roll revision was restricted in…</description>
-<content:encoded><![CDATA[<p>That is what LiveLaw says happened to its Instagram reels reporting Supreme Court hearings. A reel on the Election Commission&#x27;s affidavit on the electoral roll revision was restricted in India within about 15 minutes of posting. Two more court reports followed in the next three days. Another was taken down the night before LiveLaw&#x27;s case was heard.</p>
-<p>LiveLaw says it received no blocking order, no notice and no reasons. Meta said the content &quot;went against local law&quot;.</p>
-<p>On 19 November, the Delhi High Court issued notice on LiveLaw&#x27;s challenge to Rule 4(4) of the IT Rules, 2021.</p>
-<p>What the rule says:<br>
-→ 2021: large platforms had to &quot;endeavour&quot; to use automated tools.<br>
-→ February 2026 amendment: they &quot;shall deploy&quot; automated tools against rape and child sexual abuse material, and against content &quot;exactly identical&quot; to content already removed.<br>
-→ The same amendment cut the takedown window from 36 hours to 3.<br>
-→ Under Rule 7, a platform that fails to comply can lose its safe harbour. For a platform, over-blocking is the safe option.</p>
-<p>The numbers are striking. Meta restricted more than 5.4 million items in India in January–June 2026, against a little over 41,000 in the previous six months.</p>
-<p>What is missing, according to the petition:<br>
-1. No notice to the publisher. Rule 4(4) only requires a notice to users trying to view the content.<br>
-2. Human review is mentioned, but nothing follows if it is skipped.<br>
-3. No order or request is shown to the person whose content is blocked.<br>
-4. The grievance route takes weeks. A news report is stale in hours.</p>
-<p>LiveLaw asks the Court to strike down or read down the &quot;exactly identical&quot; requirement so it excludes news and court reporting, quash two unpublished MeitY advisories of 8 and 10 October 2026, and direct disclosure of the &quot;legal requests&quot; behind the restrictions.</p>
-<p>The Union and Meta have four weeks to reply. The next hearing is on 18 January 2027.</p>
-<p>My view: automated matching makes sense for child sexual abuse material. But when the same machinery restricts journalism and court reporting, it decides what citizens can know without telling anyone why. In Shreya Singhal, the Supreme Court upheld blocking under Section 69A because it came with reasons and a hearing. The question now is whether a mandatory filter can skip both.</p>
-<p>If your own post or page is restricted, ask the platform in writing whether it acted on a government request or on its own systems, and keep screenshots of every notice.</p>
-<p>Should a machine ever restrict a news report before a person has looked at it?</p>
-<p>Views are personal and for general information only; not legal advice. The petition&#x27;s claims are yet to be answered by the Union and Meta.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531227846032257024/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
