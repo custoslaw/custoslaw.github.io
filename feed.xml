@@ -56,6 +56,106 @@
 <p><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7542916835352948736/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 <item>
+<title>An introduction to the Digital Personal Data Protection Act, 2023</title>
+<link>https://custoslaw.github.io/posts/an-introduction-to-the-digital-personal-data-protection-act.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/an-introduction-to-the-digital-personal-data-protection-act.html</guid>
+<pubDate>Sun, 27 Dec 2026 09:00:00 +0530</pubDate>
+<category>Data Protection</category>
+<description>Every time you share your phone number at a shop, sign up for an app or hand over your Aadhaar copy at a bank, someone collects your personal data. Until recently, India had no full law on…</description>
+<content:encoded><![CDATA[<p>Every time you share your phone number at a shop, sign up for an app or hand over your Aadhaar copy at a bank, someone collects your personal data. Until recently, India had no full law on what they could do with it. The Digital Personal Data Protection Act, 2023 (the DPDP Act) is that law.</p>
+<p>This is a plain-language introduction: what the Act covers, who it applies to, what it requires, what rights it gives you, and when it starts. It is a starting point, not a substitute for reading the Act and the Rules.</p>
+<h2>How we got here</h2>
+<p>→ 2017: In K.S. Puttaswamy v. Union of India, a nine-judge Bench of the Supreme Court held that privacy, including informational privacy, is a fundamental right under Article 21. The Court noted the need for a data protection law.<br>
+→ 2018 to 2022: Several drafts followed, including the Personal Data Protection Bill, 2019, which was withdrawn in 2022.<br>
+→ August 2023: Parliament passed the DPDP Act, and it received the President&#x27;s assent on 11 August 2023.<br>
+→ November 2025: The Digital Personal Data Protection Rules, 2025 were notified, setting out the details and a phased start.</p>
+<p>Before this, the main protection came from Section 43A of the IT Act, 2000 and the 2011 &quot;SPDI Rules&quot;, which covered only certain sensitive data held by companies. The DPDP Act removes Section 43A and replaces that patchwork with one law.</p>
+<h2>Key words you need to know</h2>
+<p>→ Personal data: any data about an individual who can be identified by or in relation to it.<br>
+→ Data Principal: the person the data is about. For a child, this includes the parent or lawful guardian.<br>
+→ Data Fiduciary: anyone who decides why and how personal data is processed, alone or with others. A bank, a hospital, an app, a school or a government department can all be Data Fiduciaries.<br>
+→ Data Processor: anyone who processes data on behalf of a Data Fiduciary, such as a cloud or payroll vendor.<br>
+→ Significant Data Fiduciary: a Data Fiduciary the government notifies as significant, based on factors such as the volume and sensitivity of data and the risk to people&#x27;s rights. These have extra duties.<br>
+→ Consent Manager: a registered platform that lets a person give, manage, review and withdraw consent across many businesses from one place.<br>
+→ Data Protection Board of India: the body that enforces the Act.</p>
+<h2>What the Act covers, and what it does not</h2>
+<p>The Act applies to digital personal data processed in India. That includes data collected in digital form, and data collected on paper and later digitised (Section 3).</p>
+<p>It also applies to processing outside India if it is connected with offering goods or services to people in India. A foreign app selling to Indian users is covered.</p>
+<p>It does not apply to:<br>
+→ Personal data processed by an individual for a personal or domestic purpose<br>
+→ Personal data that a person has made publicly available, or that someone else has made public under a legal duty</p>
+<p>Paper records that are never digitised are also outside the Act.</p>
+<h2>When can personal data be processed?</h2>
+<p>Under Section 4, personal data can be processed only for a lawful purpose, and only on one of two grounds: consent, or a &quot;legitimate use&quot;.</p>
+<p>1. Consent (Section 6)<br>
+Consent must be free, specific, informed, unconditional and unambiguous, given by a clear affirmative action. It covers only the data needed for the stated purpose. Pre-ticked boxes and silence do not count. A person can withdraw consent at any time, and withdrawing must be as easy as giving it.</p>
+<p>2. Notice (Section 5)<br>
+Every request for consent must come with, or after, a notice. It must say what data is collected and why, how to withdraw consent and raise a grievance, and how to complain to the Board. The person must be able to read it in English or any of the 22 languages in the Eighth Schedule to the Constitution.</p>
+<p>3. Legitimate uses (Section 7)<br>
+Some processing does not need consent. Examples include data a person gives voluntarily for a specified purpose without objecting to its use, State benefits and subsidies, compliance with a law or a court order, medical emergencies, epidemics and disasters, and certain employment purposes.</p>
+<h2>What businesses must do</h2>
+<p>Section 8 sets the general duties of every Data Fiduciary:</p>
+<p>→ Be responsible for compliance, even when a processor does the work<br>
+→ Keep data complete, accurate and consistent where it is used to make decisions about the person<br>
+→ Take reasonable security safeguards to prevent a personal data breach<br>
+→ Report any breach to the Board and to each affected person<br>
+→ Erase data once the purpose is served or consent is withdrawn, unless a law requires it to be kept<br>
+→ Publish the contact details of a person who can answer questions about data processing<br>
+→ Set up an effective grievance process</p>
+<p>The Rules add detail. After a breach, a business must inform affected people without delay and send the Board a detailed report within 72 hours. Large e-commerce, online gaming and social media platforms above set user numbers must erase a user&#x27;s data after three years of inactivity, with 48 hours&#x27; warning first.</p>
+<p>Significant Data Fiduciaries have extra duties under Section 10: a Data Protection Officer based in India, an independent data auditor, and periodic Data Protection Impact Assessments.</p>
+<h2>Children&#x27;s data</h2>
+<p>The Act treats everyone under 18 as a child (Section 2). Under Section 9:</p>
+<p>→ Processing a child&#x27;s data needs verifiable consent from a parent or lawful guardian<br>
+→ Businesses must not process data in a way likely to harm a child&#x27;s well-being<br>
+→ Tracking, behavioural monitoring and targeted advertising aimed at children are not allowed</p>
+<p>The same parental consent rule applies to persons with disabilities who have a lawful guardian. The Rules exempt some classes, such as healthcare and educational institutions, for specified purposes.</p>
+<h2>Your rights as a Data Principal</h2>
+<p>1. Right to information (Section 11): a summary of your data being processed, what is done with it, and who else it has been shared with.<br>
+2. Right to correction and erasure (Section 12): to correct, complete, update or erase your data.<br>
+3. Right to grievance redressal (Section 13): the business must answer your complaint, and you must use this route before going to the Board.<br>
+4. Right to nominate (Section 14): to name someone to exercise your rights if you die or cannot act.</p>
+<p>The Act also places duties on Data Principals (Section 15). You must not impersonate others, suppress material information, or file false or frivolous complaints. Breaching these can attract a penalty of up to ₹10,000.</p>
+<h2>Sending data abroad</h2>
+<p>Section 16 takes a &quot;negative list&quot; approach. Data can be transferred outside India unless the government restricts transfers to a particular country. Sector laws with stricter rules, such as RBI&#x27;s data localisation directions, continue to apply.</p>
+<h2>Exemptions</h2>
+<p>Section 17 exempts certain processing from most of the Act, including processing to enforce legal rights, by courts and tribunals, and for preventing, detecting, investigating or prosecuting offences. The government can also exempt its own agencies in the interests of sovereignty, security, public order and similar grounds.</p>
+<p>These exemptions are among the most debated parts of the Act. Critics say they are too wide and lack independent oversight. The government says they are needed for security and governance.</p>
+<h2>The Data Protection Board and penalties</h2>
+<p>The Board is a digital office: complaints, hearings and orders are meant to happen online. It can inquire into breaches, order urgent measures and impose penalties. Its orders can be appealed to the Telecom Disputes Settlement and Appellate Tribunal (TDSAT) within 60 days (Section 29).</p>
+<p>The Act does not provide compensation to the affected person. It imposes penalties, paid to the government. The maximum amounts are set out in the Schedule:</p>
+<p>→ Up to ₹250 crore: failing to take reasonable security safeguards to prevent a breach<br>
+→ Up to ₹200 crore: failing to report a breach to the Board or affected people<br>
+→ Up to ₹200 crore: breaching the duties on children&#x27;s data<br>
+→ Up to ₹150 crore: breaching the extra duties of Significant Data Fiduciaries<br>
+→ Up to ₹50 crore: other breaches of the Act or Rules<br>
+→ Up to ₹10,000: breach of a Data Principal&#x27;s duties</p>
+<h2>The RTI change</h2>
+<p>Section 44(3) amends Section 8(1)(j) of the Right to Information Act, 2005. Before, personal information could be disclosed if the larger public interest justified it. After the amendment, the exemption for personal information no longer has that public interest test.</p>
+<p>Journalists and RTI activists say this will make it harder to obtain information about public officials. The change has been challenged in the Supreme Court, and the case is pending.</p>
+<h2>When does it all start?</h2>
+<p>The Act and the Rules are coming into force in three stages:</p>
+<p>→ 13 November 2025: definitions, the Data Protection Board and related provisions<br>
+→ 13 November 2026: registration of Consent Managers<br>
+→ 13 May 2027: most duties of businesses, including notice, consent, security, breach reporting, children&#x27;s data and rights (some advisers count it as 14 May)</p>
+<p>So, for most businesses, the real deadline is about five months away.</p>
+<h2>What to do now</h2>
+<p>For individuals:<br>
+→ Read the privacy notices of apps you use most, and check what you agreed to<br>
+→ From May 2027, use your rights to ask what data a business holds about you, and to correct or erase it</p>
+<p>For businesses:<br>
+→ Map what personal data you collect, why, and where it goes<br>
+→ Rewrite your privacy notice and consent flows to meet Sections 5 and 6<br>
+→ Prepare a breach response plan that can meet the 72-hour report<br>
+→ Check whether you process children&#x27;s data, and how you will verify parental consent<br>
+→ Review contracts with your data processors</p>
+<p>The DPDP countdown series on this site takes these duties one at a time, and the DPDP business checklist and readiness checker in the Toolkit can help you start.</p>
+<h2>My take</h2>
+<p>The DPDP Act is a short, principle-based law. That makes it easier to read than Europe&#x27;s GDPR, but it leaves much to the Rules, the government and the Board. Three things will decide whether it works: how independent and well-staffed the Board is, how narrowly the government uses its power to exempt its own agencies, and whether ordinary people know they have rights to use.</p>
+<p>Have you ever asked a company what data it holds about you?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: Digital Personal Data Protection Act, 2023 (Act No. 22 of 2023), ss. 2-17, 29, 33, 44 and the Schedule; Digital Personal Data Protection Rules, 2025 and the PIB backgrounder of 17 November 2025; K.S. Puttaswamy v. Union of India (2017) 10 SCC 1.</p>]]></content:encoded>
+</item>
+<item>
 <title>India just asked who pays when an AI agent gets it wrong</title>
 <link>https://custoslaw.github.io/posts/india-just-asked-who-pays-when-an-ai-agent-gets-it-wrong.html</link>
 <guid isPermaLink="true">https://custoslaw.github.io/posts/india-just-asked-who-pays-when-an-ai-agent-gets-it-wrong.html</guid>
@@ -1189,29 +1289,6 @@ The order, as reported, protects her moral rights under the Copyright Act. Under
 <p>The full article, with the cases cited and updates as the Delhi High Court hears this, is on Custos (link in the first comment).</p>
 <p>Views are personal and for general information only; not legal advice.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532031621978447872/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Old rights, new threats: the Constitution at 77</title>
-<link>https://custoslaw.github.io/posts/old-rights-new-threats-the-constitution-at-77.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/old-rights-new-threats-the-constitution-at-77.html</guid>
-<pubDate>Thu, 26 Nov 2026 09:00:00 +0530</pubDate>
-<category>Tech Law</category>
-<description>On the eve of Constitution Day, Chief Justice of India Surya Kant said something every lawyer should take seriously:</description>
-<content:encoded><![CDATA[<p>On the eve of Constitution Day, Chief Justice of India Surya Kant said something every lawyer should take seriously:</p>
-<p>&quot;Today, we are dealing with artificial intelligence, technological challenges, and global issues. Geographical boundaries have become increasingly irrelevant.&quot;</p>
-<p>He called digital arrest scams &quot;digital dacoities&quot;, said courts must meet them with innovative technological solutions, and asked whether the judiciary is equipped for AI. He also stressed that justice must stay timely and affordable.</p>
-<p>Our fundamental rights were written for people facing power. In 2026, that power is often a scam network, a content filter or an algorithm. Here is where those rights are being tested this year:</p>
-<p>→ Article 21, life and dignity: digital arrest scams. On 29 October, the Supreme Court said the RBI&#x27;s new rules must make banks compensate victims, at least the amount lost, where a failure of due diligence enabled the fraud.</p>
-<p>→ Article 19(1)(a), free speech: LiveLaw says its Instagram reels on Supreme Court hearings were restricted within about 15 minutes, with no order, notice or reasons. Its challenge to automated filtering under Rule 4(4) of the IT Rules is before the Delhi High Court.</p>
-<p>→ Article 21, privacy: the Supreme Court has issued notice on a petition questioning police use of facial recognition at protest sites without a law authorising it. Puttaswamy requires a law, a legitimate aim and proportionate means.</p>
-<p>→ Article 14, fair process: the Telangana High Court suspended a Collector&#x27;s land order said to have been passed with AI tools without verifying facts. The Supreme Court&#x27;s draft rules propose a complete ban on AI deciding cases.</p>
-<p>The CJI also pointed to Articles 32 and 226, the writ powers of the Supreme Court and High Courts, as the guardians of these rights. In most tech cases, though, the route starts lower down: 1930 and your bank for fraud, the platform&#x27;s grievance officer and the Grievance Appellate Committee for blocked content, and the High Court when the State acts without law or reasons.</p>
-<p>My view: the Constitution doesn&#x27;t need rewriting for AI. It needs applying, quickly and affordably, to harms that move faster than our procedures.</p>
-<p>Which right do you think technology tests most?</p>
-<p>The full article, with links to each case and what to do if you are affected, is on my website (link in the first comment).</p>
-<p>Happy Constitution Day.</p>
-<p>Views are personal and for general information only; not legal advice. CJI quotes are from published translations of a Hindi interview.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7531599547953926146/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
