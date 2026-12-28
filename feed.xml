@@ -7,7 +7,63 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Sun, 27 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Verify yourself or lose your post? India&#x27;s online safety paper and free speech</title>
+<link>https://custoslaw.github.io/posts/verify-yourself-or-lose-your-post-india-s-online-safety.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/verify-yourself-or-lose-your-post-india-s-online-safety.html</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:00 +0530</pubDate>
+<category>Platforms &amp; Free Speech</category>
+<description>MeitY&#x27;s Consultation Paper on Online Safety, published on 24 December 2026, runs to about 2,140 pages. Most coverage has focused on two headlines: VPNs and WhatsApp. The proposals with the…</description>
+<content:encoded><![CDATA[<p>MeitY&#x27;s Consultation Paper on Online Safety, published on 24 December 2026, runs to about 2,140 pages. Most coverage has focused on two headlines: VPNs and WhatsApp. The proposals with the biggest effect on everyday speech are quieter: who must verify their identity, and what happens to your post when someone complains about it.</p>
+<p>This is not a law. Nothing changes on your phone today. But the answers MeitY receives by 31 January 2027 will shape what comes next. Here is what the paper proposes, how it fits with our Constitution, and what I think should change.</p>
+<h2>The problem the paper is trying to solve</h2>
+<p>The harms are real, and the paper does not exaggerate them.</p>
+<p>→ The IT Minister said over 66 lakh complaints of digital arrest and cyber fraud were reported in the last five years, with losses of about ₹55,000 crore.<br>
+→ He cited UN and UNICEF findings that about one in five children across 21 countries faced online sexual abuse or exploitation in a year.<br>
+→ Scam accounts, bots and deepfakes spread faster than any takedown process built for them.</p>
+<p>Any criticism has to start here. The question is not whether India should act, but whether these particular measures are the right ones.</p>
+<h2>The five proposals that matter for speech</h2>
+<p>1. Verification<br>
+Messaging apps, shopping sites and online directories would have to verify users. Elsewhere, the paper calls verification voluntary: those who opt in get a visible mark. It says real names are not required and that genuine, good-faith pseudonyms remain allowed. It does not say what proof of identity would count, or who would hold it.</p>
+<p>2. Different treatment of complaints<br>
+As reported, a complaint against a post by an unverified user could lead to immediate takedown. A verified user would first get a chance to respond, and then the platform decides. Child sexual abuse material, non-consensual intimate images, deepfakes and digital arrest scams would be removed at once, on a separate track.</p>
+<p>3. VPNs<br>
+VPN providers would have to register with the government and give data and assistance to law enforcement. Reports differ on whether individual users would also be registered. CERT-In&#x27;s 2022 directions already require VPN providers to keep customer records for five years.</p>
+<p>4. Messaging interoperability<br>
+WhatsApp and other messaging services would have to carry messages to rival apps, such as Zoho&#x27;s Arattai, where technically feasible.</p>
+<p>5. Feeds and complaints<br>
+Users could switch off recommendation algorithms. Complaints would go first to the platform, then to a State-level officer, then to a Central authority. Platforms that meet their duties would keep safe harbour.</p>
+<h2>Testing it against the Constitution</h2>
+<p>Three Supreme Court judgments set the frame.</p>
+<p>1. Puttaswamy (2017): privacy and proportionality<br>
+Privacy, including informational privacy, is a fundamental right. Any intrusion must be backed by law, serve a legitimate aim, be suitable, be the least restrictive measure available, and be balanced against the harm to the right. The Aadhaar judgment (2018) applied this test and struck down the mandatory linking of mobile numbers to Aadhaar.</p>
+<p>2. Shreya Singhal (2015): free speech and private complaints<br>
+The Court struck down Section 66A of the IT Act and read down Section 79. Platforms must act on a court order or a government notification, not simply on a private complaint, because they cannot be expected to judge the legality of millions of posts. Speech can be restricted only on the grounds listed in Article 19(2).</p>
+<p>3. Anuradha Bhasin (2020): restrictions online must be proportionate<br>
+Restrictions on speech and access online must be necessary, the least restrictive option, and open to review.</p>
+<h2>Where the proposals run into trouble</h2>
+<p>→ Two-tier due process. Removing an unverified user&#x27;s post on a complaint alone, while a verified user is heard first, makes the right to be heard depend on handing over your identity. A critic, a whistleblower or a parody account is most likely to stay unverified, and most likely to be targeted by complaints. That sits uneasily with Shreya Singhal.</p>
+<p>→ &quot;Voluntary&quot; verification. If unverified users get weaker protection, verification is voluntary only in name. Under Puttaswamy, the government must show a less intrusive option would not work. The paper does not yet do that.</p>
+<p>→ VPN user registration. Registering VPN providers is a reasonable start. Registering every user would remove one of the few tools journalists, lawyers and ordinary people have to protect their privacy, and would be hard to call the least restrictive measure.</p>
+<p>→ Interoperability and encryption. Letting WhatsApp users message Arattai users would help competition. But end-to-end encryption between different apps is a hard technical problem. If interoperability weakens encryption, it trades one public good for another. WhatsApp challenged the traceability rule in the IT Rules, 2021 before the Delhi High Court in 2021 for this very reason.</p>
+<h2>What works</h2>
+<p>→ Fast removal for clearly illegal content, such as child abuse material, non-consensual intimate images and scams, is justified and overdue.<br>
+→ A switch-off for recommendation feeds gives users real choice.<br>
+→ A clear appeal path, from platform to State officer to Central authority, is better than today&#x27;s patchwork.<br>
+→ Saying that pseudonyms remain allowed is important, and should be written into any final text.</p>
+<h2>My take</h2>
+<p>India needs an online safety law, and this paper takes the harms seriously. But safety and anonymity are not opposites. Three changes would make the framework stronger and more likely to survive in court:</p>
+<p>1. Same process for everyone.<br>
+Outside clearly illegal categories, every user should get notice and a chance to respond before removal, verified or not.</p>
+<p>2. Verification should be genuinely optional.<br>
+No loss of rights for choosing not to verify, and strict limits on who holds identity data and for how long.</p>
+<p>3. No registration of VPN users.<br>
+Register providers, require lawful orders for data, and leave individual users alone.</p>
+<p>If you care about free speech online, this is the moment to say so. Comments go to onlinesafety@gov.in or through the MyGov Innovate India portal by 31 January 2027.</p>
+<p>Should you have to prove who you are to keep your post online?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: MeitY Consultation Paper on Online Safety in India (24 December 2026), as reported by Tech Times, TechBag, Informeia, Inc42, The Hindu and PPC Land; K.S. Puttaswamy v. Union of India (2017) 10 SCC 1; K.S. Puttaswamy (Aadhaar) v. Union of India (2019) 1 SCC 1; Shreya Singhal v. Union of India (2015) 5 SCC 1; Anuradha Bhasin v. Union of India (2020) 3 SCC 637; CERT-In directions of 28 April 2022.</p>]]></content:encoded>
+</item>
 <item>
 <title>The week in AI and tech law: 21–27 December 2026</title>
 <link>https://custoslaw.github.io/posts/the-week-in-ai-and-tech-law-21-27-december-2026.html</link>
@@ -1265,30 +1321,6 @@ The order, as reported, protects her moral rights under the Copyright Act. Under
 <p>Which of these stories will matter most a year from now?</p>
 <p>Views are personal and for general information only; not legal advice.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532325548220366848/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>Can the police make you unlock your phone?</title>
-<link>https://custoslaw.github.io/posts/can-the-police-make-you-unlock-your-phone.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/can-the-police-make-you-unlock-your-phone.html</guid>
-<pubDate>Fri, 27 Nov 2026 09:00:00 +0530</pubDate>
-<category>Surveillance &amp; Privacy</category>
-<description>On 20 November, the Supreme Court declined to answer that question, for now.</description>
-<content:encoded><![CDATA[<p>On 20 November, the Supreme Court declined to answer that question, for now.</p>
-<p>The case is Prashant Chaubey v. State (NCT of Delhi). While hearing his anticipatory bail plea on 1 October, the Delhi High Court directed him to hand over his laptop and mobile phone to the investigating officer, along with their passwords.</p>
-<p>He went to the Supreme Court, arguing that forcing an accused to disclose a password is self-incrimination barred by Article 20(3). A Bench of Justices Ujjal Bhuyan and Atul S. Chandurkar said the High Court, where the bail plea is still pending, should decide that question first. His protection from arrest continues until then.</p>
-<p>So where does the law stand?</p>
-<p>→ Article 20(3): no person accused of an offence shall be compelled to be a witness against himself.</p>
-<p>→ Kathi Kalu Oghad (1961): fingerprints, handwriting and signature samples are not &quot;being a witness&quot;. Only conveying personal knowledge is.</p>
-<p>→ Selvi (2010): narco-analysis, polygraph and brain-mapping tests without consent violate Articles 20(3) and 21.</p>
-<p>→ Virendra Khanna (Karnataka HC, 2021): giving a password, passcode or biometrics is not testimonial compulsion. The Kerala High Court is reported to have taken a similar view.</p>
-<p>→ A Delhi CBI special court (2022) was reported to draw a line: unlocking by fingerprint or face can be directed, but not forcing the accused to type the password or draw the pattern.</p>
-<p>The real question is whether a password is a key, like a fingerprint, or knowledge from the mind, like an answer to a question. A fingerprint exists in your body. A password exists only in your memory.</p>
-<p>And a phone is not a diary. It holds chats, photos, bank apps, health records and other people&#x27;s data. Even where unlocking is allowed, Puttaswamy requires the search itself to have a law behind it and to be necessary and proportionate.</p>
-<p>Until the Supreme Court settles it, the answer depends on which court you are in.</p>
-<p>Should a password be treated like a fingerprint or like a statement?</p>
-<p>The full article, with the cases cited and updates as the Delhi High Court hears this, is on Custos (link in the first comment).</p>
-<p>Views are personal and for general information only; not legal advice.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532031621978447872/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
