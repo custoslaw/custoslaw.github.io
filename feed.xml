@@ -7,7 +7,54 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Tue, 29 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0530</lastBuildDate>
+<item>
+<title>Verifiable parental consent: can it work in India?</title>
+<link>https://custoslaw.github.io/posts/verifiable-parental-consent-can-it-work-in-india.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/verifiable-parental-consent-can-it-work-in-india.html</guid>
+<pubDate>Wed, 30 Dec 2026 09:00:00 +0530</pubDate>
+<category>Data Protection</category>
+<description>From 13 May 2027, any business that wants to process the personal data of someone under 18 in India will first need the &quot;verifiable consent&quot; of that child&#x27;s parent. The rule is simple to…</description>
+<content:encoded><![CDATA[<p>From 13 May 2027, any business that wants to process the personal data of someone under 18 in India will first need the &quot;verifiable consent&quot; of that child&#x27;s parent. The rule is simple to state. It is much harder to carry out. To ask for a parent&#x27;s consent, a platform first has to know that the user is a child, and then has to know that the person approving is really an adult parent. Both steps mean collecting more data about people, which a privacy law is meant to limit. This piece explains what the law requires, what the Supreme Court did on 10 December 2026, and how other countries handle it.</p>
+<h2>What the DPDP Act says</h2>
+<p>The Digital Personal Data Protection Act, 2023 defines a child as anyone who has not completed 18 years (section 2(f)). That is a higher age than in most countries. Section 9 then sets three rules for children&#x27;s data:</p>
+<p>→ Section 9(1): before processing a child&#x27;s personal data, the Data Fiduciary (the business or body deciding why and how data is processed) must get the verifiable consent of the parent or lawful guardian.<br>
+→ Section 9(2): no processing that is likely to cause a detrimental effect on the well-being of a child.<br>
+→ Section 9(3): no tracking, behavioural monitoring or targeted advertising directed at children.</p>
+<p>Sections 9(4) and 9(5) let the Government exempt certain classes of businesses or purposes, and even allow a lower age for a business whose processing is shown to be verifiably safe. Breach of the children&#x27;s obligations can attract a penalty of up to ₹200 crore. Section 9 and the related Rules come into force on 13 May 2027, eighteen months after the DPDP Rules were notified in November 2025.</p>
+<h2>How the Rules expect consent to be verified</h2>
+<p>Rule 10 of the DPDP Rules, 2025 fills in the detail. A Data Fiduciary must adopt &quot;appropriate technical and organisational measures&quot; to make sure that verifiable parental consent is obtained before any of a child&#x27;s data is processed. It must also do due diligence to check that the person who says they are the parent is an identifiable adult.</p>
+<p>The Rules give two ways of doing that check:</p>
+<p>→ By relying on reliable details of identity and age that the business already holds, for example where the parent is already a registered user of the same platform.<br>
+→ By using identity and age details the person voluntarily provides, or a virtual token mapped to such details, issued by an entity entrusted by law or by the Central or State Government with that task. The definition expressly includes details made available and verified through a Digital Locker service provider.</p>
+<p>Rule 12 and the Fourth Schedule then carve out exceptions from the consent and tracking rules. These cover, among others, hospitals and health professionals treating a child, educational institutions and crèches monitoring children for their activities or safety, school transport tracking a child&#x27;s location during travel, government bodies acting under law in a child&#x27;s interest, creating an email account (limited to email communication), and, notably, the processing needed to confirm that a user is not a child at all. That last exception is an admission built into the Rules: age checking itself requires processing data.</p>
+<h2>The practical problem</h2>
+<p>Three difficulties stand out.</p>
+<p>First, the age gate. A platform cannot ask a parent for consent unless it knows which users are children. Self-declaration (&quot;I am over 18&quot;) is easy to lie about. Stronger checks, such as identity documents, DigiLocker tokens or face-based age estimation, mean that adults too must prove their age, and the platform (or a vendor) learns more about everyone.</p>
+<p>Second, the parent link. Proving that an adult is an adult is not the same as proving that this adult is this child&#x27;s parent. The Rules ask for due diligence that the person is an identifiable adult; they do not set up a register linking parents and children.</p>
+<p>Third, reach and exclusion. Many Indian families share one phone, and not every parent is comfortable with DigiLocker or online verification. A system that works smoothly for urban users with linked accounts could shut out children from poorer or rural homes, or push them to use an adult&#x27;s account, which defeats the purpose.</p>
+<h2>What the Supreme Court has said</h2>
+<p>The Supreme Court&#x27;s case on online child safety, Just Rights for Children Alliance v. S. Harish, is about stopping child sexual exploitation and abuse material (CSEAM), not about the DPDP Act. But its October order shapes how any age-gating regime will be judged.</p>
+<p>In its order of 15 October 2026, a Bench of Justices J.B. Pardiwala and K. Vinod Chandran held that access to the internet is a fundamental right of every person, children included, under Article 21 read with Article 19(1)(a). It treated blanket, age-based bans as disproportionate and warned that checking every user&#x27;s age carries its own risk of sensitive data collection. It preferred measures aimed at the harm: a &quot;child mode&quot; with private-by-default settings, a National Hash and URL Database of verified CSEAM, fast removal and reporting, and heavy fines for platforms that fail to act. I wrote about that order at the time (custoslaw.github.io/p/26).</p>
+<h2>What happened on 10 December</h2>
+<p>When the case returned on 10 December 2026, the same Bench heard the Centre&#x27;s progress report. As reported by The Hindu and others, Solicitor General Tushar Mehta told the Court that:</p>
+<p>→ The Indian Cyber Crime Coordination Centre (I4C) has a mechanism on the Sahyog portal through which intermediaries can report CSEAM, and Telegram has already started flagging content through it.<br>
+→ Other large platforms have reportedly agreed to come on board, with technical arrangements still being worked out.<br>
+→ A central repository of hashes (digital fingerprints) of confirmed CSEAM is being built within the Sahyog framework, rather than as a separate platform, and verified hashes are being shared with intermediaries.<br>
+→ Keyword and URL lists are shared through the portal, and an online sexual offender database is being integrated with the NCRB&#x27;s national database.<br>
+→ The Ministry of Electronics and IT is considering a law on AI deepfakes and CSEAM, starting with a consultation paper.</p>
+<p>The Bench asked the Centre to finish its consultations with all the ministries concerned and file a detailed affidavit before the next hearing, reported to be in the first week of March 2027. Justice Pardiwala was reported as saying that &quot;as early as possible, we need to curb this in the larger interest of the nation, in the interest of children.&quot;</p>
+<p>Nothing in the reports of the 10 December hearing touched age verification or parental consent. So the Court has not yet said how the DPDP Act&#x27;s consent rule fits with its own warning against checking everyone&#x27;s age. That question remains open.</p>
+<h2>How other countries handle it</h2>
+<p>→ United States: the Children&#x27;s Online Privacy Protection Act (COPPA) protects children under 13, not 18. Services directed at children, or that know a user is under 13, need verifiable parental consent. The Federal Trade Commission&#x27;s amended COPPA Rule, published in April 2025 with compliance required from 22 April 2026, now requires separate parental consent before a child&#x27;s data is disclosed to third parties, for example for targeted advertising, and recognises new verification methods such as knowledge-based questions and facial recognition with human review.<br>
+→ United Kingdom: the Information Commissioner&#x27;s Age Appropriate Design Code (the &quot;Children&#x27;s Code&quot;) applies to online services likely to be accessed by under-18s. Instead of relying mainly on parental consent, it sets 15 standards, such as high-privacy default settings, data minimisation and switching off geolocation and profiling by default, and expects age checks proportionate to the risk.</p>
+<p>The US model puts the weight on consent at the door, for a narrow age band. The UK model puts the weight on design, for all children. India&#x27;s law adopts the consent model for the widest possible age band, under 18, while also banning tracking and targeted advertising. That makes the verification burden in India unusually heavy.</p>
+<h2>My take</h2>
+<p>Verifiable parental consent can work in India, but only if it is treated as one tool and not the whole answer. For young children on services built for them, consent through a trusted parent account or a DigiLocker-style token is workable. For older teenagers on general-purpose platforms, a strict consent gate for every 16 or 17 year old is likely to produce false declarations, shared accounts and large stores of identity data, without much real protection.</p>
+<p>The Supreme Court&#x27;s emphasis on proportionality points the way: privacy-preserving age assurance (a token that says only &quot;over 18&quot; or &quot;under 18&quot;, nothing more), safe default settings for minors, and firm enforcement against the actual harms. The Government still has power under section 9(5) to calibrate the age for verifiably safe services. With less than five months to go, guidance from MeitY and, once it is fully functioning, the Data Protection Board on what counts as &quot;appropriate&quot; verification would help businesses and families alike.</p>
+<p>Should India keep a single age of 18 for parental consent, or move to graded protection for older teenagers, as many other countries have?</p>
+<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+</item>
 <item>
 <title>Fake AI cases are now misconduct. What the Supreme Court&#x27;s 2026 rulings mean for every lawyer</title>
 <link>https://custoslaw.github.io/posts/fake-ai-cases-are-now-misconduct-what-the-supreme-court-s.html</link>
@@ -1294,49 +1341,6 @@ The order, as reported, protects her moral rights under the Copyright Act. Under
 <p>Would you be comfortable with a camera that recognises your face as soon as you walk in?</p>
 <p>Views are personal and for general information only; not legal advice.</p>
 <p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7533394640750714880/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
-</item>
-<item>
-<title>The Delimitation Bill has cleared the Lok Sabha. What it does, and the case for and against</title>
-<link>https://custoslaw.github.io/posts/the-delimitation-bill-has-cleared-the-lok-sabha-what-it-does.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/the-delimitation-bill-has-cleared-the-lok-sabha-what-it-does.html</guid>
-<pubDate>Tue, 01 Dec 2026 09:00:00 +0530</pubDate>
-<category>Tech Law</category>
-<description>On 1 December 2026, the Lok Sabha passed the Government&#x27;s delimitation package, the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, 2026, by 363 votes to 166, with…</description>
-<content:encoded><![CDATA[<p>On 1 December 2026, the Lok Sabha passed the Government&#x27;s delimitation package, the Constitution (132nd Amendment) Bill and the Delimitation (Second) Bill, 2026, by 363 votes to 166, with one abstention. That cleared the two-thirds bar a constitutional amendment needs. The Bills now go to the Rajya Sabha, which is scheduled to take them up on 2 December.</p>
-<p>This is the Government&#x27;s second attempt. An earlier version, the Constitution (131st Amendment) Bill, failed in the Lok Sabha on 17 April 2026, with 298 votes in favour and 230 against. That version would have re-allocated seats by population, which would have cut the share of states such as Tamil Nadu and Kerala. The new version keeps every state&#x27;s share as it is.</p>
-<h2>What the Bills do</h2>
-<p>→ Lok Sabha grows by 50%. The maximum size rises from 550 to 850 (815 from states, 35 from Union Territories). Every state&#x27;s seats go up by half, so the actual House would grow from 543 to just over 800 seats. Uttar Pradesh goes from 80 to 120, Bihar from 40 to 60, Tamil Nadu from 39 to 59 and Kerala from 20 to 30.</p>
-<p>→ State Assemblies grow by 50% too, with the maximum size rising from 500 to 650.</p>
-<p>→ Each state&#x27;s share is frozen until 2051. Today&#x27;s shares are based on the 1971 census. The Constitution already froze them until the first census after 2026; the Bill extends the freeze to 2051.</p>
-<p>→ Fresh boundaries on the latest census. Constituencies within each state will be redrawn using the latest census published when the law takes effect, which today is 2011.</p>
-<p>→ Women&#x27;s reservation from the next delimitation. The 106th Amendment (2023) reserved one-third of seats for women, but tied it to a delimitation after the 2027 census, which would have kept it out of the 2029 election. The Bill removes that link, so the reservation can apply after the first delimitation under the new law, for 15 years.</p>
-<p>→ A new Delimitation Commission: a Chairperson qualified to be a Supreme Court judge, appointed by the Central Government; the Chief Election Commissioner or a nominee; and the State Election Commissioner. Five MPs and five MLAs from each state join as non-voting members. The Commission will also decide the rotation of seats reserved for women.</p>
-<h2>The case for the Bills</h2>
-<p>1. Women&#x27;s reservation can begin sooner. Without this change, the one-third quota for women could not apply in 2029.</p>
-<p>2. No state loses its share. States that brought down population growth, mainly in the south, feared they would lose seats in a population-based delimitation. A uniform 50% increase removes that fear, which is why the DMK and the NCP (SP), part of the Opposition, supported the Bill.</p>
-<p>3. Smaller constituencies. With India&#x27;s population at about 1,436 million, an average MP today represents about 2.6 million people. At just over 800 seats, that falls to about 1.75 million, so MPs can be closer to voters.</p>
-<p>4. Updated boundaries. Constituency boundaries within states were last drawn on the 2001 census. Redrawing them on 2011 data reflects where people now live.</p>
-<p>5. The Government says the Commission will work independently, and that a uniform 50% increase was what the Opposition had itself asked for earlier.</p>
-<h2>The case against</h2>
-<p>1. &quot;One person, one vote, one value.&quot; Freezing shares until 2051 means a vote in one state counts more than in another. On PRS Legislative Research&#x27;s analysis, Tamil Nadu would be 32% above the national average in seats per person, and Bihar 22% below. If seats followed the 2027 population, Uttar Pradesh would get 137 instead of 120, and Bihar 75 instead of 60.</p>
-<p>2. An old census, used at the Government&#x27;s discretion. Boundaries would be drawn on 2011 figures if the law is brought into force before the 2027 census is published. The Government decides when that happens.</p>
-<p>3. The Rajya Sabha does not grow. A much larger Lok Sabha gains weight in joint sittings and in the election of the President and Vice-President, so the balance between the two Houses shifts.</p>
-<p>4. Bigger governments, less time per member. The 15% cap on the Council of Ministers would allow up to about 123 Union ministers instead of 81. Each MP gets fewer chances to ask questions and less time to speak.</p>
-<p>5. Concerns over boundaries. The Opposition has alleged that redrawing constituencies before 2029 risks gerrymandering, and that delimitation is being pushed &quot;under the guise of women&#x27;s reservation&quot;. The Chairperson is appointed by the Centre, and the rotation of women&#x27;s seats is left to the Commission &quot;as it deems fit&quot;.</p>
-<p>6. Drafting gaps. The Delimitation Bill requires Assembly seats to be an exact multiple of a state&#x27;s Lok Sabha seats. A 50% increase breaks this in some states: Rajasthan&#x27;s Assembly would have 300 seats and its Lok Sabha share 38, and 300 is not a multiple of 38.</p>
-<h2>What happens next</h2>
-<p>→ Rajya Sabha: the Constitution Amendment Bill needs a majority of the total membership and two-thirds of those present and voting.<br>
-→ States: because it affects the representation of states in Parliament, the amendment is likely to need ratification by at least half the State Legislatures under the proviso to Article 368(2).<br>
-→ President&#x27;s assent, and then the Government decides when the law takes effect, which decides which census is used.<br>
-→ Courts: Opposition MPs have called the Bill unconstitutional, so challenges in the Supreme Court are possible, especially on the &quot;one person, one vote&quot; principle and the basic structure.</p>
-<h2>What it means for Telangana</h2>
-<p>Telangana&#x27;s 17 Lok Sabha seats and 119 Assembly seats would each grow by about half, and every constituency in the state would be redrawn. Its share of the Lok Sabha would stay the same.</p>
-<p>Update: the Rajya Sabha passed the Bills on 3 December 2026 by 177 votes to 65. For the vote, State ratification and the likely court challenge, see custoslaw.github.io/p/48</p>
-<h2>My take</h2>
-<p>Whatever side one is on, this is the biggest change to the size of Parliament since seat shares were frozen in 1976. Three legal questions will decide whether it works: whether freezing state shares until 2051 is consistent with equal value of votes, whether 2011 data is good enough to draw constituencies in 2027, and whether the Delimitation Commission is independent enough to command trust. The Rajya Sabha vote is only the first test.</p>
-<p>Which matters more to you: equal value of every vote, or protecting the states that controlled their population?</p>
-<p>Views are personal and for general information only; not legal advice.</p>
-<p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7533525979231756290/">See the original post on LinkedIn</a>.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
