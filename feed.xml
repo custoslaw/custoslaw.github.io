@@ -7,53 +7,79 @@
 <description>Commentary on data protection, AI governance, platform regulation and digital free speech in India, by Adv. Ashwani Kumar. For information only; not legal advice.</description>
 <language>en-in</language>
 <copyright>© 2026 Ashwani Kumar</copyright>
-<lastBuildDate>Wed, 30 Dec 2026 09:00:00 +0530</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 09:00:00 +0530</lastBuildDate>
 <item>
-<title>Verifiable parental consent: can it work in India?</title>
-<link>https://custoslaw.github.io/posts/verifiable-parental-consent-can-it-work-in-india.html</link>
-<guid isPermaLink="true">https://custoslaw.github.io/posts/verifiable-parental-consent-can-it-work-in-india.html</guid>
-<pubDate>Wed, 30 Dec 2026 09:00:00 +0530</pubDate>
+<title>The art of making you say yes: dark patterns and Indian law</title>
+<link>https://custoslaw.github.io/posts/the-art-of-making-you-say-yes-dark-patterns-and-indian-law.html</link>
+<guid isPermaLink="true">https://custoslaw.github.io/posts/the-art-of-making-you-say-yes-dark-patterns-and-indian-law.html</guid>
+<pubDate>Sat, 02 Jan 2027 09:00:00 +0530</pubDate>
 <category>Data Protection</category>
-<description>From 13 May 2027, any business that wants to process the personal data of someone under 18 in India will first need the &quot;verifiable consent&quot; of that child&#x27;s parent. The rule is simple to…</description>
-<content:encoded><![CDATA[<p>From 13 May 2027, any business that wants to process the personal data of someone under 18 in India will first need the &quot;verifiable consent&quot; of that child&#x27;s parent. The rule is simple to state. It is much harder to carry out. To ask for a parent&#x27;s consent, a platform first has to know that the user is a child, and then has to know that the person approving is really an adult parent. Both steps mean collecting more data about people, which a privacy law is meant to limit. This piece explains what the law requires, what the Supreme Court did on 10 December 2026, and how other countries handle it.</p>
-<h2>What the DPDP Act says</h2>
-<p>The Digital Personal Data Protection Act, 2023 defines a child as anyone who has not completed 18 years (section 2(f)). That is a higher age than in most countries. Section 9 then sets three rules for children&#x27;s data:</p>
-<p>→ Section 9(1): before processing a child&#x27;s personal data, the Data Fiduciary (the business or body deciding why and how data is processed) must get the verifiable consent of the parent or lawful guardian.<br>
-→ Section 9(2): no processing that is likely to cause a detrimental effect on the well-being of a child.<br>
-→ Section 9(3): no tracking, behavioural monitoring or targeted advertising directed at children.</p>
-<p>Sections 9(4) and 9(5) let the Government exempt certain classes of businesses or purposes, and even allow a lower age for a business whose processing is shown to be verifiably safe. Breach of the children&#x27;s obligations can attract a penalty of up to ₹200 crore. Section 9 and the related Rules come into force on 13 May 2027, eighteen months after the DPDP Rules were notified in November 2025.</p>
-<h2>How the Rules expect consent to be verified</h2>
-<p>Rule 10 of the DPDP Rules, 2025 fills in the detail. A Data Fiduciary must adopt &quot;appropriate technical and organisational measures&quot; to make sure that verifiable parental consent is obtained before any of a child&#x27;s data is processed. It must also do due diligence to check that the person who says they are the parent is an identifiable adult.</p>
-<p>The Rules give two ways of doing that check:</p>
-<p>→ By relying on reliable details of identity and age that the business already holds, for example where the parent is already a registered user of the same platform.<br>
-→ By using identity and age details the person voluntarily provides, or a virtual token mapped to such details, issued by an entity entrusted by law or by the Central or State Government with that task. The definition expressly includes details made available and verified through a Digital Locker service provider.</p>
-<p>Rule 12 and the Fourth Schedule then carve out exceptions from the consent and tracking rules. These cover, among others, hospitals and health professionals treating a child, educational institutions and crèches monitoring children for their activities or safety, school transport tracking a child&#x27;s location during travel, government bodies acting under law in a child&#x27;s interest, creating an email account (limited to email communication), and, notably, the processing needed to confirm that a user is not a child at all. That last exception is an admission built into the Rules: age checking itself requires processing data.</p>
-<h2>The practical problem</h2>
-<p>Three difficulties stand out.</p>
-<p>First, the age gate. A platform cannot ask a parent for consent unless it knows which users are children. Self-declaration (&quot;I am over 18&quot;) is easy to lie about. Stronger checks, such as identity documents, DigiLocker tokens or face-based age estimation, mean that adults too must prove their age, and the platform (or a vendor) learns more about everyone.</p>
-<p>Second, the parent link. Proving that an adult is an adult is not the same as proving that this adult is this child&#x27;s parent. The Rules ask for due diligence that the person is an identifiable adult; they do not set up a register linking parents and children.</p>
-<p>Third, reach and exclusion. Many Indian families share one phone, and not every parent is comfortable with DigiLocker or online verification. A system that works smoothly for urban users with linked accounts could shut out children from poorer or rural homes, or push them to use an adult&#x27;s account, which defeats the purpose.</p>
-<h2>What the Supreme Court has said</h2>
-<p>The Supreme Court&#x27;s case on online child safety, Just Rights for Children Alliance v. S. Harish, is about stopping child sexual exploitation and abuse material (CSEAM), not about the DPDP Act. But its October order shapes how any age-gating regime will be judged.</p>
-<p>In its order of 15 October 2026, a Bench of Justices J.B. Pardiwala and K. Vinod Chandran held that access to the internet is a fundamental right of every person, children included, under Article 21 read with Article 19(1)(a). It treated blanket, age-based bans as disproportionate and warned that checking every user&#x27;s age carries its own risk of sensitive data collection. It preferred measures aimed at the harm: a &quot;child mode&quot; with private-by-default settings, a National Hash and URL Database of verified CSEAM, fast removal and reporting, and heavy fines for platforms that fail to act. I wrote about that order at the time (custoslaw.github.io/p/26).</p>
-<h2>What happened on 10 December</h2>
-<p>When the case returned on 10 December 2026, the same Bench heard the Centre&#x27;s progress report. As reported by The Hindu and others, Solicitor General Tushar Mehta told the Court that:</p>
-<p>→ The Indian Cyber Crime Coordination Centre (I4C) has a mechanism on the Sahyog portal through which intermediaries can report CSEAM, and Telegram has already started flagging content through it.<br>
-→ Other large platforms have reportedly agreed to come on board, with technical arrangements still being worked out.<br>
-→ A central repository of hashes (digital fingerprints) of confirmed CSEAM is being built within the Sahyog framework, rather than as a separate platform, and verified hashes are being shared with intermediaries.<br>
-→ Keyword and URL lists are shared through the portal, and an online sexual offender database is being integrated with the NCRB&#x27;s national database.<br>
-→ The Ministry of Electronics and IT is considering a law on AI deepfakes and CSEAM, starting with a consultation paper.</p>
-<p>The Bench asked the Centre to finish its consultations with all the ministries concerned and file a detailed affidavit before the next hearing, reported to be in the first week of March 2027. Justice Pardiwala was reported as saying that &quot;as early as possible, we need to curb this in the larger interest of the nation, in the interest of children.&quot;</p>
-<p>Nothing in the reports of the 10 December hearing touched age verification or parental consent. So the Court has not yet said how the DPDP Act&#x27;s consent rule fits with its own warning against checking everyone&#x27;s age. That question remains open.</p>
-<h2>How other countries handle it</h2>
-<p>→ United States: the Children&#x27;s Online Privacy Protection Act (COPPA) protects children under 13, not 18. Services directed at children, or that know a user is under 13, need verifiable parental consent. The Federal Trade Commission&#x27;s amended COPPA Rule, published in April 2025 with compliance required from 22 April 2026, now requires separate parental consent before a child&#x27;s data is disclosed to third parties, for example for targeted advertising, and recognises new verification methods such as knowledge-based questions and facial recognition with human review.<br>
-→ United Kingdom: the Information Commissioner&#x27;s Age Appropriate Design Code (the &quot;Children&#x27;s Code&quot;) applies to online services likely to be accessed by under-18s. Instead of relying mainly on parental consent, it sets 15 standards, such as high-privacy default settings, data minimisation and switching off geolocation and profiling by default, and expects age checks proportionate to the risk.</p>
-<p>The US model puts the weight on consent at the door, for a narrow age band. The UK model puts the weight on design, for all children. India&#x27;s law adopts the consent model for the widest possible age band, under 18, while also banning tracking and targeted advertising. That makes the verification burden in India unusually heavy.</p>
+<description>&quot;Diplomacy is the art of telling people to go to hell in such a way that they ask for directions.&quot;</description>
+<content:encoded><![CDATA[<p>&quot;Diplomacy is the art of telling people to go to hell in such a way that they ask for directions.&quot;</p>
+<p>The line is usually credited to Winston Churchill. There is no evidence he said it. The earliest version found is an anonymous newspaper quip from 1937, and it was pinned on Churchill only in the 2000s. Check your sources, even for quotes.</p>
+<p>The idea behind it still holds, and the internet has turned it into a design method. A good dark pattern gets you to agree to something you would refuse if asked plainly, and leaves you feeling it was your own choice.</p>
+<p>Indian law now has a name for this, a list of examples, and a growing file of penalty orders.</p>
+<h2>What the law says</h2>
+<p>The Central Consumer Protection Authority (CCPA) notified the Guidelines for Prevention and Regulation of Dark Patterns on 30 November 2023, under Section 18 of the Consumer Protection Act, 2019. They apply to platforms offering goods or services in India, and to advertisers and sellers.</p>
+<p>The Guidelines list 13 specified dark patterns. The ones that keep showing up in orders:</p>
+<p>→ False urgency: countdown timers and &quot;only 2 left&quot; claims that are not true<br>
+→ Basket sneaking: items, donations or memberships added to your cart without your say<br>
+→ Confirm shaming: a guilt-trip on the &quot;no&quot; button<br>
+→ Forced action: you must give something extra, like your data, to get what you came for<br>
+→ Subscription traps: easy to join, hard to leave<br>
+→ Interface interference: the &quot;yes&quot; button in bright colour, the &quot;no&quot; in faint grey<br>
+→ Drip pricing: a low price up front, with charges added at checkout</p>
+<p>In June 2025 the CCPA asked e-commerce platforms to audit themselves within three months and remove dark patterns. After that, it started issuing penalties.</p>
+<h2>The orders so far</h2>
+<p>1. Zepto: ₹7 lakh, December 2025.<br>
+Basket sneaking, through an automatic paid membership, and drip pricing, with handling and membership fees appearing only at checkout. Zepto has since appealed rather than paid.</p>
+<p>2. McAfee: ₹1 lakh, 20 May 2026.<br>
+A renewal screen offered &quot;Renew now&quot; or &quot;Accept risk&quot;, with the close button in subdued grey. The CCPA found confirm shaming and interface interference, and noted 3,55,133 renewals before the screen was changed.</p>
+<p>3. PhysicsWallah: ₹5 lakh, 1 June 2026.<br>
+A pre-selected ₹10 &quot;Donate for PW Foundation&quot; box at checkout, which users had to untick themselves. Free courses also required a phone number and email. The CCPA found basket sneaking, confirm shaming and forced action.</p>
+<p>4. SpiceJet: ₹1 lakh, July 2026.<br>
+A pre-ticked box enrolling users in a loyalty programme, and default consent to promotional messages.</p>
+<p>PharmEasy, FirstCry and a coaching platform run by Anuj Jindal have also been found in breach, for automatic memberships, tax added at checkout, and a countdown timer that reset every 24 hours. IndiGo and BookMyShow changed their screens after CCPA intervention and got corrective directions without a disclosed penalty. IndiGo&#x27;s &quot;No, I will take the risk&quot; became &quot;No, I will not add it to my trip&quot;.</p>
+<p>By one count, seven platforms have been fined about ₹20 lakh in total, with individual penalties between ₹1 lakh and ₹7 lakh.</p>
+<h2>The rules these orders set</h2>
+<p>Read together, the orders set out six working rules:</p>
+<p>→ A pre-ticked box is not consent. Optional add-ons need a specific, affirmative action by the user.<br>
+→ Drip pricing is judged by comparing the price that drew you in with the price demanded at checkout.<br>
+→ &quot;Yes&quot; and &quot;no&quot; must be written in neutral language and given comparable prominence.<br>
+→ Urgency and scarcity claims must be backed by current, verifiable evidence.<br>
+→ Leaving should not be much harder than joining.<br>
+→ Fixing the screen after a notice does not wipe out the earlier breach.</p>
+<h2>Where privacy law comes in</h2>
+<p>Most of these cases are about money: a donation, a membership, a fee. The next wave will be about data.</p>
+<p>From 13 May 2027, Section 6(1) of the Digital Personal Data Protection Act, 2023 comes into force. It requires consent to personal data processing to be &quot;free, specific, informed, unconditional and unambiguous with a clear affirmative action&quot;. Under Section 6(4), withdrawing consent must be comparable in ease to giving it.</p>
+<p>Put that next to the CCPA orders and the overlap is obvious:</p>
+<p>→ A pre-ticked box agreeing to marketing messages fails both laws.<br>
+→ A free course that demands your phone number and email is forced action for the CCPA, and may be consent that is not &quot;unconditional&quot; under the DPDP Act.<br>
+→ A cookie banner with a bright &quot;Accept all&quot; and a buried &quot;Reject&quot; is interface interference, and arguably not free consent.</p>
+<p>The difference is the penalty. Under Section 21 of the Consumer Protection Act, a first violation can cost up to ₹10 lakh, and up to ₹50 lakh for each later one. Penalties under the DPDP Act run into crores.</p>
 <h2>My take</h2>
-<p>Verifiable parental consent can work in India, but only if it is treated as one tool and not the whole answer. For young children on services built for them, consent through a trusted parent account or a DigiLocker-style token is workable. For older teenagers on general-purpose platforms, a strict consent gate for every 16 or 17 year old is likely to produce false declarations, shared accounts and large stores of identity data, without much real protection.</p>
-<p>The Supreme Court&#x27;s emphasis on proportionality points the way: privacy-preserving age assurance (a token that says only &quot;over 18&quot; or &quot;under 18&quot;, nothing more), safe default settings for minors, and firm enforcement against the actual harms. The Government still has power under section 9(5) to calibrate the age for verifiably safe services. With less than five months to go, guidance from MeitY and, once it is fully functioning, the Data Protection Board on what counts as &quot;appropriate&quot; verification would help businesses and families alike.</p>
-<p>Should India keep a single age of 18 for parental consent, or move to graded protection for older teenagers, as many other countries have?</p>
-<p>Views are personal and for general information only; not legal advice.</p>]]></content:encoded>
+<p>The CCPA has done what many regulators have not. It has moved from guidance to penalties, and it has refused to accept &quot;we already fixed it&quot; as a defence.</p>
+<p>Three things still need work:</p>
+<p>→ The fines are small. ₹1 lakh for a screen that saw more than 3.5 lakh renewals is a cost of doing business, not a deterrent. The real cost for companies is the redesign and the headlines.<br>
+→ The reasoning is uneven. It is not clear why IndiGo and BookMyShow escaped penalties after fixing their screens while others who also fixed theirs were fined. Commentators have made the same point.<br>
+→ Two regulators, one screen. From May 2027, the same consent pop-up could be examined by the CCPA as a dark pattern and by the Data Protection Board as invalid consent. Businesses will need a single compliance approach that satisfies both, and regulators will need to coordinate.</p>
+<h2>If you build or advise on apps</h2>
+<p>A short checklist before May 2027:</p>
+<p>1. Remove every pre-ticked box.<br>
+Consent, donations, add-ons, marketing messages. The user must tick it.</p>
+<p>2. Make &quot;no&quot; as visible as &quot;yes&quot;.<br>
+Same size, same colour weight, same number of clicks.</p>
+<p>3. Show the full price on the first screen.<br>
+Taxes and unavoidable fees included.</p>
+<p>4. Back every timer and stock claim with real data.<br>
+If the offer does not actually end at midnight, do not say it does.</p>
+<p>5. Make cancelling as easy as signing up.<br>
+If joining takes one click, leaving should not take five screens.</p>
+<p>6. Do not make data the price of entry.<br>
+Ask only for the data you need to provide the service, and ask for the rest separately.</p>
+<p>Good diplomacy gets people to agree while knowing exactly what they agreed to. Dark patterns rely on them not knowing. Indian law now treats that as the difference between persuasion and manipulation.</p>
+<p>Which dark pattern annoys you the most?</p>
+<p>Views are personal and for general information only; not legal advice. Sources: Quote Investigator and PolitiFact on the quote&#x27;s origin; CCPA Guidelines for Prevention and Regulation of Dark Patterns, 2023; summaries of the CCPA orders in Bar &amp; Bench (Lex Consult, 1 September 2026) and SpicyIP (Anjali Tripathi and Kartik Sharma, 2026); IAPP on the June 2025 self-audit advisory; Digital Personal Data Protection Act, 2023, Section 6, and the DPDP Rules, 2025 commencement timeline.</p>]]></content:encoded>
 </item>
 <item>
 <title>Fake AI cases are now misconduct. What the Supreme Court&#x27;s 2026 rulings mean for every lawyer</title>
